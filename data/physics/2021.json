@@ -522,7 +522,7 @@
     "category": "Dynamics (Newton's Laws and Forces)",
     "type": "Essay",
     "questionNumber": "2a",
-    "question": "(a) Describe each of the following:\n(i) a perfectly elastic collision.\n(ii) a perfectly inelastic collision.",
+    "question": "(a) Describe each of the following:\n(i) a perfectly elastic collision.\n(ii) a perfectly inelastic collision. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Perfectly elastic: both momentum and kinetic energy are conserved. Objects bounce apart.\n\n(ii) Perfectly inelastic: momentum is conserved but maximum KE is lost. Objects stick together and move as one."
   },
@@ -532,7 +532,7 @@
     "category": "Dynamics (Newton's Laws and Forces)",
     "type": "Essay",
     "questionNumber": "2b",
-    "question": "(b) A cricket bat strikes a ball of mass 0.6 kg travelling towards it. The ball initially hits the bat at a speed of 25 m/s and returning along the same path with the same speed. The time of impact is 0.0030 s.\n(i) Determine the change in momentum of the cricket ball.\n(ii) Calculate the force exerted by the bat on the cricket ball.\n(iii) State whether the collision is elastic or inelastic and give reasons.",
+    "question": "(b) A cricket bat strikes a ball of mass 0.6 kg travelling towards it. The ball initially hits the bat at a speed of 25 m/s and returning along the same path with the same speed. The time of impact is 0.0030 s.\n(i) Determine the change in momentum of the cricket ball.\n(ii) Calculate the force exerted by the bat on the cricket ball.\n(iii) State whether the collision is elastic or inelastic and give reasons. [5 marks]",
     "options": [],
     "modelAnswer": "(i) Δp = m(v-u) = 0.6(-25-25) = -30 kg m/s (magnitude 30 kg m/s).\n\n(ii) F = Δp/Δt = 30/0.003 = 10,000 N = 10 kN.\n\n(iii) Elastic — the ball returns with the same speed, so KE is conserved (ΔKE = 0)."
   },
@@ -542,7 +542,7 @@
     "category": "Kinematics",
     "type": "Essay",
     "questionNumber": "2c",
-    "question": "(c) A stone projected horizontally with a velocity of 15 m/s from the top of a building lands at a horizontal distance of 60 m from the building. Calculate the height of the building.",
+    "question": "(c) A stone projected horizontally with a velocity of 15 m/s from the top of a building lands at a horizontal distance of 60 m from the building. Calculate the height of the building. [3 marks]",
     "options": [],
     "modelAnswer": "t = x/vₓ = 60/15 = 4 s.\n\nh = ½gt² = ½(10)(16) = 80 m."
   },
@@ -552,7 +552,7 @@
     "category": "Waves",
     "type": "Essay",
     "questionNumber": "3a",
-    "question": "(a) Define the following and give an example each:\n(i) Transverse wave.\n(ii) Longitudinal waves.",
+    "question": "(a) Define the following and give an example each:\n(i) Transverse wave.\n(ii) Longitudinal waves. [3 marks]",
     "options": [],
     "modelAnswer": "(i) Transverse wave: particle oscillation is perpendicular to wave propagation.\nExample: light waves, waves on a string.\n\n(ii) Longitudinal wave: particle oscillation is parallel to wave propagation.\nExample: sound waves."
   },
@@ -562,7 +562,7 @@
     "category": "Waves",
     "type": "Essay",
     "questionNumber": "3b",
-    "question": "(b) State FOUR characteristics of a wave.",
+    "question": "(b) State FOUR characteristics of a wave. [2 marks]",
     "options": [],
     "modelAnswer": "1. Amplitude (A).\n2. Frequency (f).\n3. Wavelength (λ).\n4. Wave speed (v)."
   },
@@ -592,7 +592,7 @@
     "category": "Waves",
     "type": "Essay",
     "questionNumber": "4b",
-    "question": "(b) A plane-progressive wave is represented by the equation y = 3.0 sin(300πt - 0.3πx). If all the variables are in S.I. units, calculate the:\n(i) amplitude;\n(ii) frequency;\n(iii) wavelength; and\n(iv) speed of the wave.",
+    "question": "(b) A plane-progressive wave is represented by the equation y = 3.0 sin(300πt - 0.3πx). If all the variables are in S.I. units, calculate the:\n(i) amplitude;\n(ii) frequency;\n(iii) wavelength; and\n(iv) speed of the wave. [5 marks]",
     "options": [],
     "modelAnswer": "(i) A = 3.0 m.\n\n(ii) f = ω/2π = 300π/2π = 150 Hz.\n\n(iii) λ = 2π/k = 2π/0.3π = 6.67 m.\n\n(iv) v = fλ = 150 × 6.67 = 1000 m/s."
   },
@@ -632,7 +632,7 @@
     "category": "Alternating Current Circuits",
     "type": "Essay",
     "questionNumber": "6a",
-    "question": "(a) Write an expression each for capacitive reactance and inductive reactance.",
+    "question": "(a) Write an expression each for capacitive reactance and inductive reactance. [2 marks]",
     "options": [],
     "modelAnswer": "X_C = 1/(2πfC).\n\nX_L = 2πfL."
   },
@@ -706,7 +706,7 @@
     "category": "Semiconductors",
     "type": "Essay",
     "questionNumber": "8c",
-    "question": "(c) (i) Draw the circuit symbol of a p-n-p transistor.\n(ii) Explain the term full-wave rectification.",
+    "question": "(c) (i) Draw the circuit symbol of a p-n-p transistor.\n(ii) Explain the term full-wave rectification. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Circuit symbol of a p-n-p transistor:\n[IMAGE: /images/questions/physics/2021/phy-2021-essay-8c.svg | Circuit symbol of a p-n-p transistor]\n\n(ii) Full-wave rectification: converting both positive and negative half-cycles of AC into a pulsating DC output using a bridge rectifier (4 diodes) or centre-tap rectifier (2 diodes)."
 }

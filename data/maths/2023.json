@@ -1,0 +1,282 @@
+[
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Matrices",
+  "type": "Essay",
+  "questionNumber": "1a",
+  "question": "(a) Let A = [2 1; 1 1] (rows: 2 1 and 1 1) and f(x) = x² + 2x + 3. Find f(A). [3 marks]",
+  "options": [],
+  "modelAnswer": "f(A) = A² + 2A + 3I.\n\nA² = [2 1; 1 1][2 1; 1 1] = [5 3; 3 2].\n2A = [4 2; 2 2].\n3I = [3 0; 0 3].\n\nf(A) = [5+4+3  3+2+0; 3+2+0  2+2+3] = [12 5; 5 7]."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Matrices",
+  "type": "Essay",
+  "questionNumber": "1b",
+  "question": "(b) Compute the inverse of the matrix A = [1 5 −2; 3 6 2; −1 0 3] (rows: 1 5 −2, 3 6 2, −1 0 3). [6 marks]",
+  "options": [],
+  "modelAnswer": "Determinant (expand along row 1):\n|A| = 1(18 − 0) − 5(9 + 2) + (−2)(0 + 6) = 18 − 55 − 12 = −49.\n\nCofactors:\nC₁₁ = 18, C₁₂ = −11, C₁₃ = 6\nC₂₁ = −15, C₂₂ = 1, C₂₃ = −5\nC₃₁ = 22, C₃₂ = −8, C₃₃ = −9\n\nAdjoint (transpose of the cofactor matrix):\nadj A = [18 −15 22; −11 1 −8; 6 −5 −9].\n\nA⁻¹ = (1/|A|) adj A = −(1/49)[18 −15 22; −11 1 −8; 6 −5 −9]\n= (1/49)[−18 15 −22; 11 −1 8; −6 5 9].\n\nCheck: row 1 of A × column 1 of 49A⁻¹ = −18 + 55 + 12 = 49 ✓."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "1c",
+  "question": "(c) (i) Find the coordinates of the point which divides the line segment joining (3, −2) and (5, 3) externally in the ratio 1 : 3. [3 marks]\n(ii) In what ratio is the line joining (−2, 3) and (4, 5) divided by the line x + y − 6 = 0? [3 marks]",
+  "options": [],
+  "modelAnswer": "(i) External division in the ratio m : n = 1 : 3:\nx = (m x₂ − n x₁)/(m − n) = (1×5 − 3×3)/(1 − 3) = (−4)/(−2) = 2.\ny = (m y₂ − n y₁)/(m − n) = (1×3 − 3×(−2))/(1 − 3) = 9/(−2) = −9/2.\nThe point is (2, −9/2).\n\n(ii) Let the line divide the segment in the ratio k : 1. The point is\n((4k − 2)/(k + 1), (5k + 3)/(k + 1)).\nIt lies on x + y − 6 = 0:\n(4k − 2) + (5k + 3) = 6(k + 1)\n9k + 1 = 6k + 6\n3k = 5 → k = 5/3.\nThe ratio is 5 : 3 (internally)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Complex Numbers",
+  "type": "Essay",
+  "questionNumber": "2a",
+  "question": "(a) Express (√3/2 + i/2)⁷⁷ in the form z = x + iy. [4 marks]",
+  "options": [],
+  "modelAnswer": "√3/2 + i/2 has modulus 1 and argument 30°, so it is cos 30° + i sin 30°.\n\nBy De Moivre's theorem:\n(cos 30° + i sin 30°)⁷⁷ = cos 2310° + i sin 2310°.\n\n2310° − 6 × 360° = 150°.\n\ncos 150° + i sin 150° = −√3/2 + (1/2)i.\n\nSo z = −√3/2 + (1/2)i."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "2b",
+  "question": "(b) Show that the points A(1, 1), B(3, 1), C(4, 2), D(2, 2) are vertices of a parallelogram ABCD. Find the equations of the lines AB and AD and the angle between them. [5 marks]",
+  "options": [],
+  "modelAnswer": "AB = (3 − 1, 1 − 1) = (2, 0) and DC = (4 − 2, 2 − 2) = (2, 0): AB is equal and parallel to DC.\nAD = (1, 1) and BC = (1, 1): AD is equal and parallel to BC.\nBoth pairs of opposite sides are equal and parallel, so ABCD is a parallelogram.\n\nLine AB: gradient 0 through (1, 1) → y = 1.\nLine AD: gradient (2 − 1)/(2 − 1) = 1 through (1, 1) → y = x.\n\nAngle between them: tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |(1 − 0)/(1 + 0)| = 1 → θ = 45°."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Probability",
+  "type": "Essay",
+  "questionNumber": "2c",
+  "question": "(c) In a certain Faculty of Science, 70% of students studied Physics, 50% studied Chemistry, 40% studied Biology, 30% studied Physics and Chemistry, 30% studied Chemistry and Biology, while 20% studied Physics and Biology. If a student is to be selected at random, what is the probability that the student studied:\n(i) all the three subjects, and [2 marks]\n(ii) Physics and Biology but not Chemistry? [2 marks]\n(iii) Show that the probability of students that studied Physics and Chemistry is 30%. [2 marks]",
+  "options": [],
+  "modelAnswer": "Every student studied at least one of the subjects, so n(P ∪ C ∪ B) = 100%.\n\n(i) n(P ∪ C ∪ B) = n(P) + n(C) + n(B) − n(P∩C) − n(C∩B) − n(P∩B) + n(P∩C∩B)\n100 = 70 + 50 + 40 − 30 − 30 − 20 + x\n100 = 80 + x → x = 20%.\nP(all three) = 0.2.\n\n(ii) Physics and Biology but not Chemistry = n(P∩B) − n(P∩C∩B) = 20 − 20 = 0%.\nProbability = 0.\n\n(iii) From the Venn diagram: Physics and Chemistry only = 30 − 20 = 10%, plus all three = 20%.\nn(P∩C) = 10 + 20 = 30%, so the probability is 0.3 (30%).\n\n(Regions: P only 40, C only 10, B only 10, P∩C only 10, C∩B only 10, P∩B only 0, all three 20; total 100 ✓.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Applications of Integration",
+  "type": "Essay",
+  "questionNumber": "3a",
+  "question": "(a) Prove that the area enclosed by the curve y² = a²x/(2a − x) and the line x = a is (π − 2)a². [7 marks]",
+  "options": [],
+  "modelAnswer": "The curve is symmetric about the x-axis, so\nArea = 2∫₀ᵃ y dx = 2a∫₀ᵃ √(x/(2a − x)) dx.\n\nLet x = 2a sin²θ, so dx = 4a sinθ cosθ dθ and 2a − x = 2a cos²θ.\n√(x/(2a − x)) = tanθ.\nLimits: x = 0 → θ = 0; x = a → sin²θ = 1/2 → θ = π/4.\n\n∫₀ᵃ √(x/(2a − x)) dx = ∫₀^(π/4) tanθ · 4a sinθ cosθ dθ = 4a∫₀^(π/4) sin²θ dθ\n= 4a∫₀^(π/4) (1 − cos2θ)/2 dθ = 4a[θ/2 − sin2θ/4]₀^(π/4)\n= 4a(π/8 − 1/4) = a(π/2 − 1).\n\nArea = 2a × a(π/2 − 1) = a²(π − 2). Proved."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Maclaurin and Taylor Series",
+  "type": "Essay",
+  "questionNumber": "3b",
+  "question": "(b) Find the Maclaurin expansion of f(x) = sin x. [6 marks]",
+  "options": [],
+  "modelAnswer": "f(x) = sin x → f(0) = 0\nf′(x) = cos x → f′(0) = 1\nf″(x) = −sin x → f″(0) = 0\nf‴(x) = −cos x → f‴(0) = −1\nf⁗(x) = sin x → f⁗(0) = 0, and the pattern repeats.\n\nMaclaurin: f(x) = f(0) + x f′(0) + x²/2! f″(0) + x³/3! f‴(0) + …\n\nsin x = x − x³/3! + x⁵/5! − x⁷/7! + …\n= Σ (−1)ⁿ x²ⁿ⁺¹/(2n + 1)!"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Differentiation",
+  "type": "Essay",
+  "questionNumber": "3c",
+  "question": "(c) A curve has equation 3x² + 2xy − 5y² = 10. Show that the gradient of the tangent at point (2, 0) is −3. [2 marks]",
+  "options": [],
+  "modelAnswer": "Differentiate implicitly:\n6x + 2y + 2x(dy/dx) − 10y(dy/dx) = 0\n(dy/dx)(2x − 10y) = −(6x + 2y)\ndy/dx = (6x + 2y)/(10y − 2x).\n\nAt (2, 0): dy/dx = (12 + 0)/(0 − 4) = −3. Shown.\n\n(Note: as printed, (2, 0) gives 3x² + 2xy − 5y² = 12, not 10; the gradient formula still gives −3 at x = 2, y = 0.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Limits and Continuity",
+  "type": "Essay",
+  "questionNumber": "4a",
+  "question": "(a) Evaluate the following limits:\n(i) lim (x → −3) (3x² − 27)/(x + 3) [2 marks]\n(ii) lim (x → 0) (3x³ − 2x² + 4x)/(x² + 5x) [2 marks]",
+  "options": [],
+  "modelAnswer": "(i) 3x² − 27 = 3(x − 3)(x + 3).\n(3x² − 27)/(x + 3) = 3(x − 3) for x ≠ −3.\nLimit = 3(−3 − 3) = −18.\n\n(ii) Factor out x: (x(3x² − 2x + 4))/(x(x + 5)) = (3x² − 2x + 4)/(x + 5) for x ≠ 0.\nLimit = 4/5."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Differentiation",
+  "type": "Essay",
+  "questionNumber": "4b",
+  "question": "(b) Differentiate y = 1/x² with respect to x from first principle. [6 marks]",
+  "options": [],
+  "modelAnswer": "y + δy = 1/(x + δx)².\n\nδy = 1/(x + δx)² − 1/x² = (x² − (x + δx)²)/(x²(x + δx)²) = (−2x δx − (δx)²)/(x²(x + δx)²).\n\nδy/δx = (−2x − δx)/(x²(x + δx)²).\n\ndy/dx = lim (δx → 0) δy/δx = −2x/(x² · x²) = −2/x³."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Differentiation",
+  "type": "Essay",
+  "questionNumber": "4c",
+  "question": "(c) Find the derivatives of the following functions with respect to x:\n(i) y = (2x³ − 4x² + 3x − 5)⁸ [2 marks]\n(ii) y = 2x²e³ˣ − ln x³ [3 marks]",
+  "options": [],
+  "modelAnswer": "(i) Chain rule:\ndy/dx = 8(2x³ − 4x² + 3x − 5)⁷ × (6x² − 8x + 3).\n\n(ii) d/dx(2x²e³ˣ) = 4x e³ˣ + 2x² × 3e³ˣ = e³ˣ(4x + 6x²) (product rule).\nln x³ = 3 ln x, so d/dx(ln x³) = 3/x.\n\ndy/dx = 2x e³ˣ(2 + 3x) − 3/x."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Measures of Dispersion",
+  "type": "Essay",
+  "questionNumber": "5a",
+  "question": "(a) The top 45 stocks of the NSE market, ranked by percentage of outstanding shares traded on one day last year are as follows:\n8.9 12.4 8.6 11.3 9.2 8.8 5.1 6.2 7.0 7.1 11.8 10.7 7.6 9.1 9.2\n8.7 9.1 10.9 10.3 9.6 7.8 11.5 9.3 7.9 8.8 8.8 12.7 8.4 7.8 5.7\n9.6 8.9 10.2 10.3 7.7 10.6 8.3 8.8 9.5 8.8 9.4 9.0 10.5 8.2 10.5\nBy using a class 5.0–5.9, 6.0–6.9, …,\n(i) prepare the frequency distribution table; [3 marks]\n(ii) find the coefficient of variation of the distribution. [3 marks]\n(iii) Does the data represent a sample or a population? [3 marks]",
+  "options": [],
+  "modelAnswer": "(i)\nClass | Tally count (f) | Midpoint (x)\n5.0–5.9 | 2 | 5.45\n6.0–6.9 | 1 | 6.45\n7.0–7.9 | 7 | 7.45\n8.0–8.9 | 12 | 8.45\n9.0–9.9 | 10 | 9.45\n10.0–10.9 | 8 | 10.45\n11.0–11.9 | 3 | 11.45\n12.0–12.9 | 2 | 12.45\nTotal Σf = 45.\n\n(ii) Σfx = 408.25, Σfx² = 3816.31.\nMean x̄ = 408.25/45 = 9.07.\nVariance = Σfx²/Σf − x̄² = 3816.31/45 − 9.072² = 84.807 − 82.305 = 2.502.\nStandard deviation σ = √2.502 = 1.58.\nCoefficient of variation = (σ/x̄) × 100% = (1.58/9.07) × 100% ≈ 17.4%.\n\n(iii) It is a population: the data covers every one of the top 45 stocks being described, not a selection from them. (If the 45 stocks were used to represent the whole NSE market, they would be a sample.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Measures of Dispersion",
+  "type": "Essay",
+  "questionNumber": "5b",
+  "question": "(b) Two numbers a and b are to be added to the set of four numbers 2, 3, 6, 9 such that the mean is increased by 1 and the variance is increased by 2.5. Find a and b. [4 marks]",
+  "options": [],
+  "modelAnswer": "Original set: mean = 20/4 = 5.\nVariance = Σx²/n − x̄² = (4 + 9 + 36 + 81)/4 − 25 = 32.5 − 25 = 7.5.\n\nNew set of 6 numbers: mean = 6, variance = 10.\n\nSum: 20 + a + b = 6 × 6 = 36 → a + b = 16.\n\nVariance: (130 + a² + b²)/6 − 36 = 10 → 130 + a² + b² = 276 → a² + b² = 146.\n\n(a + b)² = a² + b² + 2ab → 256 = 146 + 2ab → ab = 55.\n\na and b are roots of t² − 16t + 55 = 0 → (t − 5)(t − 11) = 0.\na = 5, b = 11 (or the other way round)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Combinatorics",
+  "type": "Essay",
+  "questionNumber": "5c",
+  "question": "(c) Given that ¹⁰C₍ᵣ₋₂₎ = ¹⁰Cᵣ, find the value of r. [2 marks]",
+  "options": [],
+  "modelAnswer": "ⁿCₚ = ⁿC_q with p ≠ q means p + q = n.\n\n(r − 2) + r = 10\n2r = 12\nr = 6.\n\nCheck: ¹⁰C₄ = ¹⁰C₆ = 210 ✓."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Correlation and Regression",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "The table shows heights x and y of a sample of 12 mothers and their oldest daughters.\nHeight x of mothers (inches): 65 63 67 64 68 62 70 66 68 67 69 71\nHeight y of daughters (inches): 68 66 68 65 69 66 68 65 71 67 68 70\n(a) Construct a scatter diagram. [4 marks]",
+  "options": [],
+  "modelAnswer": "Plot mothers' height x on the horizontal axis (about 60 to 72 inches) and daughters' height y on the vertical axis (about 64 to 72 inches), using the same scale on each axis where possible.\n\nPlot the 12 points: (65, 68), (63, 66), (67, 68), (64, 65), (68, 69), (62, 66), (70, 68), (66, 65), (68, 71), (67, 67), (69, 68), (71, 70).\n\nThe points rise from bottom left to top right, so there is a positive correlation: taller mothers tend to have taller daughters.\n\nMarks are given for labelled axes with units, a suitable scale, all 12 points plotted correctly, and a title."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Normal Distribution",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) The mean life span of bulbs manufactured by a company is 1870 hours with standard deviation of 85 hours. If the life span of the bulbs is normally distributed, calculate (with the extract of the normal distribution table provided) the probability that a bulb will cease to function:\n(i) in more than 1950 hours, [2 marks]\n(ii) between 1750 hours and 1900 hours. [2 marks]\n(iii) How many bulbs would be expected to last beyond 1900 hours, if tested? [2 marks]",
+  "options": [],
+  "modelAnswer": "Z = (X − μ)/σ with μ = 1870, σ = 85.\n\n(i) Z = (1950 − 1870)/85 = 0.94.\nP(X > 1950) = 1 − Φ(0.94) = 1 − 0.8264 = 0.1736.\n\n(ii) Z₁ = (1750 − 1870)/85 = −1.41; Z₂ = (1900 − 1870)/85 = 0.35.\nP = Φ(0.35) − Φ(−1.41) = 0.6368 − 0.0793 = 0.5575.\n\n(iii) P(X > 1900) = 1 − Φ(0.35) = 1 − 0.6368 = 0.3632.\nExpected number = 0.3632 × (number of bulbs tested). For example, if 1000 bulbs are tested, about 363 would last beyond 1900 hours.\n(The question as printed does not state how many bulbs are tested.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "6c",
+  "question": "(c) If X is a discrete random variable with sample space S = {x : x = 0, 1, 2, 3, 4} and f(x) = ⁴Cₓ(½)⁴, show that f(x) defines a probability density function. [5 marks]",
+  "options": [],
+  "modelAnswer": "For f(x) to be a probability (mass) function: f(x) ≥ 0 for every x, and Σ f(x) = 1.\n\nf(0) = 1 × 1/16 = 1/16\nf(1) = 4/16\nf(2) = 6/16\nf(3) = 4/16\nf(4) = 1/16\n\nEach value is between 0 and 1, so f(x) ≥ 0.\n\nΣ f(x) = (1 + 4 + 6 + 4 + 1)/16 = 16/16 = 1.\n\nBoth conditions hold, so f(x) is a probability function (it is the binomial distribution with n = 4, p = ½)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Vectors",
+  "type": "Essay",
+  "questionNumber": "7ab",
+  "question": "Given that four coplanar forces F₁(25 N, 050°), F₂(30 N, 150°), F₃(35 N, 240°) and F₄(25 N, 330°) act on a particle P,\n(a) express each of the four coplanar forces as a column vector. [8 marks]\n(b) Find the resultant of these coplanar forces as a column vector. [3 marks]",
+  "options": [],
+  "modelAnswer": "The angles are bearings (measured clockwise from north). A force F on bearing θ has components (F sin θ, F cos θ) in the (east, north) directions.\n\n(a)\nF₁ = (25 sin 50°, 25 cos 50°) = (19.15, 16.07)\nF₂ = (30 sin 150°, 30 cos 150°) = (15.00, −25.98)\nF₃ = (35 sin 240°, 35 cos 240°) = (−30.31, −17.50)\nF₄ = (25 sin 330°, 25 cos 330°) = (−12.50, 21.65)\n\n(b) R = F₁ + F₂ + F₃ + F₄\n= (19.15 + 15.00 − 30.31 − 12.50, 16.07 − 25.98 − 17.50 + 21.65)\n= (−8.66, −5.76).\n\n|R| = √(8.66² + 5.76²) ≈ 10.4 N, on a bearing of about 236°.\n\n(If the angles are taken anticlockwise from the positive x-axis instead, the components swap: R = (−5.76, −8.66).)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Vectors",
+  "type": "Essay",
+  "questionNumber": "7c",
+  "question": "(c) If A = i − j + 3k, B = 2i + 4j + 6k and C = 3i − 5j + 2k, evaluate\n(i) (A × B) × C [2 marks]\n(ii) A · (B × C) [2 marks]",
+  "options": [],
+  "modelAnswer": "(i) A × B = |i j k; 1 −1 3; 2 4 6|\n= i(−6 − 12) − j(6 − 6) + k(4 + 2) = −18i + 0j + 6k.\n\n(A × B) × C = |i j k; −18 0 6; 3 −5 2|\n= i(0 + 30) − j(−36 − 18) + k(90 − 0) = 30i + 54j + 90k.\n\n(ii) B × C = |i j k; 2 4 6; 3 −5 2|\n= i(8 + 30) − j(4 − 18) + k(−10 − 12) = 38i + 14j − 22k.\n\nA · (B × C) = (1)(38) + (−1)(14) + (3)(−22) = 38 − 14 − 66 = −42."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Forces and Equilibrium",
+  "type": "Essay",
+  "questionNumber": "8a",
+  "question": "(a) Calculate, correct to the nearest degree, the angle between two forces of magnitude 19 N and 21 N, if the resultant of the two forces has a magnitude of 37 N. [6 marks]",
+  "options": [],
+  "modelAnswer": "R² = P² + Q² + 2PQ cos θ.\n\n37² = 19² + 21² + 2(19)(21) cos θ\n1369 = 361 + 441 + 798 cos θ\n798 cos θ = 567\ncos θ = 0.7105\nθ = 44.7° ≈ 45°."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Forces and Equilibrium",
+  "type": "Essay",
+  "questionNumber": "8b",
+  "question": "(b) A mass of 4 kg hangs on a light inextensible string, fixed at points A and B, such that the object rests in equilibrium with the strings inclined at 30° and 45° (to the horizontal) at A and B respectively. Find the tensions in the strings. (g = 10 m/s²) [4 marks]",
+  "options": [],
+  "modelAnswer": "Weight = 4 × 10 = 40 N. Let T₁ be the tension in the string at 30° and T₂ at 45°.\n\nResolve horizontally: T₁ cos 30° = T₂ cos 45° → T₂ = T₁ (√3/2)/(√2/2) = T₁√(3/2).\n\nResolve vertically: T₁ sin 30° + T₂ sin 45° = 40\nT₁(1/2) + T₁√(3/2)(√2/2) = 40\nT₁(1/2 + √3/2) = 40\nT₁ = 80/(1 + √3) ≈ 29.3 N.\n\nT₂ = 29.28 × 1.2247 ≈ 35.9 N.\n\n(Lami's theorem gives the same result: T₁/sin 135° = T₂/sin 120° = 40/sin 105°.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Equilibrium of Rigid Bodies",
+  "type": "Essay",
+  "questionNumber": "8c",
+  "question": "(c) A uniform bar of mass 40 kg is 10 m long and has weights 25 N and 30 N suspended from its ends.\n(i) At what point must the bar be pivoted for it to rest in equilibrium horizontally? [3 marks]\n(ii) What is the reaction on this pivot? (g = 10 m/s²) [2 marks]",
+  "options": [],
+  "modelAnswer": "Weight of bar = 40 × 10 = 400 N, acting at its midpoint (5 m from each end).\nLet the pivot be x m from the end carrying 25 N.\n\n(i) Take moments about the pivot (anticlockwise = clockwise):\n25x = 400(5 − x) + 30(10 − x)\n25x = 2000 − 400x + 300 − 30x\n455x = 2300\nx = 5.05 m from the 25 N end (about 4.95 m from the 30 N end).\n\n(ii) Resolve vertically: Reaction = 25 + 400 + 30 = 455 N (upwards)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Marginal Concepts",
+  "type": "Essay",
+  "questionNumber": "9a",
+  "question": "(a) The demand function q₁ for beans and yam is given in terms of their prices p₁ and p₂ respectively as q₁ = 30 + 2p₁ − p₂. Given that p₁ = ₦7 and ₦9, determine\n(i) the price elasticity of demand for beans; [3 marks]\n(ii) the cross elasticity of demand for beans. [2 marks]",
+  "options": [],
+  "modelAnswer": "At p₁ = 7, p₂ = 9: q₁ = 30 + 14 − 9 = 35.\n\n(i) Price elasticity = (∂q₁/∂p₁)(p₁/q₁) = 2 × 7/35 = 0.4.\n\n(ii) Cross elasticity = (∂q₁/∂p₂)(p₂/q₁) = (−1) × 9/35 ≈ −0.26.\nIt is negative, so beans and yam behave as complements."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Mathematics of Finance",
+  "type": "Essay",
+  "questionNumber": "9b",
+  "question": "(b) If an interest on a sum of money is compounded at a rate of 4% annually, find\n(i) how many years it will take the sum to be 4 times itself, correct to the nearest year; [3 marks]\n(ii) the rate, to the nearest whole number, if the sum is doubled within 10 years. [3 marks]",
+  "options": [],
+  "modelAnswer": "A = P(1 + r)ⁿ.\n\n(i) 4P = P(1.04)ⁿ → 1.04ⁿ = 4\nn = log 4 / log 1.04 = 0.6021/0.01703 ≈ 35.3\nn ≈ 35 years.\n\n(ii) 2P = P(1 + r)¹⁰ → (1 + r)¹⁰ = 2\n1 + r = 2^(1/10) = 1.0718\nr ≈ 7.18% ≈ 7% per annum."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Linear Programming",
+  "type": "Essay",
+  "questionNumber": "9c",
+  "question": "(c) Maximize the function q = 12a + 15b subject to the constraints 4a + 5b ≤ 20, where a ≥ 0, b ≥ 0. [4 marks]",
+  "options": [],
+  "modelAnswer": "The feasible region is the triangle with corners (0, 0), (5, 0) and (0, 4).\n\nq at each corner:\n(0, 0): q = 0\n(5, 0): q = 60\n(0, 4): q = 60\n\nMaximum q = 60. Because q = 3(4a + 5b) is parallel to the constraint line, every point on the line 4a + 5b = 20 between (5, 0) and (0, 4) gives the maximum value of 60."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Linear Programming",
+  "type": "Essay",
+  "questionNumber": "10ab",
+  "question": "A pharmaceutical company is formulating a drug which must contain three chemicals in the following proportion: chemical P at least 7 units, chemical Q not more than 10 units and chemical R at least 15 units. The company gets chemical supplies from two companies: company A supplies chemical X, which contains 2 units of P, 1 unit of Q and 1 unit of R; company B supplies chemical Y, which contains 1 unit each of P and Q, and 3 units of R. X sells for ₦24 per kg while Y sells for ₦30 per kg.\n(a) State the objective function and outline the constraints. [2½ marks]\n(b) (i) Solve the problem graphically. [5 marks]\n(ii) What kilogram of x and y should the pharmaceutical company buy to minimize cost? [½ mark]",
+  "options": [],
+  "modelAnswer": "(a) Let x kg of X and y kg of Y be bought.\nMinimize C = 24x + 30y\nsubject to:\nP: 2x + y ≥ 7\nQ: x + y ≤ 10\nR: x + 3y ≥ 15\nx ≥ 0, y ≥ 0.\n\n(b)(i) Draw the lines 2x + y = 7 (through (3.5, 0) and (0, 7)), x + y = 10 (through (10, 0) and (0, 10)) and x + 3y = 15 (through (15, 0) and (0, 5)). The feasible region lies above 2x + y = 7 and x + 3y = 15, and below x + y = 10.\n\nCorner points:\n2x + y = 7 and x + 3y = 15 → x = 1.2, y = 4.6\n(0, 7) on 2x + y = 7 and the y-axis\n(0, 10) on x + y = 10 and the y-axis\nx + y = 10 and x + 3y = 15 → x = 7.5, y = 2.5\n\nCost at each corner:\n(1.2, 4.6): C = 28.8 + 138 = ₦166.80\n(0, 7): C = ₦210\n(0, 10): C = ₦300\n(7.5, 2.5): C = 180 + 75 = ₦255\n\n(ii) Minimum cost is ₦166.80 when the company buys 1.2 kg of X and 4.6 kg of Y."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "category": "Mathematics of Finance",
+  "type": "Essay",
+  "questionNumber": "10c",
+  "question": "(c) At what rate per annum compounded interest will the sum of ₦2000 mature to ₦3000 in 4 years if the interest is reckoned half-yearly? [7 marks]",
+  "options": [],
+  "modelAnswer": "Half-yearly compounding: 8 periods, rate r/2 per period.\n\n3000 = 2000(1 + r/2)⁸\n(1 + r/2)⁸ = 1.5\n1 + r/2 = 1.5^(1/8) = 1.0520\nr/2 = 0.0520\nr = 0.1040 ≈ 10.4% per annum."
+ }
+]

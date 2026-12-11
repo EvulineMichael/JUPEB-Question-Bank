@@ -26,7 +26,8 @@ const EXAM_PERKS = {
   ijmb: 'Essay past questions with step-by-step model answers, and quizzes you mark yourself.'
 };
 const EXAM_ADD_PRICE = '₦3,000';
-const EXAM_NEW_PRICE = '₦5,000';   // one exam for a new student; also what a student pays once their year has ended
+const EXAM_BOTH_PRICE = '₦8,000';   // renewing JUPEB and IJMB together
+const EXAM_NEW_PRICE = '₦5,000';   // one exam for a new student; also what a student pays once their access has ended
 const EXAM_PAY = { bank: 'Moniepoint', account: '5282798033', name: 'Michael Evuline', whatsapp: '2349035801863' };
 const EXAM_PREF_KEY = 'qb_current_exam';
 
@@ -130,16 +131,25 @@ function showExamLock(target) {
   const T = EXAM_LABELS[target], C = EXAM_LABELS[current];
   let email = '';
   try { email = (firebase.auth().currentUser || {}).email || ''; } catch (e) { /* not signed in */ }
-  // Had this exam before and the year ran out: they buy it again like a new student
+  // Had this exam before and access ran out: they buy it again like a new student
   const endedOn = (window.accessUntilDates || {})[target];
   const ended = !!endedOn && typeof todayInNigeria === 'function' && endedOn < todayInNigeria();
   const price = ended ? EXAM_NEW_PRICE : EXAM_ADD_PRICE;
   const endedText = ended ? ((typeof formatAccessDate === 'function') ? formatAccessDate(endedOn) : endedOn) : '';
   const message = ended
-    ? `Hello, my ${T} access on ${SITE_NAME} ended and I want another year. My Gmail is ${email || '(your Gmail)'}. Here is my ${price} payment receipt:`
+    ? `Hello, my ${T} access on ${SITE_NAME} ended and I want to renew. My Gmail is ${email || '(your Gmail)'}. Here is my ${price} payment receipt:`
     : `Hello, I want to add ${T} to my ${SITE_NAME} account. My Gmail is ${email || '(your Gmail)'}. Here is my ${price} payment receipt:`;
   const waLink = `https://wa.me/${EXAM_PAY.whatsapp}?text=${encodeURIComponent(message)}`;
 
+  const overlay = examOverlay();
+  overlay.innerHTML = examLockCard(target, current, T, C, ended, endedText, price, email, waLink);
+  overlay.classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+  if (typeof closeSidebar === 'function') closeSidebar();   // close the drawer on phones
+}
+
+// The pop-up used for both "locked" and "renew" (styles: exam-mode.css .exam-lock)
+function examOverlay() {
   let overlay = document.getElementById('exam-lock');
   if (!overlay) {
     overlay = document.createElement('div');
@@ -156,12 +166,16 @@ function showExamLock(target) {
     });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideExamLock(); });
   }
-  overlay.innerHTML = `
+  return overlay;
+}
+
+function examLockCard(target, current, T, C, ended, endedText, price, email, waLink) {
+  return `
     <div class="exam-lock-card" role="dialog" aria-modal="true" aria-labelledby="exam-lock-title">
       <div class="exam-lock-icon" aria-hidden="true">${ended ? '⏳' : '🔒'}</div>
       <h2 id="exam-lock-title">${ended ? `Your ${T} access has ended` : `${T} is locked`}</h2>
       <p class="exam-lock-sub">${ended
-        ? `It ended on ${examEsc(endedText)}. Get another full year of ${T} for <strong>${price}</strong>. You keep ${C} too.`
+        ? `It ended on ${examEsc(endedText)}. Renew ${T} for 3 months for <strong>${price}</strong>. You keep ${C} too.`
         : `Add ${T} to your account for <strong>${price}</strong>. You keep ${C} too.`}</p>
       <p class="exam-lock-perks">${examEsc(EXAM_PERKS[target])}</p>
       <ol class="exam-lock-steps">
@@ -173,9 +187,81 @@ function showExamLock(target) {
       <a class="exam-lock-wa" href="${waLink}" target="_blank" rel="noopener">Send receipt on WhatsApp</a>
       <button type="button" class="exam-lock-back" data-lock-close>Back to ${C}</button>
     </div>`;
+}
+
+// ----- "Your access ends soon" banner on the dashboard -----
+// Shows from 14 days before an exam's end date. Renewing early adds 3 months
+// to the current end date (admin.html works that out), so nothing is lost.
+// "Not now" hides it until tomorrow. Slot: #renew-banner in index.html.
+const RENEW_DAYS = 14;
+const RENEW_HIDE_KEY = 'qb_renew_hidden_on';
+
+// Exams on this account ending in the next 14 days: [{ exam, until, days }]
+function examsEndingSoon() {
+  const until = window.accessUntilDates || {};
+  if (typeof todayInNigeria !== 'function') return [];
+  const today = todayInNigeria();
+  const dayMs = 24 * 60 * 60 * 1000;
+  return userExamList().filter(e => until[e] && until[e] >= today).map(e => ({
+    exam: e, until: until[e],
+    days: Math.round((Date.parse(until[e] + 'T00:00:00Z') - Date.parse(today + 'T00:00:00Z')) / dayMs)
+  })).filter(x => x.days <= RENEW_DAYS);
+}
+function renewPrice(count) { return count > 1 ? EXAM_BOTH_PRICE : EXAM_NEW_PRICE; }
+function renewWhen(days) { return days === 0 ? 'today' : days === 1 ? 'tomorrow' : `in ${days} days`; }
+
+function renderRenewBanner() {
+  const slot = document.getElementById('renew-banner');
+  if (!slot) return;
+  const soon = examsEndingSoon();
+  if (!soon.length || localStorage.getItem(RENEW_HIDE_KEY) === todayInNigeria()) { slot.hidden = true; slot.innerHTML = ''; return; }
+  const first = soon.reduce((a, b) => (a.days <= b.days ? a : b));
+  const names = soon.map(x => EXAM_LABELS[x.exam]).join(' and ');
+  const date = (typeof formatAccessDate === 'function') ? formatAccessDate(first.until) : first.until;
+  slot.innerHTML = `
+    <div class="renew-banner-text">
+      <strong>Your ${names} access ends ${renewWhen(first.days)}</strong>
+      <span>Last day: ${examEsc(date)}. Renew now and your new 3 months start when this ends.</span>
+    </div>
+    <div class="renew-banner-actions">
+      <button type="button" class="renew-banner-btn" onclick="showRenew()">Renew · ${renewPrice(soon.length)}</button>
+      <button type="button" class="renew-banner-later" onclick="hideRenewBanner()">Not now</button>
+    </div>`;
+  slot.hidden = false;
+}
+function hideRenewBanner() {
+  localStorage.setItem(RENEW_HIDE_KEY, todayInNigeria());
+  renderRenewBanner();
+}
+
+function showRenew() {
+  const soon = examsEndingSoon();
+  if (!soon.length) return;
+  let email = '';
+  try { email = (firebase.auth().currentUser || {}).email || ''; } catch (e) { /* not signed in */ }
+  const names = soon.map(x => EXAM_LABELS[x.exam]).join(' and ');
+  const price = renewPrice(soon.length);
+  const dates = soon.map(x => `${EXAM_LABELS[x.exam]} ends ${examEsc((typeof formatAccessDate === 'function') ? formatAccessDate(x.until) : x.until)}`).join('. ');
+  const message = `Hello, I want to renew ${names} on ${SITE_NAME} for 3 months. My Gmail is ${email || '(your Gmail)'}. Here is my ${price} payment receipt:`;
+  const waLink = `https://wa.me/${EXAM_PAY.whatsapp}?text=${encodeURIComponent(message)}`;
+  const overlay = examOverlay();
+  overlay.innerHTML = `
+    <div class="exam-lock-card" role="dialog" aria-modal="true" aria-labelledby="exam-lock-title">
+      <div class="exam-lock-icon" aria-hidden="true">⏳</div>
+      <h2 id="exam-lock-title">Renew ${names}</h2>
+      <p class="exam-lock-sub">${dates}. Renew for <strong>${price}</strong> and you get 3 more months, added on after your current end date.</p>
+      <ol class="exam-lock-steps">
+        <li>Pay <strong>${price}</strong> to <strong>${EXAM_PAY.bank} ${EXAM_PAY.account}</strong> (${EXAM_PAY.name})
+          <button type="button" class="exam-lock-copy" data-copy="${EXAM_PAY.account}">Copy</button></li>
+        <li>Send the receipt on WhatsApp with your Gmail address${email ? ` (<strong>${examEsc(email)}</strong>)` : ''}.</li>
+        <li>Once we've renewed you, your new end date shows in Settings.</li>
+      </ol>
+      <a class="exam-lock-wa" href="${waLink}" target="_blank" rel="noopener">Send receipt on WhatsApp</a>
+      <button type="button" class="exam-lock-back" data-lock-close>Not now</button>
+    </div>`;
   overlay.classList.add('is-open');
   document.body.style.overflow = 'hidden';
-  if (typeof closeSidebar === 'function') closeSidebar();   // close the drawer on phones
+  if (typeof closeSidebar === 'function') closeSidebar();
 }
 
 function hideExamLock() {

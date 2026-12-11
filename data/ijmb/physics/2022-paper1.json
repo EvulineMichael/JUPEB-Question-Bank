@@ -1,0 +1,200 @@
+[
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Physical Quantities and Units",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "Section A. Obtain the dimensions of the following quantities: density, acceleration, momentum and pressure.",
+  "options": [],
+  "modelAnswer": "Density = mass/volume = M/L³ → [ML⁻³].\nAcceleration = velocity/time = (L/T)/T → [LT⁻²].\nMomentum = mass × velocity → [MLT⁻¹].\nPressure = force/area = (MLT⁻²)/L² → [ML⁻¹T⁻²]."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Circular and Oscillatory Motions",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "(a) Write down one similarity and one difference between speed and velocity.\n(b) A simple pendulum of length L, mass m oscillating at an angle θ. Sketch the pendulum and indicate the points of maximum kinetic energy, maximum potential energy and maximum velocity.",
+  "options": [],
+  "modelAnswer": "(a) Similarity: both measure how fast a body moves; both have the unit m/s (dimension LT⁻¹).\nDifference: speed is a scalar (magnitude only: distance/time); velocity is a vector (magnitude and direction: displacement/time).\n\n(b) Sketch: a bob of mass m hanging from a fixed point by a string of length L, swinging through an arc between two extreme positions A and C, each at angle θ to the vertical, passing through the lowest (equilibrium) point B.\n- Maximum potential energy: at the extreme positions A and C (highest points, where the bob momentarily stops; height h = L(1 − cos θ) above B).\n- Maximum kinetic energy: at the lowest point B (equilibrium position).\n- Maximum velocity: also at B, v = √(2gL(1 − cos θ)).\nAt A and C the velocity and kinetic energy are zero."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Elasticity",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "(a) Define the following terms: longitudinal strain, volume strain and shearing strain.\n(b) A wire 1 m long and 1 mm in radius is stretched 0.60 mm when a load of 20 kg hangs from it. Calculate the strain and the force constant of the wire. (g = 10 m s⁻²)",
+  "options": [],
+  "modelAnswer": "(a) Longitudinal (tensile) strain: the ratio of the change in length to the original length, ΔL/L.\nVolume (bulk) strain: the ratio of the change in volume to the original volume, ΔV/V.\nShearing strain: the angle of deformation (in radians) produced when a tangential force changes the shape of a body; equal to the relative displacement of two layers divided by their separation.\n\n(b) Strain = extension/original length = 0.60 × 10⁻³ m / 1 m = 6.0 × 10⁻⁴ (no unit).\nForce F = mg = 20 × 10 = 200 N.\nForce constant k = F/e = 200/(0.60 × 10⁻³) = 3.33 × 10⁵ N m⁻¹."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Hydrostatics",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "The surface tension of a liquid is 5 N m⁻¹. If a thin film of area 0.002 m² is formed on a loop, calculate its surface energy. State two factors and the effect of each factor on surface tension.",
+  "options": [],
+  "modelAnswer": "A film has two surfaces, so the total surface area = 2 × 0.002 = 0.004 m².\nSurface energy = surface tension × area = 5 × 0.004 = 0.02 J.\n(The paper prints 'diameter 0.002 m²'; the unit m² shows it is the area of the film.)\n\nFactors affecting surface tension:\n1. Temperature: surface tension decreases as temperature increases (it becomes zero at the critical temperature).\n2. Impurities/contamination: soluble substances such as soap or detergent reduce surface tension; highly soluble inorganic salts (e.g. NaCl) slightly increase it.\n3. Nature of the liquid and the medium above its surface."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "What is the change in volume and the percentage change in volume of a spherical container made of brass of radius 8.0 cm when heated from 0 °C to 100 °C? Take the linear expansivity of brass as 1.9 × 10⁻⁵ °C⁻¹.",
+  "options": [],
+  "modelAnswer": "Cubic expansivity γ = 3α = 3 × 1.9 × 10⁻⁵ = 5.7 × 10⁻⁵ °C⁻¹.\nOriginal volume V = (4/3)πr³ = (4/3)π(0.080)³ = 2.145 × 10⁻³ m³.\nΔθ = 100 °C.\n\nChange in volume ΔV = Vγ Δθ = 2.145 × 10⁻³ × 5.7 × 10⁻⁵ × 100 = 1.22 × 10⁻⁵ m³ (about 12.2 cm³).\n\nPercentage change = (ΔV/V) × 100% = γ Δθ × 100% = 5.7 × 10⁻⁵ × 100 × 100% = 0.57%."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "Assume a Carnot engine takes 10³ J of heat from a reservoir at 827 °C and exhausts it to a sink at 27 °C. Find the work done by the engine and its efficiency.",
+  "options": [],
+  "modelAnswer": "T₁ = 827 + 273 = 1100 K; T₂ = 27 + 273 = 300 K.\n\nEfficiency η = 1 − T₂/T₁ = 1 − 300/1100 = 0.727 = 72.7%.\n\nWork done W = η × Q₁ = 0.727 × 10³ = 727 J.\n(Heat rejected to the sink = 1000 − 727 = 273 J.)"
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "7",
+  "question": "Calculate the total heat required to raise the temperature of a 1.8 kg copper calorimeter containing 2.0 kg of water from 20 °C to 100 °C. (Specific heat capacity of water = 4200 J kg⁻¹ K⁻¹)",
+  "options": [],
+  "modelAnswer": "Temperature rise Δθ = 100 − 20 = 80 °C.\n\nHeat for the water = mcΔθ = 2.0 × 4200 × 80 = 672 000 J.\nHeat for the copper calorimeter = 1.8 × 400 × 80 = 57 600 J (specific heat capacity of copper ≈ 400 J kg⁻¹ K⁻¹, not given in the paper's table).\n\nTotal heat = 672 000 + 57 600 = 729 600 J ≈ 7.3 × 10⁵ J."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "8",
+  "question": "Find the change in entropy when 50 kg of water is converted from liquid to vapour at 100 °C. (Latent heat of vaporisation = 2.2 × 10⁶ J kg⁻¹)",
+  "options": [],
+  "modelAnswer": "At constant temperature, ΔS = Q/T.\nQ = mL = 50 × 2.2 × 10⁶ = 1.1 × 10⁸ J.\nT = 100 + 273 = 373 K.\nΔS = 1.1 × 10⁸ / 373 = 2.95 × 10⁵ J K⁻¹ (an increase in entropy)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Waves",
+  "type": "Essay",
+  "questionNumber": "9",
+  "question": "Given a harmonic wave represented by y = 0.34 cos(3000t + 0.74), where y and t are in metres and seconds respectively, deduce the amplitude, angular frequency, frequency, period and the phase angle of the wave.",
+  "options": [],
+  "modelAnswer": "Compare with y = A cos(ωt + φ):\nAmplitude A = 0.34 m.\nAngular frequency ω = 3000 rad s⁻¹.\nFrequency f = ω/2π = 3000/(2π) = 477 Hz.\nPeriod T = 1/f = 2π/ω = 2.09 × 10⁻³ s.\nPhase angle φ = 0.74 rad (about 42.4°)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Sound Waves",
+  "type": "Essay",
+  "questionNumber": "10",
+  "question": "What is the increase in the velocity of sound for a 1 °C rise in temperature, if the velocity at 0 °C is 330 m s⁻¹?",
+  "options": [],
+  "modelAnswer": "The velocity of sound in air is proportional to the square root of the absolute temperature: v ∝ √T.\nv₁/v₀ = √(T₁/T₀) = √(274/273).\nv₁ = 330 × √(274/273) = 330.60 m s⁻¹.\nIncrease = 330.60 − 330 ≈ 0.60 m s⁻¹ per °C.\n(Approximation: Δv ≈ v₀ × 1/(2 × 273) = 0.60 m s⁻¹.)"
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Dynamics (Newton's Laws and Forces)",
+  "type": "Essay",
+  "questionNumber": "11a",
+  "question": "Section B: Mechanics.\n11a (i) State the principle of conservation of linear momentum. Explain whether the principle applies in the cases of elastic collisions and inelastic collisions.\n(ii) What do you understand by the term 'coefficient of restitution'? State the factor(s) upon which it depends. Write down its range in the case of perfectly elastic collision, inelastic collision and perfectly inelastic collision.\n(iii) Consider two bodies of masses m₁ and m₂ (m₁ ≠ m₂) moving with initial velocities u₁ and u₂ in the same direction, and they collide such that after collision their final velocities are v₁ and v₂ respectively. Use this information to derive the relation for the coefficient of restitution. Hence, reduce the equation to the perfectly elastic collision, inelastic collision and perfectly inelastic collision.\n(iv) Two balls of masses 2 kg and 4 kg are moved towards each other with velocities 4 m s⁻¹ and 2 m s⁻¹ respectively on a frictionless surface. After collision, the 2 kg ball returns back with velocity 2 m s⁻¹. Find the velocity of the 4 kg ball after collision and the coefficient of restitution e.",
+  "options": [],
+  "modelAnswer": "(i) Principle of conservation of linear momentum: when no external force acts on a system of colliding bodies, the total linear momentum before collision equals the total linear momentum after collision.\nIt applies to BOTH elastic and inelastic collisions, because the collision forces are internal (equal and opposite, by Newton's third law). Kinetic energy, however, is conserved only in elastic collisions.\n\n(ii) The coefficient of restitution e is the ratio of the relative velocity of separation after collision to the relative velocity of approach before collision: e = (v₂ − v₁)/(u₁ − u₂). It depends on the materials (nature) of the colliding bodies (their elasticity), and to some extent on their shapes and the speed of impact.\nPerfectly elastic collision: e = 1.\nInelastic collision: 0 < e < 1.\nPerfectly inelastic collision: e = 0 (bodies stick together).\n\n(iii) Momentum: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.\nFor an elastic collision, kinetic energy is also conserved: ½m₁u₁² + ½m₂u₂² = ½m₁v₁² + ½m₂v₂².\nRearranging: m₁(u₁ − v₁) = m₂(v₂ − u₂) … (1); m₁(u₁² − v₁²) = m₂(v₂² − u₂²) … (2).\nDividing (2) by (1): u₁ + v₁ = u₂ + v₂, so (v₂ − v₁) = (u₁ − u₂).\nIn general (Newton's experimental law): v₂ − v₁ = e(u₁ − u₂), i.e. e = (v₂ − v₁)/(u₁ − u₂).\n- Perfectly elastic: e = 1 → v₂ − v₁ = u₁ − u₂ (speed of separation equals speed of approach; KE conserved).\n- Inelastic: 0 < e < 1 → v₂ − v₁ < u₁ − u₂ (some KE lost).\n- Perfectly inelastic: e = 0 → v₁ = v₂ = V (they move together): m₁u₁ + m₂u₂ = (m₁ + m₂)V.\n\n(iv) Take the 2 kg ball's initial direction as positive: u₁ = +4, u₂ = −2, v₁ = −2.\nMomentum: 2(4) + 4(−2) = 2(−2) + 4v₂\n8 − 8 = −4 + 4v₂ → v₂ = 1 m s⁻¹ (in the original direction of the 2 kg ball, i.e. the 4 kg ball reverses).\ne = (v₂ − v₁)/(u₁ − u₂) = (1 − (−2))/(4 − (−2)) = 3/6 = 0.5."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "The Gravitational Field",
+  "type": "Essay",
+  "questionNumber": "11b",
+  "question": "11b (i) Differentiate between the centre of gravity (c.g.) and centre of mass (c.m.) of an object.\n(ii) With the help of sketch geometrical diagrams, locate the position of the c.g. for the following bodies: uniform solid sphere, triangular plane lamina, rectangular block, piece of stone.\n(iii) Assuming the earth to be a sphere of uniform density of radius 6.38 × 10⁶ m, the gravitational constant to be 6.67 × 10⁻¹¹ N m² kg⁻², and acceleration due to gravity on the surface to be 10 m s⁻², calculate the mass of the earth. Hence find the density of the earth.\n(iv) Consider a ball thrown down from the top of a 40 m tall building with an initial velocity of 8.0 m s⁻¹. Find the time taken for the ball to reach the ground and the velocity on impact.",
+  "options": [],
+  "modelAnswer": "(i) The centre of gravity is the point through which the resultant weight of a body acts. The centre of mass is the point at which the whole mass of a body may be considered to be concentrated (the average position of its mass). In a uniform gravitational field they coincide; they differ only for very large bodies in a non-uniform field. The c.m. exists even where there is no gravity; the c.g. depends on gravity.\n\n(ii)\n- Uniform solid sphere: at its geometric centre.\n- Triangular lamina: at the centroid, the point where the three medians (lines from each vertex to the midpoint of the opposite side) intersect, one-third of the way up each median from the side.\n- Rectangular block: at the intersection of its diagonals (the centre of the block).\n- Irregular piece of stone (or lamina): found experimentally by suspending it freely from two or three different points with a plumb line; the c.g. is where the vertical lines intersect.\n(Sketch each body showing these constructions.)\n\n(iii) g = GM/R² → M = gR²/G = 10 × (6.38 × 10⁶)² / 6.67 × 10⁻¹¹ = 6.10 × 10²⁴ kg.\nVolume = (4/3)πR³ = (4/3)π(6.38 × 10⁶)³ = 1.088 × 10²¹ m³.\nDensity ρ = M/V = 6.10 × 10²⁴ / 1.088 × 10²¹ = 5.61 × 10³ kg m⁻³.\n\n(iv) Taking downward as positive: u = 8.0 m s⁻¹, s = 40 m, g = 10 m s⁻².\ns = ut + ½gt² → 40 = 8t + 5t² → 5t² + 8t − 40 = 0.\nt = [−8 + √(64 + 800)]/10 = (−8 + 29.39)/10 = 2.14 s.\nv = u + gt = 8 + 10(2.14) = 29.4 m s⁻¹ (or v² = u² + 2gs = 64 + 800 = 864, v = 29.4 m s⁻¹)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Work, Energy and Power",
+  "type": "Essay",
+  "questionNumber": "12a",
+  "question": "12a (i) Briefly explain with examples: conservative forces and non-conservative forces.\n(ii) Prove that for a given velocity of projection, the horizontal range is the same for two angles of projection α and (90° − α).\n(iii) A body projected from the ground with a velocity u at an angle θ with the horizontal: the horizontal and vertical distances covered in time t are x = (u cos θ)t and y = (u sin θ)t − ½gt². Derive the equation of trajectory. Also define the term trajectory.\n(iv) An object is thrown with a velocity of 20 m s⁻¹ at an angle of 30° to the horizontal from the top of a building 15 m high. Calculate the maximum height reached by the object above the ground.",
+  "options": [],
+  "modelAnswer": "(i) A conservative force is one for which the work done in moving a body between two points does not depend on the path taken, and the work done around a closed path is zero; mechanical energy is conserved. Examples: gravitational force, elastic spring force, electrostatic force.\nA non-conservative force is one for which the work done depends on the path; work done around a closed path is not zero and mechanical energy is dissipated (usually as heat). Examples: friction, air resistance, viscous drag.\n\n(ii) Range R = u² sin 2α / g.\nFor angle (90° − α): R′ = u² sin 2(90° − α)/g = u² sin(180° − 2α)/g = u² sin 2α/g = R, since sin(180° − x) = sin x. So complementary angles give the same range (e.g. 30° and 60°).\n\n(iii) From x = (u cos θ)t: t = x/(u cos θ).\nSubstitute into y: y = (u sin θ)(x/(u cos θ)) − ½g(x/(u cos θ))²\ny = x tan θ − gx²/(2u² cos² θ).\nThis is of the form y = ax − bx², a parabola: the trajectory of a projectile is parabolic.\nTrajectory: the path followed by a projectile through space.\n\n(iv) Vertical component of velocity u_y = 20 sin 30° = 10 m s⁻¹.\nExtra height above the building h = u_y²/(2g) = 100/20 = 5 m.\nMaximum height above the ground = 15 + 5 = 20 m."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Circular and Oscillatory Motions",
+  "type": "Essay",
+  "questionNumber": "12b",
+  "question": "12b (i) What is meant by a rigid body? Given a circular disc of mass m and radius r set rolling on a table, if its angular velocity is ω, show that its total energy E = ¾mr²ω².\n(ii) An object of mass 50 g is moving with a momentum of 10 N s. If a force of 0.2 N acts on it in the direction of motion of the object for 10 seconds, calculate the change in its kinetic energy.\n(iii) What is meant by the statement that a body is in equilibrium? State and define the types of equilibrium.\n(iv) A particle moves in a potential region defined by U = (2x² − x + 200) J. Determine the force acting on the particle at x = √2 m. At what value(s) of x does its state of equilibrium occur?",
+  "options": [],
+  "modelAnswer": "(i) A rigid body is a body in which the distance between any two particles remains fixed, whatever forces act on it (it does not deform).\nA rolling disc has translational and rotational kinetic energy:\nE = ½mv² + ½Iω², with v = rω (rolling without slipping) and I = ½mr² for a disc.\nE = ½m(rω)² + ½(½mr²)ω² = ½mr²ω² + ¼mr²ω² = ¾mr²ω². Shown.\n\n(ii) m = 0.05 kg, initial momentum p₁ = 10 N s.\nImpulse = Ft = 0.2 × 10 = 2 N s, so p₂ = 12 N s.\nKE = p²/2m.\nKE₁ = 10²/(2 × 0.05) = 1000 J.\nKE₂ = 12²/(2 × 0.05) = 1440 J.\nChange in KE = 1440 − 1000 = 440 J.\n\n(iii) A body is in equilibrium when the resultant force and the resultant moment (torque) acting on it are both zero, so it remains at rest or moves with uniform velocity.\nTypes:\n1. Stable equilibrium: when slightly displaced, the body returns to its original position (its c.g. rises when displaced; potential energy is a minimum), e.g. a cone resting on its base.\n2. Unstable equilibrium: when slightly displaced, the body moves further away (its c.g. falls; PE is a maximum), e.g. a cone balanced on its apex.\n3. Neutral equilibrium: when displaced, the body stays in its new position (c.g. stays at the same height), e.g. a cone or ball lying on its side on a flat surface.\n\n(iv) F = −dU/dx = −(4x − 1) = 1 − 4x.\nAt x = √2 m: F = 1 − 4√2 = −4.66 N (directed towards negative x).\nEquilibrium when F = 0: 1 − 4x = 0 → x = 0.25 m.\nd²U/dx² = 4 > 0, so U is a minimum there: stable equilibrium."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Elasticity",
+  "type": "Essay",
+  "questionNumber": "13a",
+  "question": "Section C: Heat and Behaviour of Matter.\n13a (i) State the mathematical expression of Hooke's law and explain the term elastic limit.\n(ii) Define the term fluid with examples. Consider a metallic sphere of radius a and density ρ falling under gravity in a liquid of density σ. Sketch the diagram and indicate all the possible forces acting on the sphere. Hence, prove that the terminal velocity of the sphere is given by v = 2a²(ρ − σ)g / 9η.",
+  "options": [],
+  "modelAnswer": "(i) Hooke's law: the extension of an elastic material is directly proportional to the applied force, provided the elastic limit is not exceeded: F = ke (or stress ∝ strain, stress = E × strain), where k is the force constant.\nElastic limit: the maximum load (stress) a material can take and still return to its original length when the load is removed; beyond it the material is permanently deformed.\n\n(ii) A fluid is a substance that can flow and takes the shape of its container: liquids and gases, e.g. water, oil, air.\nDiagram: a sphere in a liquid with three forces: weight W acting downward; upthrust U acting upward; viscous drag F (Stokes' force) acting upward, opposite to the motion.\nW = (4/3)πa³ρg\nU = (4/3)πa³σg (weight of liquid displaced)\nF = 6πηav (Stokes' law)\nAt terminal velocity the acceleration is zero, so W = U + F:\n(4/3)πa³ρg = (4/3)πa³σg + 6πηav\n6πηav = (4/3)πa³g(ρ − σ)\nv = (4/3)πa³g(ρ − σ) / (6πηa) = 2a²(ρ − σ)g / 9η. Proved."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Hydrodynamics",
+  "type": "Essay",
+  "questionNumber": "13b",
+  "question": "13b (i) The radius of a fluid pipe decreases from 23 cm to 16 cm. If the average velocity in the wider portion is 12 m s⁻¹, find the average velocity in the narrower region.\n(ii) A wire 1 m long and 1 mm in radius stretches 0.6 mm when a load of 20 kg hangs from it. Calculate the tensile stress, tensile strain, Young's modulus and force constant for the wire.",
+  "options": [],
+  "modelAnswer": "(i) Equation of continuity: A₁v₁ = A₂v₂ → πr₁²v₁ = πr₂²v₂.\nv₂ = v₁ (r₁/r₂)² = 12 × (23/16)² = 12 × 2.066 = 24.8 m s⁻¹.\n\n(ii) F = 20 × 10 = 200 N; A = π(1 × 10⁻³)² = 3.14 × 10⁻⁶ m².\nTensile stress = F/A = 200/3.14 × 10⁻⁶ = 6.37 × 10⁷ N m⁻².\nTensile strain = e/L = 0.6 × 10⁻³/1 = 6.0 × 10⁻⁴.\nYoung's modulus E = stress/strain = 6.37 × 10⁷/6.0 × 10⁻⁴ = 1.06 × 10¹¹ N m⁻².\nForce constant k = F/e = 200/0.6 × 10⁻³ = 3.33 × 10⁵ N m⁻¹."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "14a",
+  "question": "14a (i) Write down the mathematical form of the first law of thermodynamics and state the meaning of each term.\n(ii) State and define the four thermodynamic processes.\n(iii) When a gas at constant pressure of 4.0 × 10⁵ Pa is cooled so that its volume changes from 4.6 m³ to 3.2 m³, calculate the work performed by the gas.",
+  "options": [],
+  "modelAnswer": "(i) ΔQ = ΔU + ΔW, where ΔQ is the heat supplied to the system, ΔU is the increase in internal energy of the system, and ΔW is the work done by the system on its surroundings (ΔW = PΔV).\n\n(ii)\n1. Isothermal process: takes place at constant temperature (ΔT = 0, so ΔU = 0 for an ideal gas and ΔQ = ΔW); PV = constant.\n2. Adiabatic process: no heat enters or leaves the system (ΔQ = 0, so ΔU = −ΔW); PVᵞ = constant.\n3. Isobaric process: takes place at constant pressure; W = PΔV.\n4. Isochoric (isovolumetric) process: takes place at constant volume (ΔV = 0, so W = 0 and ΔQ = ΔU).\n\n(iii) W = PΔV = 4.0 × 10⁵ × (3.2 − 4.6) = 4.0 × 10⁵ × (−1.4) = −5.6 × 10⁵ J.\nThe negative sign means work is done ON the gas by the surroundings (5.6 × 10⁵ J) as it contracts."
+ },
+ {
+  "subject": "Physics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Temperature and Thermometry",
+  "type": "Essay",
+  "questionNumber": "14b",
+  "question": "14b (i) Define the term entropy. Find the change in entropy for 50 kg of water converting from liquid to vapour at 100 °C.\n(ii) Mention any five thermometers and their corresponding thermometric substances. State clearly how the thermometric substance is used in each one mentioned.",
+  "options": [],
+  "modelAnswer": "(i) Entropy is a measure of the degree of disorder (randomness) of a system; the change in entropy is the heat absorbed reversibly divided by the absolute temperature: ΔS = ΔQ/T.\nΔS = mL/T = (50 × 2.2 × 10⁶)/373 = 2.95 × 10⁵ J K⁻¹.\n\n(ii)\n1. Mercury-in-glass thermometer – mercury; its volume (length of thread) expands uniformly with temperature.\n2. Alcohol-in-glass thermometer – alcohol (ethanol); expansion of alcohol, used for low temperatures (freezes at −115 °C).\n3. Constant-volume gas thermometer – a gas (hydrogen/helium/air); pressure of the gas at constant volume changes with temperature.\n4. Platinum resistance thermometer – platinum wire; its electrical resistance increases with temperature.\n5. Thermocouple – two dissimilar metals (e.g. copper and iron); the e.m.f. at the junction changes with the temperature difference.\n6. Optical pyrometer – radiation; the colour/brightness of radiation emitted by a hot body (for very high temperatures).\n7. Bimetallic strip thermometer – two metals with different expansivities; the strip bends as temperature changes.\n\nNote: Section D of this paper is not included."
+ }
+]

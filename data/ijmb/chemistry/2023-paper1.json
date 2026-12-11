@@ -6,7 +6,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": "1",
-    "question": "State the type of bonding in each of the following:\n(a) CsF(s); (b) N₂(g); (c) Na(s); (d) O₃(g); (e) MgCl₂(s).",
+    "question": "State the type of bonding in each of the following:\n(a) CsF(s); (b) N₂(g); (c) Na(s); (d) O₃(g); (e) MgCl₂(s). [5 marks]",
     "options": [],
     "modelAnswer": "(a) CsF(s): ionic (electrovalent) bonding.\n(b) N₂(g): covalent bonding (a triple bond, N≡N), with weak van der Waals forces between the molecules.\n(c) Na(s): metallic bonding.\n(d) O₃(g): covalent bonding (including a coordinate/dative bond; the molecule is a resonance hybrid).\n(e) MgCl₂(s): ionic bonding."
   },
@@ -17,7 +17,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "2",
-    "question": "(a) Suggest the IUPAC names of two oxides of nitrogen that are neutral to moist litmus paper.\n(b) Define the following terms:\n(i) Molecularity of a reaction; (ii) Unit cell of a crystal; (ii) Lattice defect.",
+    "question": "(a) Suggest the IUPAC names of two oxides of nitrogen that are neutral to moist litmus paper.\n(b) Define the following terms:\n(i) Molecularity of a reaction; (ii) Unit cell of a crystal; (ii) Lattice defect. [5 marks]",
     "options": [],
     "modelAnswer": "(a) Dinitrogen oxide, N₂O (nitrogen(I) oxide), and nitrogen monoxide, NO (nitrogen(II) oxide).\n\n(b) Note: the paper labels the last two parts both as (ii).\n(i) Molecularity of a reaction: the number of reacting particles (atoms, molecules or ions) that take part in a single elementary step of the reaction.\n(ii) Unit cell of a crystal: the smallest repeating unit of the crystal lattice which, when repeated in three dimensions, generates the whole crystal.\n(ii, second) Lattice defect: an irregularity or departure from the perfect arrangement of particles in a crystal lattice, e.g. a missing ion (Schottky defect), an ion in an interstitial position (Frenkel defect), or an impurity."
   },
@@ -28,7 +28,7 @@
     "category": "Mole Concept",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "(a) Define an element.\n(b) How many atoms are there in each of the following:\n(i) 3 moles of scandium? (ii) 32 g of hydrogen sulphide? (iii) 13 g of silicon?",
+    "question": "(a) Define an element.\n(b) How many atoms are there in each of the following:\n(i) 3 moles of scandium? (ii) 32 g of hydrogen sulphide? (iii) 13 g of silicon? [5 marks]",
     "options": [],
     "modelAnswer": "(a) An element is a substance that cannot be split into simpler substances by chemical means; all its atoms have the same atomic number (number of protons).\n\n(b) N_A = 6.023 × 10²³ mol⁻¹.\n(i) Atoms = 3 × 6.023 × 10²³ = 1.81 × 10²⁴ atoms.\n(ii) Molar mass of H₂S = 2(1) + 32 = 34 g mol⁻¹. Moles = 32/34 = 0.941 mol.\nMolecules = 0.941 × 6.023 × 10²³ = 5.67 × 10²³; each molecule has 3 atoms, so atoms = 3 × 5.67 × 10²³ = 1.70 × 10²⁴ atoms.\n(iii) Moles of Si = 13/28 = 0.464 mol. Atoms = 0.464 × 6.023 × 10²³ = 2.80 × 10²³ atoms."
   },
@@ -39,7 +39,7 @@
     "category": "Coordination Chemistry",
     "type": "Essay",
     "questionNumber": "4",
-    "question": "In the complex ion, [Zn(OH)₄]²⁻\n(a) Give the oxidation number of Zn in the complex.\n(b) What is the coordination number of Zn in the complex ion?\n(c) Draw the structure of the complex ion and indicate any indicate co-ordinate covalent bond(s) involved. (d) What is the shape of the ion?",
+    "question": "In the complex ion, [Zn(OH)₄]²⁻\n(a) Give the oxidation number of Zn in the complex.\n(b) What is the coordination number of Zn in the complex ion?\n(c) Draw the structure of the complex ion and indicate any indicate co-ordinate covalent bond(s) involved. (d) What is the shape of the ion? [5 marks]",
     "options": [],
     "modelAnswer": "(a) x + 4(−1) = −2, so Zn = +2.\n(b) 4 (four OH⁻ ligands).\n(c) Structure: Zn²⁺ at the centre with four OH⁻ groups arranged tetrahedrally around it. Each Zn–O bond is a coordinate (dative) covalent bond, formed by a lone pair from the oxygen of OH⁻ donated into an empty orbital of Zn²⁺ (drawn as an arrow O→Zn). The whole ion is in square brackets with charge 2−.\n(d) Tetrahedral (Zn²⁺ is d¹⁰ and uses sp³ hybrid orbitals)."
   },
@@ -50,7 +50,7 @@
     "category": "Mole Concept",
     "type": "Essay",
     "questionNumber": "5",
-    "question": "A 1.32 g of magnesium was dissolved in diluted hydrochloric acid and the solution was heated in a stream of hydrogen chloride. If 5.26 g of an anhydrous metal chloride remained, what is the simplest formula of the metal chloride formed?",
+    "question": "A 1.32 g of magnesium was dissolved in diluted hydrochloric acid and the solution was heated in a stream of hydrogen chloride. If 5.26 g of an anhydrous metal chloride remained, what is the simplest formula of the metal chloride formed? [5 marks]",
     "options": [],
     "modelAnswer": "Mass of chlorine in the chloride = 5.26 − 1.32 = 3.94 g.\nMoles of Mg = 1.32/24 = 0.0550 mol.\nMoles of Cl = 3.94/35.5 = 0.111 mol.\nRatio Mg : Cl = 0.0550 : 0.111 = 1 : 2.02 ≈ 1 : 2.\nSimplest formula: MgCl₂."
   },
@@ -61,7 +61,7 @@
     "category": "Periodicity",
     "type": "Essay",
     "questionNumber": "6",
-    "question": "Consider the following elements of the elements in the periodic table: F, He, Cs, Cl, Mg and K. Which of them:\n(a) has the lowest electronegativity value? (b) has the highest electron affinity value?\n(c) exist as monoatomic species at room temperature? (d) has the largest atomic size?\n(e) has the highest ionisation potential?",
+    "question": "Consider the following elements of the elements in the periodic table: F, He, Cs, Cl, Mg and K. Which of them:\n(a) has the lowest electronegativity value? (b) has the highest electron affinity value?\n(c) exist as monoatomic species at room temperature? (d) has the largest atomic size?\n(e) has the highest ionisation potential? [5 marks]",
     "options": [],
     "modelAnswer": "(a) Cs (caesium): it is the largest, most metallic atom in the list.\n(b) Cl (chlorine): it has the highest electron affinity of all elements (higher than F, whose small size causes strong electron–electron repulsion).\n(c) He (helium): a noble gas, it exists as single atoms.\n(d) Cs (caesium).\n(e) He (helium): it has the highest first ionisation energy of all elements."
   },
@@ -72,7 +72,7 @@
     "category": "Solutions and Colligative Properties",
     "type": "Essay",
     "questionNumber": "7",
-    "question": "(a) Explain briefly how change in temperature can affect solubility of a solute in a given solvent.\n(b) If the solubility of copper(II) tetraoxosulphate(VI) pentahydrate (CuSO₄.5H₂O) at 30°C is 25g per 100g of water, what is the maximum mass of crystals that will be obtained from 10g of the solution?",
+    "question": "(a) Explain briefly how change in temperature can affect solubility of a solute in a given solvent.\n(b) If the solubility of copper(II) tetraoxosulphate(VI) pentahydrate (CuSO₄.5H₂O) at 30°C is 25g per 100g of water, what is the maximum mass of crystals that will be obtained from 10g of the solution? [5 marks]",
     "options": [],
     "modelAnswer": "(a) For most solids, dissolving is endothermic, so solubility increases as temperature rises (Le Chatelier's principle). If dissolving is exothermic (e.g. some salts such as Ce₂(SO₄)₃ and Ca(OH)₂), solubility decreases as temperature rises. Gases become less soluble as temperature rises, because dissolving a gas is exothermic and the gas molecules gain energy to escape.\n\n(b) 25 g of crystals dissolve in 100 g of water, giving 125 g of saturated solution.\nMass of crystals in 10 g of solution = (25/125) × 10 = 2.0 g.\nMaximum mass of crystals obtainable (by evaporating all the water) = 2.0 g.\nNote: this takes the solubility as stated, in terms of the pentahydrate. If the 25 g referred to anhydrous CuSO₄ (the usual convention), 10 g of solution would hold 2.0 g CuSO₄, giving 2.0 × 249.5/159.5 = 3.1 g of CuSO₄.5H₂O crystals."
   },
@@ -83,7 +83,7 @@
     "category": "Nuclear Chemistry",
     "type": "Essay",
     "questionNumber": "8",
-    "question": "The isotope ⁴²₁₉K undergoes β-decay to form ⁴²₂₀Ca. If after 62.0 hours, 96.88% of ⁴²₂₀Ca was found to have undergone transformation, what is the half-life of the isotope?",
+    "question": "The isotope ⁴²₁₉K undergoes β-decay to form ⁴²₂₀Ca. If after 62.0 hours, 96.88% of ⁴²₂₀Ca was found to have undergone transformation, what is the half-life of the isotope? [5 marks]",
     "options": [],
     "modelAnswer": "Note: '96.88% of ⁴²₂₀Ca' should read 96.88% of ⁴²₁₉K (it is the potassium that decays).\nFraction of ⁴²K remaining = 100 − 96.88 = 3.12% = 0.0312 ≈ 1/32.\n1/32 = (1/2)⁵, so 5 half-lives have passed.\nHalf-life = 62.0/5 = 12.4 hours."
   },
@@ -94,7 +94,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "9",
-    "question": "State the reason for each of the following statement about alkali metals:\n(a) They are univalent.\n(b) They have poor complexing tendency.\n(c) They are strong reducing agents.\n(d) They have the lowest first ionisation enthalpy values in their respective periods.\n(e) They are largely ionic in nature.",
+    "question": "State the reason for each of the following statement about alkali metals:\n(a) They are univalent.\n(b) They have poor complexing tendency.\n(c) They are strong reducing agents.\n(d) They have the lowest first ionisation enthalpy values in their respective periods.\n(e) They are largely ionic in nature. [5 marks]",
     "options": [],
     "modelAnswer": "(a) They have only one electron in the outermost shell (ns¹), which they lose easily to form M⁺ ions with a noble-gas configuration; removing a second electron (from a full inner shell) needs far too much energy.\n(b) Their ions are large with a low charge (low charge density) and have no vacant low-energy d orbitals, so they attract ligands only weakly.\n(c) They lose their single outer electron very readily (low ionisation energy, very negative electrode potentials), so they readily donate electrons to other species.\n(d) Each starts a new shell: the single outer electron is far from the nucleus and well shielded by the inner noble-gas core, so it is easily removed.\n(e) They have low ionisation energies and low electronegativities and form large, singly charged ions of low polarising power, so they transfer their electron completely to form ionic bonds."
   },
@@ -105,7 +105,7 @@
     "category": "Chemical Kinetics",
     "type": "Essay",
     "questionNumber": "10",
-    "question": "(a) Define rate of a chemical reaction.\n(b) A drop of water of volume 0.05 cm³ from a pipette contains 3.0 ×10⁻⁶ mole of hydrogen ion. If the rate of disappearance of the hydrogen ion is 1.00 ×10⁻⁷ dm³ mol⁻¹ s⁻¹, how long would it take for the hydrogen ion in the drop to disappear?",
+    "question": "(a) Define rate of a chemical reaction.\n(b) A drop of water of volume 0.05 cm³ from a pipette contains 3.0 ×10⁻⁶ mole of hydrogen ion. If the rate of disappearance of the hydrogen ion is 1.00 ×10⁻⁷ dm³ mol⁻¹ s⁻¹, how long would it take for the hydrogen ion in the drop to disappear? [5 marks]",
     "options": [],
     "modelAnswer": "(a) The rate of a chemical reaction is the change in concentration of a reactant or product per unit time (e.g. mol dm⁻³ s⁻¹).\n\n(b) Note: the rate unit is printed as dm³ mol⁻¹ s⁻¹; for a rate of disappearance it should be mol dm⁻³ s⁻¹, which is used here.\nVolume = 0.05 cm³ = 5.0 × 10⁻⁵ dm³.\n[H⁺] = 3.0 × 10⁻⁶/5.0 × 10⁻⁵ = 0.060 mol dm⁻³.\nTime = concentration/rate = 0.060/(1.00 × 10⁻⁷) = 6.0 × 10⁵ s (about 6.9 days).\n(Assuming the rate stays constant until all the H⁺ is gone.)"
   },

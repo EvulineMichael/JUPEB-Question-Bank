@@ -1,0 +1,970 @@
+[
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 1,
+  "question": "Summarize the characteristic feature that applies to all microorganisms.",
+  "options": [
+   "They perform photosynthesis.",
+   "Their cells have distinct nuclei.",
+   "They are multicellular.",
+   "They are visible only with a microscope."
+  ],
+  "answer": "D",
+  "explanation": "What all microorganisms share is their tiny size: they can only be seen with a microscope. Many do not photosynthesise, bacteria have no true nucleus, and most are unicellular."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Objective",
+  "questionNumber": 2,
+  "question": "The chronological sequence of stages in Meiosis I Prophase is",
+  "options": [
+   "Diplotene, Zygotene, Pachytene, Leptotene, Diakinesis",
+   "Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis",
+   "Zygotene, Diplotene, Pachytene, Leptotene, Diakinesis",
+   "Pachytene, Leptotene, Diakinesis, Diplotene, Diakinesis"
+  ],
+  "answer": "B",
+  "explanation": "Prophase I runs: Leptotene (chromosomes condense) → Zygotene (homologues pair, synapsis) → Pachytene (crossing over) → Diplotene (chiasmata visible) → Diakinesis (nuclear membrane breaks down). Memory aid: 'Lazy Zebras Prefer Dark Days'."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "History of the Discovery of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 3,
+  "question": "The theory of spontaneous generation predicts that",
+  "options": [
+   "microorganisms arise from lifeless matter.",
+   "evolution has taken place in large animals.",
+   "viruses are degenerated forms of bacteria.",
+   "microorganisms arise from existing ones by reproduction."
+  ],
+  "answer": "A",
+  "explanation": "Spontaneous generation (abiogenesis) held that living things arise from non-living matter. Pasteur's swan-neck flask experiment disproved it; option D describes biogenesis."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "History of the Discovery of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 4,
+  "question": "The concept that explains that microorganisms are the causes of infectious disease is known as",
+  "options": [
+   "theory of evolution.",
+   "cell theory of biology.",
+   "germ theory of disease.",
+   "theory of spontaneous generation."
+  ],
+  "answer": "C",
+  "explanation": "The germ theory of disease (Pasteur and Koch) states that specific microorganisms cause specific infectious diseases."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Objective",
+  "questionNumber": 5,
+  "question": "At which stage of the cell cycle does uninterrupted mitosis occur among the following options?",
+  "options": [
+   "G2 phase",
+   "S phase",
+   "G1 phase",
+   "M phase"
+  ],
+  "answer": "D",
+  "explanation": "Mitosis (nuclear division) happens in the M phase. G1, S and G2 make up interphase: growth, DNA replication and preparation for division."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 6,
+  "question": "Which of these pairs of dyes are used in the Gram stain technique?",
+  "options": [
+   "Methylene blue and congo red.",
+   "Nigrosin and carbol fuchsin.",
+   "Safranin and crystal violet.",
+   "Iodine and methylene blue."
+  ],
+  "answer": "C",
+  "explanation": "Gram staining uses crystal violet (primary stain), iodine (mordant), alcohol (decolouriser) and safranin (counterstain). Of the pairs given, safranin and crystal violet are the two dyes."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Objective",
+  "questionNumber": 7,
+  "question": "If a genetic disease is transferred from a phenotypically normal but carrier female to only some male progeny, the disease is",
+  "options": [
+   "autosomal dominant.",
+   "autosomal recessive.",
+   "sex-linked dominant.",
+   "sex-linked recessive."
+  ],
+  "answer": "D",
+  "explanation": "A carrier mother (XᴴXʰ) is normal because the allele is recessive, and passes the X carrying the allele to about half her sons, who show the disease because they have only one X. This is the pattern of sex-linked (X-linked) recessive inheritance, e.g. haemophilia. A dominant allele would make the mother affected."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 8,
+  "question": "Identify the scientific name of the common brewing and baking yeast from the options below.",
+  "options": [
+   "Candida albicans.",
+   "Escherichia coli.",
+   "Amanita toxicans.",
+   "Saccharomyces cerevisiae."
+  ],
+  "answer": "D",
+  "explanation": "Saccharomyces cerevisiae is baker's and brewer's yeast. Candida albicans causes thrush, E. coli is a gut bacterium and Amanita is a poisonous mushroom."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 9,
+  "question": "Fungi of the class Deuteromycetes are notable because they",
+  "options": [
+   "undergo photosynthesis.",
+   "lack septa.",
+   "produce basidiospores.",
+   "lack a known sexual cycle of reproduction."
+  ],
+  "answer": "D",
+  "explanation": "Deuteromycetes (Fungi Imperfecti) are 'imperfect' because no sexual stage is known; they reproduce only asexually, by conidia."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 10,
+  "question": "Those bacteria designated microaerophilic are distinguished by their ability to grow",
+  "options": [
+   "in low concentrations of CO₂.",
+   "in low concentrations of O₂.",
+   "in high concentration of O₂.",
+   "in a microhabitat."
+  ],
+  "answer": "B",
+  "explanation": "Microaerophiles need oxygen but only at low concentrations (about 2–10%), lower than in air; high oxygen levels harm them. Example: Campylobacter."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Growth in Higher Plants and Growth Regulators",
+  "type": "Objective",
+  "questionNumber": 11,
+  "question": "A young man harvested some unripe mangoes and wants to quicken the ripening process. Which of these should be used?",
+  "options": [
+   "Auxin.",
+   "Cytokinins.",
+   "Ethylene.",
+   "Ascorbic acid."
+  ],
+  "answer": "C",
+  "explanation": "Ethylene (ethene) is the plant hormone that speeds up fruit ripening; it is why unripe fruit ripens faster when kept with ripe fruit or in a closed bag."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 12,
+  "question": "After Gram staining procedure, a Gram-negative bacterium appears pink because the cell becomes counterstained by",
+  "options": [
+   "iodine.",
+   "crystal violet.",
+   "safranin red.",
+   "alcohol."
+  ],
+  "answer": "C",
+  "explanation": "Alcohol washes the crystal violet out of the thin wall of Gram-negative cells; they then take up the red counterstain safranin and appear pink. Gram-positive cells keep the violet colour."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Microbial Ecology",
+  "type": "Objective",
+  "questionNumber": 13,
+  "question": "In the process of nitrogen fixation, which of these genera of organisms converts atmospheric nitrogen to ammonia?",
+  "options": [
+   "Escherichia.",
+   "Rhizobium.",
+   "Lactobacillus.",
+   "Ammonibacterium."
+  ],
+  "answer": "B",
+  "explanation": "Rhizobium lives in the root nodules of legumes and fixes atmospheric nitrogen (N₂) into ammonia using the enzyme nitrogenase."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nervous System",
+  "type": "Objective",
+  "questionNumber": 14,
+  "question": "A typical neuron consists of",
+  "options": [
+   "Cell body, dendrites and Axon.",
+   "Myelin sheath, Axon and Nodes of Ranvier.",
+   "Cell body, myelin sheath, and Axon.",
+   "Dendrites, Nodes of Ranvier, and Cell body."
+  ],
+  "answer": "A",
+  "explanation": "Every typical neuron has three basic parts: a cell body (containing the nucleus), dendrites (which receive impulses) and an axon (which carries impulses away). Myelin sheath and nodes of Ranvier are found only on myelinated neurons."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 15,
+  "question": "In Cnidarians, a middle false layer called mesoglea is present. Which of the following summarizes its outlook? It is",
+  "options": [
+   "spongy.",
+   "jelly-like.",
+   "fibrous.",
+   "soapy."
+  ],
+  "answer": "B",
+  "explanation": "The mesoglea is a non-cellular, jelly-like layer between the ectoderm and endoderm of cnidarians such as Hydra and jellyfish."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Diversity and General Characteristics of Animals",
+  "type": "Objective",
+  "questionNumber": 16,
+  "question": "The layer that gives rise to complex organs in multicellular organisms is composed of",
+  "options": [
+   "mesoderm.",
+   "mesogloea.",
+   "ectoderm.",
+   "endoderm."
+  ],
+  "answer": "A",
+  "explanation": "The mesoderm, the third germ layer of triploblastic animals, forms muscles, the skeleton, blood and the circulatory, excretory and reproductive organs. Its presence is what allows complex organ systems to develop; diploblastic animals (with mesoglea instead) have only simple tissues."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 17,
+  "question": "Which of the following worm types causes elephantiasis?",
+  "options": [
+   "Hook worm.",
+   "Tape worm.",
+   "Earthworm.",
+   "Filarial worm."
+  ],
+  "answer": "D",
+  "explanation": "Elephantiasis (lymphatic filariasis) is caused by filarial worms such as Wuchereria bancrofti, transmitted by mosquitoes; they block lymph vessels, causing swelling."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Reproduction",
+  "type": "Objective",
+  "questionNumber": 18,
+  "question": "Asexual reproduction in plants involves the use of",
+  "options": [
+   "genes.",
+   "gametes.",
+   "somatic parts.",
+   "flowers."
+  ],
+  "answer": "C",
+  "explanation": "Asexual (vegetative) reproduction uses somatic (body) parts such as stems, roots and leaves, not gametes or flowers."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 19,
+  "question": "Mycelium is a characteristic feature of",
+  "options": [
+   "amoeba.",
+   "bacteria.",
+   "yeast.",
+   "mould."
+  ],
+  "answer": "D",
+  "explanation": "A mycelium is the network of hyphae formed by filamentous fungi (moulds) such as Rhizopus and Mucor. Yeast is a unicellular fungus and does not form a true mycelium."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 20,
+  "question": "Gaseous exchange in Molluscs is through the",
+  "options": [
+   "mantle.",
+   "skin.",
+   "lung.",
+   "tracheal system."
+  ],
+  "answer": "A",
+  "explanation": "In molluscs, gaseous exchange takes place in the mantle cavity: through gills (ctenidia) in aquatic forms, and through the mantle lining, which acts as a lung, in land snails. The tracheal system belongs to insects."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nutrition in Plants",
+  "type": "Objective",
+  "questionNumber": 21,
+  "question": "C₄ plants include the following EXCEPT",
+  "options": [
+   "Rice.",
+   "Maize.",
+   "Beans.",
+   "Sugarcane."
+  ],
+  "answer": "C",
+  "explanation": "Maize and sugarcane are classic C₄ plants. Beans are C₃ plants. (Rice is also normally a C₃ plant, so the question is not perfectly set, but beans is the intended answer.)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Objective",
+  "questionNumber": 22,
+  "question": "A type of reproduction in which the fertilized eggs are retained in the female body, where the embryos develop using the stored food in the eggs, is interpreted as",
+  "options": [
+   "viviparous.",
+   "ovoviviparous.",
+   "oviparous.",
+   "ovovoviviparous."
+  ],
+  "answer": "B",
+  "explanation": "In ovoviviparous animals (e.g. some sharks and snakes) the eggs stay inside the mother, but the embryos feed on the yolk, not through a placenta. Viviparous embryos are fed by the mother; oviparous animals lay their eggs."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Objective",
+  "questionNumber": 23,
+  "question": "Why is the blood that flows from the lungs to the heart bright red rather than dark red?",
+  "options": [
+   "Oxygen makes it red.",
+   "Carbon dioxide makes it red.",
+   "Gastric juices produce the red colour of the blood.",
+   "The lungs add a pigment (dye) to blood as it flows through them."
+  ],
+  "answer": "A",
+  "explanation": "Blood in the pulmonary vein has just been oxygenated in the lungs. Haemoglobin combined with oxygen (oxyhaemoglobin) is bright red; deoxygenated blood is darker."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Transport of Substances across Membranes",
+  "type": "Objective",
+  "questionNumber": 24,
+  "question": "The reason why active transport of potassium across a cell membrane is more complex than transport of sodium is that",
+  "options": [
+   "concentration gradient and electric gradient move in the same direction.",
+   "Sodium-Potassium pump is saturated.",
+   "concentration gradient and electric gradient move in opposite direction.",
+   "Potassium concentration is higher than concentration of Sodium."
+  ],
+  "answer": "C",
+  "explanation": "K⁺ is pumped into the cell against its concentration gradient, but the negative inside of the cell attracts K⁺; the two gradients act in opposite directions. For Na⁺ pumped out, both gradients oppose it in the same direction, which is simpler to describe."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Conservation",
+  "type": "Objective",
+  "questionNumber": 25,
+  "question": "Keeping organisms in their natural habitat involves the use of",
+  "options": [
+   "zoo.",
+   "garden.",
+   "cryopreservation.",
+   "in-situ method."
+  ],
+  "answer": "D",
+  "explanation": "In-situ conservation protects organisms in their natural habitat (e.g. national parks, game reserves). Zoos, botanical gardens and cryopreservation are ex-situ methods."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Transport of Substances across Membranes",
+  "type": "Objective",
+  "questionNumber": 26,
+  "question": "If an environment has 20 mol/dm³ concentration of solute and a cell has a −20 mol/dm³ concentration of solute, in what direction will water flow? Water will flow from",
+  "options": [
+   "the environment to the cell.",
+   "the cell to the environment.",
+   "the high solute concentration to low solute concentration.",
+   "20 mol/dm³ to −20 mol/dm³ concentration of the solute."
+  ],
+  "answer": "B",
+  "explanation": "Water moves by osmosis from a region of lower solute concentration to a region of higher solute concentration. The cell has the lower solute value, so water moves out of the cell into the environment."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Transport of Substances across Membranes",
+  "type": "Objective",
+  "questionNumber": 27,
+  "question": "The point at which plasmolysis is about to occur is called",
+  "options": [
+   "initial plasmolysis.",
+   "activation plasmolysis.",
+   "incipient plasmolysis.",
+   "start plasmolysis."
+  ],
+  "answer": "C",
+  "explanation": "Incipient plasmolysis is the point where the cell membrane is just about to pull away from the cell wall (turgor pressure has fallen to zero)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nutrition in Plants",
+  "type": "Objective",
+  "questionNumber": 28,
+  "question": "Deficiency of calcium in plants is found to lead to",
+  "options": [
+   "stunted growth.",
+   "yellowing of the leaves.",
+   "weak stem.",
+   "poor stem and root growth."
+  ],
+  "answer": "D",
+  "explanation": "Calcium is needed to form the middle lamella of new cell walls, so its deficiency mainly affects the growing tips: poor development of stem and root apices (die-back of buds, stunted roots). Yellowing of leaves is typical of nitrogen or magnesium deficiency."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nutrition in Plants",
+  "type": "Objective",
+  "questionNumber": 29,
+  "question": "Which of these elements acts as a catalyst for the synthesis of chlorophyll?",
+  "options": [
+   "Copper.",
+   "Iron.",
+   "Molybdenum.",
+   "Sulfur."
+  ],
+  "answer": "B",
+  "explanation": "Iron is not part of the chlorophyll molecule (magnesium is), but it is needed as a catalyst for chlorophyll synthesis; iron deficiency causes chlorosis of young leaves. Molybdenum is needed for nitrogen fixation and nitrate reduction."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Growth in Higher Plants and Growth Regulators",
+  "type": "Objective",
+  "questionNumber": 30,
+  "question": "An example of a gaseous plant hormone is",
+  "options": [
+   "Cytokinin.",
+   "Ethylene.",
+   "Ascorbic acid.",
+   "Auxin."
+  ],
+  "answer": "B",
+  "explanation": "Ethylene (ethene, C₂H₄) is the only plant hormone that is a gas. Ascorbic acid is vitamin C, not a hormone."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Ecologic and Economic Importance of Animals",
+  "type": "Objective",
+  "questionNumber": 31,
+  "question": "An organism which lives inside a host and at the same time causes harm to the host is called",
+  "options": [
+   "ectoparasite.",
+   "symbiont.",
+   "endoparasite.",
+   "commensal."
+  ],
+  "answer": "C",
+  "explanation": "An endoparasite lives inside the host's body (e.g. tapeworm, Plasmodium). An ectoparasite lives on the outside (e.g. tick, louse)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Objective",
+  "questionNumber": 32,
+  "question": "Short, hair-like structures on the surface of some species of bacteria are called",
+  "options": [
+   "capsules.",
+   "pili.",
+   "cell wall.",
+   "flagella."
+  ],
+  "answer": "B",
+  "explanation": "Pili (fimbriae) are short, hair-like projections used for attachment and, for sex pili, conjugation. Flagella are long, whip-like structures used for movement."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Living Things in Nature and Biological Molecules",
+  "type": "Objective",
+  "questionNumber": 33,
+  "question": "Which of the following denatures protein?",
+  "options": [
+   "Osmotic strength.",
+   "Membrane filtration.",
+   "Heat.",
+   "Ultrafiltration."
+  ],
+  "answer": "C",
+  "explanation": "High temperature breaks the hydrogen and other bonds that hold a protein's 3-D shape, so it loses its structure and function (denaturation). Extreme pH and heavy metals also denature proteins."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Reproduction",
+  "type": "Objective",
+  "questionNumber": 34,
+  "question": "A vegetative propagation method that involves placing a part of the plant in soil is",
+  "options": [
+   "Grafting.",
+   "Layering.",
+   "Cutting.",
+   "Budding."
+  ],
+  "answer": "C",
+  "explanation": "In cutting, a piece of stem (or root/leaf) is cut from the parent and planted in soil to grow roots (e.g. cassava, sugarcane). In layering, the branch stays attached to the parent while it roots."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 35,
+  "question": "The Hydra is composed of two layers of tissues which are separated by",
+  "options": [
+   "mesodermis.",
+   "gastrodermis.",
+   "endodermis.",
+   "mesoglea."
+  ],
+  "answer": "D",
+  "explanation": "Hydra is diploblastic: an outer epidermis (ectoderm) and inner gastrodermis (endoderm), separated by the jelly-like mesoglea."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "General Characteristics and Diversity of Plants",
+  "type": "Objective",
+  "questionNumber": 36,
+  "question": "A monocot flower has",
+  "options": [
+   "3 floral parts.",
+   "4 floral parts.",
+   "2 floral parts.",
+   "5 floral parts."
+  ],
+  "answer": "A",
+  "explanation": "Monocot flowers have floral parts in threes or multiples of three (trimerous). Dicot flowers have parts in fours or fives."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 37,
+  "question": "Cnidarians possess two body forms: the polyp and medusa. Find out one of the following that is incorrect about the sexual phase.",
+  "options": [
+   "It is umbrella-like shaped.",
+   "The mouth is centrally located and situated downward.",
+   "More mesoglea present.",
+   "It is sessile."
+  ],
+  "answer": "D",
+  "explanation": "The sexual phase is the medusa: umbrella-shaped, free-swimming, with the mouth on the underside and a thick mesoglea. Being sessile (attached) is a feature of the asexual polyp, so D is incorrect."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Reproduction",
+  "type": "Objective",
+  "questionNumber": 38,
+  "question": "The polar nucleus in the ovule has how many sets of chromosomes?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "A",
+  "explanation": "Each polar nucleus in the embryo sac is haploid (n), with one set of chromosomes. The two polar nuclei fuse to form a diploid secondary nucleus, which forms the triploid endosperm after fertilisation."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Transport of Substances across Membranes",
+  "type": "Objective",
+  "questionNumber": 39,
+  "question": "The condition in which Amoebae that lack contractile vacuoles live with their environment is",
+  "options": [
+   "hypertonic environment.",
+   "isotonic environment.",
+   "hypotonic environment.",
+   "hypertonic environment."
+  ],
+  "answer": "B",
+  "explanation": "Contractile vacuoles pump out water that enters by osmosis in a hypotonic (freshwater) environment. Amoebae without them (e.g. marine forms) live in an isotonic environment, where there is no net water gain."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Invertebrates",
+  "type": "Objective",
+  "questionNumber": 40,
+  "question": "Excretion in crustaceans is by",
+  "options": [
+   "green glands.",
+   "coxal glands.",
+   "nephridia.",
+   "malpighian tubules."
+  ],
+  "answer": "A",
+  "explanation": "Crustaceans (e.g. crayfish) excrete through green glands (antennal glands). Insects use Malpighian tubules, earthworms nephridia, and spiders coxal glands."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Reproduction",
+  "type": "Objective",
+  "questionNumber": 41,
+  "question": "The following are features of insect-pollinated flowers EXCEPT",
+  "options": [
+   "flower produces large quantity of pollen grain.",
+   "the pollen grain is sticky.",
+   "the flower is brightly coloured.",
+   "the stigma is within the petal."
+  ],
+  "answer": "A",
+  "explanation": "Producing very large quantities of pollen is a feature of wind-pollinated flowers, because most pollen is wasted in the air. Insect-pollinated flowers produce less, sticky pollen, are brightly coloured, and have the stigma enclosed within the flower."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Objective",
+  "questionNumber": 42,
+  "question": "Bone consists of two principal elements, namely",
+  "options": [
+   "Calcium and Potassium.",
+   "Iron and Calcium.",
+   "Calcium and Phosphorus.",
+   "Potassium and Iron."
+  ],
+  "answer": "C",
+  "explanation": "The hard mineral of bone is calcium phosphate (hydroxyapatite), so calcium and phosphorus are its principal elements."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Transport of Substances across Membranes",
+  "type": "Objective",
+  "questionNumber": 43,
+  "question": "The process by which energy is used to move the particles of a substance against a concentration gradient, from a region of lower concentration to a region of higher concentration, is",
+  "options": [
+   "Bulk transport.",
+   "Osmosis.",
+   "Active transport.",
+   "Passive transport."
+  ],
+  "answer": "C",
+  "explanation": "Active transport uses energy (ATP) and carrier proteins to move substances against their concentration gradient, e.g. uptake of mineral ions by root hairs."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Growth in Higher Plants and Growth Regulators",
+  "type": "Objective",
+  "questionNumber": 44,
+  "question": "The growth regulator which is responsible for the closure of stomata during water stress is",
+  "options": [
+   "Auxin.",
+   "Gibberellin.",
+   "Abscisic acid.",
+   "Ethylene."
+  ],
+  "answer": "C",
+  "explanation": "Abscisic acid (ABA), the 'stress hormone', builds up in leaves during drought and causes guard cells to lose turgor, closing the stomata to reduce water loss."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Morphology/Anatomy",
+  "type": "Objective",
+  "questionNumber": 45,
+  "question": "The stem-modified plant with a large (swollen) base stem and scaly leaves is",
+  "options": [
+   "corm.",
+   "bulb.",
+   "rhizome.",
+   "tuber."
+  ],
+  "answer": "A",
+  "explanation": "A corm is a short, swollen, upright underground stem base covered by thin scale leaves (e.g. cocoyam). A bulb's food is stored mainly in fleshy leaves on a very small stem (e.g. onion)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Objective",
+  "questionNumber": 46,
+  "question": "If a DNA strand has a base sequence TCA, its complementary strand must be",
+  "options": [
+   "AGT.",
+   "CAT.",
+   "ACT.",
+   "TAC."
+  ],
+  "answer": "A",
+  "explanation": "Bases pair A–T and C–G. So T pairs with A, C with G and A with T: TCA → AGT."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Taxonomy of Lower and Higher Plants",
+  "type": "Objective",
+  "questionNumber": 49,
+  "question": "The following taxa require water for sexual reproduction EXCEPT",
+  "options": [
+   "Bryophytes.",
+   "Pteridophytes.",
+   "Thallophytes.",
+   "Gymnosperms."
+  ],
+  "answer": "D",
+  "explanation": "In bryophytes, pteridophytes and thallophytes, the male gametes must swim through water to the egg. Gymnosperms use pollen and pollen tubes, so they do not need water for fertilisation."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Plant Reproduction",
+  "type": "Objective",
+  "questionNumber": 50,
+  "question": "Which of the following is a feature of self-pollinated flowers?",
+  "options": [
+   "Dioecious.",
+   "Protandry.",
+   "Homogamy.",
+   "Protogyny."
+  ],
+  "answer": "C",
+  "explanation": "Homogamy (anthers and stigma maturing at the same time) favours self-pollination. Dioecy, protandry and protogyny are adaptations that prevent self-pollination."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Ecology",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "Define the following terms: (a) Autecology (b) Synecology (c) Environment (d) Biosphere (e) Habitat (f) Niche (g) Biome (h) Community (i) Ecosystem (j) Population. [10 marks]",
+  "options": [],
+  "modelAnswer": "(a) Autecology: the study of a single species (or individual organism) in relation to its environment.\n(b) Synecology: the study of groups of different species (communities) and their relationships with one another and the environment.\n(c) Environment: all the living (biotic) and non-living (abiotic) surroundings and conditions that affect an organism.\n(d) Biosphere: the part of the earth (land, water and air) where life exists; the sum of all ecosystems.\n(e) Habitat: the natural place where an organism lives (e.g. a pond, a forest floor).\n(f) Niche: the role or functional position of a species in its ecosystem, including what it feeds on, what feeds on it and how it interacts with its surroundings.\n(g) Biome: a large natural community of plants and animals occupying a major region with a particular climate (e.g. tropical rainforest, savanna, desert).\n(h) Community: all the populations of different species living and interacting in the same area at the same time.\n(i) Ecosystem: a community of organisms interacting with each other and with their non-living environment as a functional unit (e.g. a pond).\n(j) Population: a group of organisms of the same species living in the same area at the same time."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Biological Methods and Application",
+  "type": "Essay",
+  "questionNumber": "2a",
+  "question": "In an experiment to evaluate the effect of light spectra on the weight of rodents, two light spectra were used: blue light and yellow light. 10 rats each were exposed to these light spectra for 30 days. At the end of the exposure, the weight of the rodents was taken to the nearest 0.1 g. The table below represents the weight recorded for each light spectrum.\nRat: 1 2 3 4 5 6 7 8 9 10\nBlue light (g): 39.2 37.1 36.3 38.7 40.1 39.2 39.7 37.5 38.6 37.4\nYellow light (g): 32.1 33.9 33.7 35.4 33.3 34.9 32.4 31.9 35.1 34.8\n(a) (i) Calculate the difference between the mean weight of the rodents exposed to blue light and yellow light. [6 marks]\n(ii) What can you infer from the experiment between the light spectra? [2 marks]",
+  "options": [],
+  "modelAnswer": "(i) Blue light: sum = 383.8 g; mean = 383.8 ÷ 10 = 38.38 g.\nYellow light: sum = 337.5 g; mean = 337.5 ÷ 10 = 33.75 g.\nDifference = 38.38 − 33.75 = 4.63 g (≈ 4.6 g).\n\n(ii) Rats kept under blue light gained more weight (were heavier on average by about 4.6 g) than those under yellow light. The light spectrum appears to affect growth/weight gain in rodents, with blue light favouring greater weight. (Every blue-light rat was heavier than every yellow-light rat, so the difference is consistent, though a statistical test would be needed to confirm it is significant.)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "2b",
+  "question": "(b) State the Mendelian law of segregation. [2 marks]",
+  "options": [],
+  "modelAnswer": "Mendel's first law (law of segregation): the two factors (alleles) controlling a characteristic separate (segregate) during gamete formation, so that each gamete receives only one factor of the pair. They come together again in pairs at fertilisation."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "3a",
+  "question": "(a) Write short notes on the following fungi divisions: (i) Ascomycota (ii) Basidiomycota (iii) Deuteromycota. [6 marks]",
+  "options": [],
+  "modelAnswer": "(i) Ascomycota (sac fungi): the largest group of fungi. Hyphae are septate. Sexual spores (ascospores, usually 8) are formed inside a sac-like cell called an ascus, often in fruiting bodies (ascocarps). Asexual reproduction is by conidia or budding. Examples: yeast (Saccharomyces), Penicillium, Aspergillus, Neurospora.\n\n(ii) Basidiomycota (club fungi): septate hyphae. Sexual spores (basidiospores, usually 4) are borne on the outside of a club-shaped basidium, often in large fruiting bodies (basidiocarps). Examples: mushrooms (Agaricus), puffballs, bracket fungi, rusts and smuts.\n\n(iii) Deuteromycota (Fungi Imperfecti): fungi with no known sexual stage. They reproduce only asexually, usually by conidia. Hyphae are septate. Many cause diseases, e.g. ringworm and athlete's foot fungi, and some species of Candida."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "3b",
+  "question": "(b) Name FOUR diseases caused by prions. [4 marks]",
+  "options": [],
+  "modelAnswer": "Prions are infectious misfolded proteins. Diseases:\n1. Creutzfeldt–Jakob disease (CJD) in humans, including variant CJD.\n2. Kuru (humans, Papua New Guinea).\n3. Bovine spongiform encephalopathy (BSE, 'mad cow disease') in cattle.\n4. Scrapie in sheep and goats.\n5. Fatal familial insomnia (humans).\n6. Gerstmann–Sträussler–Scheinker syndrome (humans).\n7. Chronic wasting disease in deer."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Microbial Nucleic Acids in Information Storage and Transfer",
+  "type": "Essay",
+  "questionNumber": "4a",
+  "question": "(a) Explain any of the methods by which genetic material can be transferred from one prokaryote to another. [2 marks]",
+  "options": [],
+  "modelAnswer": "Any one of these:\n\nTransformation: a bacterium takes up free (naked) DNA released from a dead bacterial cell from its surroundings and incorporates it into its own genome (Griffith's experiment with Streptococcus pneumoniae).\n\nConjugation: DNA (often a plasmid, such as the F plasmid) is transferred directly from a donor cell to a recipient cell through a sex pilus that joins them.\n\nTransduction: a bacteriophage (virus) carries a piece of bacterial DNA from one bacterium it infected to another bacterium."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Microbial Nucleic Acids in Information Storage and Transfer",
+  "type": "Essay",
+  "questionNumber": "4b",
+  "question": "(b) Briefly describe the TWO major steps involved in the process of synthesizing protein from the DNA of prokaryotes. [4 marks]",
+  "options": [],
+  "modelAnswer": "1. Transcription: RNA polymerase binds to the promoter region of the gene and unwinds the DNA. It uses one strand as a template to make a complementary messenger RNA (mRNA) molecule (A pairs with U, C with G), until it reaches a terminator sequence.\n\n2. Translation: ribosomes attach to the mRNA. Transfer RNA (tRNA) molecules carry specific amino acids; each tRNA anticodon pairs with a codon on the mRNA, starting at the start codon AUG. The ribosome joins the amino acids with peptide bonds to form a polypeptide chain until a stop codon is reached.\n\nIn prokaryotes there is no nucleus, so translation can begin while transcription is still going on (coupled transcription–translation)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "4c",
+  "question": "(c) Define the term mutation. [1 mark]",
+  "options": [],
+  "modelAnswer": "A mutation is a sudden, permanent (heritable) change in the genetic material (the base sequence of DNA, or the structure or number of chromosomes) of an organism."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "4d",
+  "question": "(d) In a tabular form, differentiate between the following types of mutation: (i) point and multiple mutations (ii) somatic and germinal mutations (iii) spontaneous and induced mutations. [3 marks]",
+  "options": [],
+  "modelAnswer": "(i) Point mutation | Multiple mutation\nA change in a single base (nucleotide) of a gene, e.g. substitution, insertion or deletion of one base | Changes in several bases or genes at the same time, or large changes affecting chromosomes\n\n(ii) Somatic mutation | Germinal mutation\nOccurs in body (somatic) cells; affects only the individual and is not passed on to offspring (e.g. some cancers) | Occurs in reproductive (germ) cells or gametes; can be passed on to offspring\n\n(iii) Spontaneous mutation | Induced mutation\nOccurs naturally without any known external cause, e.g. errors in DNA replication | Caused by external agents (mutagens) such as X-rays, UV light, gamma rays or chemicals like mustard gas"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nutrition in Plants",
+  "type": "Essay",
+  "questionNumber": "5a",
+  "question": "(a) State and explain the TWO plant nutrition processes represented by the equations below:\n(i) 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O\n(ii) NH₄⁺ + O₂ → 2NO₂ + 2H₂O + 4H⁺ + energy [5 marks]",
+  "options": [],
+  "modelAnswer": "(i) Photosynthesis: green plants use light energy, absorbed by chlorophyll, to combine carbon dioxide and water into glucose, releasing oxygen. Water is split in the light reaction (releasing O₂), and CO₂ is reduced to sugar in the dark reaction (Calvin cycle). This is photoautotrophic nutrition.\n\n(ii) Chemosynthesis (nitrification): chemosynthetic bacteria such as Nitrosomonas oxidise ammonium ions to nitrite, releasing chemical energy. They use this energy, instead of light, to make their food from CO₂. Nitrobacter then oxidises nitrite to nitrate, which plants absorb. This is chemoautotrophic nutrition and is part of the nitrogen cycle."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Nutrition in Plants",
+  "type": "Essay",
+  "questionNumber": "5b",
+  "question": "(b) State ONE deficiency symptom of each of the following plant nutrient elements: (i) Nitrogen (ii) Phosphorus (iii) Calcium (iv) Iron (v) Zinc. [5 marks]",
+  "options": [],
+  "modelAnswer": "(i) Nitrogen: yellowing (chlorosis) of older leaves first, and stunted growth.\n(ii) Phosphorus: poor root development and stunted growth; leaves become dark green or purplish.\n(iii) Calcium: death of growing points (terminal buds and root tips); young leaves are distorted or hooked.\n(iv) Iron: chlorosis of young leaves (yellow between the veins, while veins stay green).\n(v) Zinc: small, narrow leaves (little leaf) and short internodes (rosetting); interveinal chlorosis."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "General Characteristics and Diversity of Plants",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "(a) Mention FOUR characteristics of Angiosperms. [4 marks]",
+  "options": [],
+  "modelAnswer": "1. They produce flowers as reproductive structures.\n2. Their seeds are enclosed in an ovary, which develops into a fruit.\n3. They show double fertilisation, forming a triploid endosperm.\n4. Their xylem has vessels, and their phloem has companion cells.\n5. The sporophyte is the dominant generation; the gametophytes are very reduced.\n6. They are divided into monocotyledons and dicotyledons."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Economic and Ecological Importance of Plants",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) State FOUR economic importance of lichen. [4 marks]",
+  "options": [],
+  "modelAnswer": "1. Pioneer organisms: they colonise bare rocks and help to form soil by breaking down rock.\n2. Indicators of air pollution: many lichens die in air polluted with sulphur dioxide.\n3. Source of dyes, e.g. litmus (from Roccella) and orchil.\n4. Food: reindeer moss is eaten by reindeer, and some lichens are eaten by humans.\n5. Medicine: they produce antibiotics such as usnic acid.\n6. Used in perfumes and cosmetics.\n7. Some fix nitrogen (those with cyanobacteria), enriching the soil."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Taxonomy of Lower and Higher Plants",
+  "type": "Essay",
+  "questionNumber": "6c",
+  "question": "(c) How are seeds of gymnosperms different from those of angiosperms? [2 marks]",
+  "options": [],
+  "modelAnswer": "Gymnosperm seeds are 'naked': they are not enclosed in an ovary or fruit, but borne exposed on the scales of cones. Their food store is the haploid female gametophyte (n), formed before fertilisation.\n\nAngiosperm seeds are enclosed in an ovary that becomes a fruit. Their food store is the triploid endosperm (3n), formed by double fertilisation (or the cotyledons)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "7a",
+  "question": "(a) What is respiration? [1 mark]",
+  "options": [],
+  "modelAnswer": "Respiration is the breakdown (oxidation) of food substances, mainly glucose, inside living cells to release energy, which is stored as ATP. In aerobic respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "7b",
+  "question": "(b) State TWO similarities and THREE differences between aerobic and anaerobic respiration. [5 marks]",
+  "options": [],
+  "modelAnswer": "Similarities:\n1. Both release energy (ATP) from glucose.\n2. Both begin with glycolysis in the cytoplasm (glucose → pyruvate).\n3. Both are controlled by enzymes and take place in living cells.\n\nDifferences:\nAerobic | Anaerobic\n1. Uses oxygen | Does not use oxygen\n2. Glucose is completely broken down to CO₂ and water | Glucose is incompletely broken down to lactic acid (animals) or ethanol and CO₂ (yeast/plants)\n3. Releases much energy (about 38 ATP per glucose) | Releases little energy (2 ATP per glucose)\n4. Takes place in cytoplasm and mitochondria | Takes place in the cytoplasm only\n5. No oxygen debt | Can cause oxygen debt in muscles"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "7c",
+  "question": "(c) Briefly explain the mechanism of inspiration in man. [4 marks]",
+  "options": [],
+  "modelAnswer": "1. The external intercostal muscles contract, pulling the ribs upwards and outwards.\n2. At the same time the diaphragm muscles contract and the diaphragm flattens (moves downwards).\n3. These movements increase the volume of the thoracic cavity.\n4. As the volume increases, the pressure inside the thorax and lungs falls below atmospheric pressure.\n5. Air rushes in through the nose, trachea, bronchi and bronchioles into the alveoli, inflating the lungs, until the pressures are equal."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8a",
+  "question": "(a) (i) Define balanced diet. [1 mark]\n(ii) State FOUR classes of food. [2 marks]",
+  "options": [],
+  "modelAnswer": "(i) A balanced diet is one that contains all the classes of food (carbohydrates, proteins, fats and oils, vitamins, mineral salts, water and roughage) in the right proportions and quantities for the body's needs.\n\n(ii) Any four: carbohydrates, proteins, fats and oils (lipids), vitamins, mineral salts, water, roughage (dietary fibre)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8b",
+  "question": "(b) State THREE functions of bile. [3 marks]",
+  "options": [],
+  "modelAnswer": "1. Emulsifies fats: bile salts break large fat droplets into tiny droplets, increasing the surface area for lipase to act.\n2. Neutralises the acidic chyme from the stomach, providing the alkaline medium needed by intestinal enzymes.\n3. Excretion: carries waste products such as bile pigments (bilirubin, from broken-down haemoglobin) and excess cholesterol out of the body.\n4. Helps the absorption of fat-soluble vitamins (A, D, E, K)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8c",
+  "question": "(c) State a function of each of the following enzymes: (i) Erepsin (ii) Maltase (iii) Lipase (iv) Sucrase.",
+  "options": [],
+  "modelAnswer": "(i) Erepsin: breaks down peptides (polypeptides) into amino acids, in the small intestine.\n(ii) Maltase: breaks down maltose into glucose.\n(iii) Lipase: breaks down fats and oils (lipids) into fatty acids and glycerol.\n(iv) Sucrase: breaks down sucrose into glucose and fructose."
+ }
+]

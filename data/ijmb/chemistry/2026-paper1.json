@@ -6,7 +6,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "1",
-    "question": "a) Explain what happens when carbon(IV) oxide is passed into lime water for a long time. Write the necessary equation(s) to justify your answer.",
+    "question": "a) Explain what happens when carbon(IV) oxide is passed into lime water for a long time. Write the necessary equation(s) to justify your answer. [5 marks]",
     "options": [],
     "modelAnswer": "At first the lime water turns milky, because insoluble calcium carbonate is precipitated:\nCa(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)\nWhen CO₂ is passed for a long time (in excess), the milkiness disappears and the solution becomes clear again, because the calcium carbonate reacts with more CO₂ and water to form soluble calcium hydrogencarbonate:\nCaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq)\n\nNote: the question is printed as part 'a)', but no part (b) follows."
   },
@@ -17,7 +17,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "2",
-    "question": "Calculate the relative molecular mass of chloroform from the following data which was obtained by Victor Meyer's method: 0.220 g of chloroform displaced 45 cm³ of air at 20 °C and 100.7 kN m⁻² pressure (saturated vapour pressure of water at 20 °C = 2.32 kN m⁻²).",
+    "question": "Calculate the relative molecular mass of chloroform from the following data which was obtained by Victor Meyer's method: 0.220 g of chloroform displaced 45 cm³ of air at 20 °C and 100.7 kN m⁻² pressure (saturated vapour pressure of water at 20 °C = 2.32 kN m⁻²). [5 marks]",
     "options": [],
     "modelAnswer": "The air is collected over water, so the pressure of the dry air = 100.7 − 2.32 = 98.38 kN m⁻² = 9.838 × 10⁴ N m⁻².\nV = 45 cm³ = 4.5 × 10⁻⁵ m³, T = 20 + 273 = 293 K.\nUsing PV = (m/M)RT:\nM = mRT/(PV) = (0.220 × 8.314 × 293)/(9.838 × 10⁴ × 4.5 × 10⁻⁵)\n= 535.9/4.427\n= 121.\n\n(Alternative: volume at s.t.p. = 45 × (98.38/101.3) × (273/293) = 40.7 cm³; M = 0.220 × 22 400/40.7 = 121.)\nThe relative molecular mass is about 121 (the formula CHCl₃ gives 119.5)."
   },
@@ -28,7 +28,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "A metal, Y belongs to group 2 of the periodic table on the basis of this information, answer the following questions:\na) Give the chemical formula of the possible oxide of Y.\nb) Suggest the expected bond type in the oxide.\nc) Write the chemical equation for the reaction of the metal oxide with water.\nd) Write an equation for the effect of adding aqueous hydrogen chloride to the aqueous solution obtained in (c) above.",
+    "question": "A metal, Y belongs to group 2 of the periodic table on the basis of this information, answer the following questions:\na) Give the chemical formula of the possible oxide of Y.\nb) Suggest the expected bond type in the oxide.\nc) Write the chemical equation for the reaction of the metal oxide with water.\nd) Write an equation for the effect of adding aqueous hydrogen chloride to the aqueous solution obtained in (c) above. [5 marks]",
     "options": [],
     "modelAnswer": "Group 2 metals form Y²⁺ ions.\na) YO (e.g. CaO or MgO).\nb) Ionic (electrovalent) bonding, between Y²⁺ and O²⁻ ions.\nc) YO(s) + H₂O(l) → Y(OH)₂(aq)\nd) Neutralisation: Y(OH)₂(aq) + 2HCl(aq) → YCl₂(aq) + 2H₂O(l)\n(Ionic equation: OH⁻(aq) + H⁺(aq) → H₂O(l).)"
   },
@@ -39,7 +39,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "4",
-    "question": "a) Classify the following elements as s, p, d or f - block elements\n(i) A (atomic number = 25)\n(ii) B (atomic number = 11)\n(iii) C (atomic number = 16)\nb) The quantum numbers n, l, m, and s for the electrons in the valence shells of the atoms, Y and Z are given below:\nWrite out the electron configuration of the valence shell in each case.",
+    "question": "a) Classify the following elements as s, p, d or f - block elements\n(i) A (atomic number = 25)\n(ii) B (atomic number = 11)\n(iii) C (atomic number = 16)\nb) The quantum numbers n, l, m, and s for the electrons in the valence shells of the atoms, Y and Z are given below:\nWrite out the electron configuration of the valence shell in each case. [5 marks]",
     "dataTable": {
       "headers": [
         "Atom",
@@ -103,7 +103,7 @@
     "category": "Mole Concept",
     "type": "Essay",
     "questionNumber": "5",
-    "question": "Given that the volume of chlorine gas at saturated temperature and pressure is 2.24 dm³, calculate the: (a) mole of chlorine gas; (b) mass of chlorine gas; (c) number of chlorine molecules; (d) number of chlorine atoms.",
+    "question": "Given that the volume of chlorine gas at saturated temperature and pressure is 2.24 dm³, calculate the: (a) mole of chlorine gas; (b) mass of chlorine gas; (c) number of chlorine molecules; (d) number of chlorine atoms. [5 marks]",
     "options": [],
     "modelAnswer": "Note: 'saturated temperature and pressure' is taken to mean standard temperature and pressure (s.t.p.), where 1 mole of gas occupies 22.4 dm³.\n(a) n = 2.24/22.4 = 0.100 mol.\n(b) Molar mass of Cl₂ = 2 × 35.5 = 71 g mol⁻¹; mass = 0.100 × 71 = 7.10 g.\n(c) Molecules = 0.100 × 6.023 × 10²³ = 6.023 × 10²² molecules.\n(d) Each molecule has 2 atoms: atoms = 2 × 6.023 × 10²² = 1.205 × 10²³ atoms."
   },
@@ -114,7 +114,7 @@
     "category": "Thermochemistry",
     "type": "Essay",
     "questionNumber": "6",
-    "question": "a) Define the following terms:\ni) Enthalpy of solution (ii) Enthalpy of combustion\nb) The heat of formation of carbon(IV) oxide is given by\nC + O₂ → CO₂; ΔH_f = -393 kJ/mol\nWhat does this information indicate?",
+    "question": "a) Define the following terms:\ni) Enthalpy of solution (ii) Enthalpy of combustion\nb) The heat of formation of carbon(IV) oxide is given by\nC + O₂ → CO₂; ΔH_f = -393 kJ/mol\nWhat does this information indicate? [5 marks]",
     "options": [],
     "modelAnswer": "a)\n(i) Enthalpy of solution: the heat change when one mole of a substance is completely dissolved in a stated (large) amount of solvent, so that further dilution causes no further heat change.\n(ii) Enthalpy of combustion: the heat evolved when one mole of a substance is completely burnt in excess oxygen under standard conditions.\n\nb) It indicates that:\n1. 393 kJ of heat is released when one mole of carbon(IV) oxide is formed from its elements (carbon and oxygen) in their standard states.\n2. The reaction is exothermic (ΔH is negative), so CO₂ is energetically more stable than the elements from which it is formed.\n3. The value is also the standard enthalpy of combustion of carbon (graphite)."
   },
@@ -125,7 +125,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "7",
-    "question": "Outline five general features of group 1 elements of the periodic table.",
+    "question": "Outline five general features of group 1 elements of the periodic table. [5 marks]",
     "options": [],
     "modelAnswer": "Any five:\n1. They have one electron in their outermost shell (ns¹ configuration).\n2. They are univalent, forming M⁺ ions with oxidation state +1.\n3. They are soft, light metals with low melting points and low densities.\n4. They are very reactive, strong reducing agents, and react with water to give alkaline hydroxides and hydrogen.\n5. They have the lowest first ionisation energies in their periods.\n6. They form ionic compounds, and their oxides and hydroxides are strongly basic.\n7. They give characteristic flame colours (Li red, Na yellow, K lilac).\n8. Reactivity, atomic radius and metallic character increase down the group."
   },
@@ -136,7 +136,7 @@
     "category": "Chemical Kinetics",
     "type": "Essay",
     "questionNumber": "8",
-    "question": "The rate determining step of a reaction involves reaction between a mole each of P and Q to give a mole of R as a product.\na) Write the rate law for the reaction.\nb) State four things you might do to increase the formation of the product, R.",
+    "question": "The rate determining step of a reaction involves reaction between a mole each of P and Q to give a mole of R as a product.\na) Write the rate law for the reaction.\nb) State four things you might do to increase the formation of the product, R. [5 marks]",
     "options": [],
     "modelAnswer": "a) The rate-determining step is P + Q → R, so the rate law is: rate = k[P][Q] (first order in each, second order overall).\n\nb) Any four:\n1. Increase the concentration of P and/or Q.\n2. Increase the temperature.\n3. Add a suitable catalyst.\n4. Increase the surface area of the reactants if they are solids (powder them).\n5. Increase the pressure if the reactants are gases.\n6. Remove R as it forms, if the reaction is reversible."
   },
@@ -147,7 +147,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "9",
-    "question": "a) What is inert pair effect?\nb) Give the oxidation state of nitrogen in each of the following compounds:\n(i) NH₃ (ii) NH₂OH (iii) N₂",
+    "question": "a) What is inert pair effect?\nb) Give the oxidation state of nitrogen in each of the following compounds:\n(i) NH₃ (ii) NH₂OH (iii) N₂ [5 marks]",
     "options": [],
     "modelAnswer": "a) The inert pair effect is the reluctance of the pair of ns² electrons in the outer shell of heavier p-block elements (e.g. Tl, Sn, Pb, Bi) to take part in bonding. As a result, the lower oxidation state (2 less than the group valency) becomes more stable down the group, e.g. Pb²⁺ is more stable than Pb⁴⁺.\n\nb)\n(i) NH₃: x + 3(+1) = 0, so N = −3.\n(ii) NH₂OH: x + 2(+1) + (−2) + (+1) = 0, so N = −1.\n(iii) N₂: an element, so N = 0."
   },
@@ -158,7 +158,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "10",
-    "question": "A gas X diffuses four times as rapidly as another gas Y under the same condition of temperature and pressure. If the density of gas Y is 2.88 x 10³ g m⁻³, calculate the density of gas X.",
+    "question": "A gas X diffuses four times as rapidly as another gas Y under the same condition of temperature and pressure. If the density of gas Y is 2.88 x 10³ g m⁻³, calculate the density of gas X. [5 marks]",
     "options": [],
     "modelAnswer": "Graham's law: rate of diffusion is inversely proportional to the square root of the density.\nr_X/r_Y = √(ρ_Y/ρ_X)\n4 = √(2.88 × 10³/ρ_X)\n16 = 2.88 × 10³/ρ_X\nρ_X = 2.88 × 10³/16 = 180 g m⁻³ (1.80 × 10² g m⁻³)."
   },

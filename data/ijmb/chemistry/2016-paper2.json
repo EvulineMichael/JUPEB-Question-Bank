@@ -6,7 +6,7 @@
     "category": "Separation and Purification Techniques",
     "type": "Essay",
     "questionNumber": "1",
-    "question": "List five (5) common techniques used for purification in organic chemistry.",
+    "question": "List five (5) common techniques used for purification in organic chemistry. [5 marks]",
     "options": [],
     "modelAnswer": "Any five:\n1. Crystallisation (recrystallisation): for purifying solids.\n2. Simple distillation: for separating a liquid from non-volatile impurities.\n3. Fractional distillation: for separating miscible liquids with close boiling points.\n4. Steam distillation: for volatile, water-immiscible compounds that decompose at their boiling points (e.g., essential oils, aniline).\n5. Distillation under reduced pressure (vacuum distillation): for liquids that decompose below their normal boiling points.\n6. Sublimation: for solids that pass directly into vapour (e.g., naphthalene, camphor).\n7. Chromatography (paper, thin-layer or column): for separating mixtures of similar compounds.\n8. Solvent extraction: using a separating funnel."
   },
@@ -17,7 +17,7 @@
     "category": "Structure and Bonding in Organic Compounds",
     "type": "Essay",
     "questionNumber": "2",
-    "question": "Give the structure of the first member of the following homologous series:\n(a) Alkyne\n(b) Alkanone\n(c) Alkanoic acid\n(d) Alkanamide\n(e) Alkanol",
+    "question": "Give the structure of the first member of the following homologous series:\n(a) Alkyne\n(b) Alkanone\n(c) Alkanoic acid\n(d) Alkanamide\n(e) Alkanol [5 marks]",
     "options": [],
     "modelAnswer": "(a) Alkyne: ethyne, HC≡CH (H–C≡C–H).\n\n(b) Alkanone: propanone, CH₃COCH₃ (CH₃–CO–CH₃). The first ketone has three carbons, because the C=O group must be between two carbon atoms.\n\n(c) Alkanoic acid: methanoic acid, HCOOH (H–CO–OH).\n\n(d) Alkanamide: methanamide, HCONH₂ (H–CO–NH₂).\n\n(e) Alkanol: methanol, CH₃OH (H₃C–OH)."
   },
@@ -28,7 +28,7 @@
     "category": "Organic Reactions",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "Give the organic product of the following reactions or indicate ‘no reaction’ if no product is formed:\n(a) 2CH₃CH₂Br + Na →\n(b) CH₃CH₂CH₃ + LiAlH₄ →\n(c) CH₃CH=CHCH₂Cl + H₂/Pt →\n(d) CH₃CH₂CH₂Br + CH₃ONa →\n(e) (CH₃)₂CHCH₂CH₃ + Cl₂ →",
+    "question": "Give the organic product of the following reactions or indicate ‘no reaction’ if no product is formed:\n(a) 2CH₃CH₂Br + Na →\n(b) CH₃CH₂CH₃ + LiAlH₄ →\n(c) CH₃CH=CHCH₂Cl + H₂/Pt →\n(d) CH₃CH₂CH₂Br + CH₃ONa →\n(e) (CH₃)₂CHCH₂CH₃ + Cl₂ → [5 marks]",
     "options": [],
     "modelAnswer": "(a) Butane, CH₃CH₂CH₂CH₃ (Wurtz reaction, in dry ether):\n2CH₃CH₂Br + 2Na → CH₃CH₂CH₂CH₃ + 2NaBr\nNote: the equation as printed shows one Na; two moles of sodium are needed to balance it.\n\n(b) No reaction. An alkane has no polar functional group that LiAlH₄ can reduce.\n\n(c) 1-Chlorobutane, CH₃CH₂CH₂CH₂Cl. Hydrogen adds across the C=C double bond (catalytic hydrogenation):\nCH₃CH=CHCH₂Cl + H₂ →(Pt) CH₃CH₂CH₂CH₂Cl\n\n(d) 1-Methoxypropane (methyl propyl ether), CH₃CH₂CH₂OCH₃ (Williamson ether synthesis):\nCH₃CH₂CH₂Br + CH₃ONa → CH₃CH₂CH₂OCH₃ + NaBr\n\n(e) Free-radical substitution takes place in ultraviolet light (or on heating); the paper does not state the condition, and in the dark there is no reaction. The main product is 2-chloro-2-methylbutane, because the tertiary hydrogen is replaced most easily:\n(CH₃)₂CHCH₂CH₃ + Cl₂ →(UV) (CH₃)₂CClCH₂CH₃ + HCl\nA mixture of monochloro isomers forms, including 1-chloro-2-methylbutane, 2-chloro-3-methylbutane and 1-chloro-3-methylbutane."
   },
@@ -39,7 +39,7 @@
     "category": "Structure and Bonding in Organic Compounds",
     "type": "Essay",
     "questionNumber": "4",
-    "question": "Classify the following statements as True or False:\n(a) Increase in molar mass leads to decrease in melting point of compounds in a homologous series.\n(b) Weak conjugate bases is obtained from strong acids.\n(c) The structure of a molecule does not affect its boiling point.\n(d) Polar compounds generally boils at higher temperature than non-polar compounds.\n(e) Water solubility of compounds generally increases with hydrogen bonding.",
+    "question": "Classify the following statements as True or False:\n(a) Increase in molar mass leads to decrease in melting point of compounds in a homologous series.\n(b) Weak conjugate bases is obtained from strong acids.\n(c) The structure of a molecule does not affect its boiling point.\n(d) Polar compounds generally boils at higher temperature than non-polar compounds.\n(e) Water solubility of compounds generally increases with hydrogen bonding. [5 marks]",
     "options": [],
     "modelAnswer": "(a) False. In a homologous series, melting point generally increases with molar mass, because the van der Waals forces between larger molecules are stronger.\n\n(b) True. A strong acid ionises completely, so its conjugate base has very little tendency to accept a proton back (e.g., Cl⁻ from HCl).\n\n(c) False. Structure affects boiling point. Branched isomers have lower boiling points than straight-chain ones, because they have less surface contact; e.g., pentane boils at 36°C but 2,2-dimethylpropane at 9.5°C.\n\n(d) True. Polar molecules attract each other by dipole–dipole forces as well as van der Waals forces, so for molecules of similar size, more energy is needed to separate them.\n\n(e) True. Compounds that can form hydrogen bonds with water molecules (e.g., alcohols, carboxylic acids, amines) dissolve more readily in water."
   },
@@ -72,7 +72,7 @@
     "category": "Structure and Bonding in Organic Compounds",
     "type": "Essay",
     "questionNumber": "6",
-    "question": "Define Resonance effect and Electrometric effect.",
+    "question": "Define Resonance effect and Electrometric effect. [5 marks]",
     "options": [],
     "modelAnswer": "Misprint note: 'Electrometric effect' should be Electromeric effect.\n\nResonance (mesomeric) effect: the permanent delocalisation of π electrons or lone pairs through a conjugated system, which changes the electron density at different parts of the molecule. The molecule can then be represented by two or more canonical (resonance) structures; its real structure is a hybrid of these and is more stable than any one of them. A group that releases electrons by resonance shows a +R effect (e.g., –OH, –NH₂); one that withdraws electrons shows a –R effect (e.g., –NO₂, –CHO). Examples: benzene, the carboxylate ion.\n\nElectromeric effect: the temporary, complete transfer of the shared π electrons of a multiple bond to one of the bonded atoms. It happens only when an attacking reagent approaches, and it disappears when the reagent is removed. For example, when a nucleophile approaches C=O, the π electrons shift completely to oxygen. It is +E if the electrons move towards the attacking reagent and –E if they move away from it."
   },
@@ -83,7 +83,7 @@
     "category": "Isomerism in Organic Compounds",
     "type": "Essay",
     "questionNumber": "7",
-    "question": "Give the name of five (5) structural isomers of pentenes.",
+    "question": "Give the name of five (5) structural isomers of pentenes. [5 marks]",
     "options": [],
     "modelAnswer": "Pentenes have the molecular formula C₅H₁₀. The five structural isomers are:\n1. Pent-1-ene: CH₂=CHCH₂CH₂CH₃\n2. Pent-2-ene: CH₃CH=CHCH₂CH₃ (exists as cis and trans geometric isomers)\n3. 2-Methylbut-1-ene: CH₂=C(CH₃)CH₂CH₃\n4. 3-Methylbut-1-ene: CH₂=CHCH(CH₃)₂\n5. 2-Methylbut-2-ene: (CH₃)₂C=CHCH₃"
   },
@@ -94,7 +94,7 @@
     "category": "Amines",
     "type": "Essay",
     "questionNumber": "8",
-    "question": "Use formulae to illustrate the following:\n(a) tertiary amine\n(b) organometallic compound\n(c) quaternary ammonium salt\n(d) alkane triol\n(e) diazonium salt.",
+    "question": "Use formulae to illustrate the following:\n(a) tertiary amine\n(b) organometallic compound\n(c) quaternary ammonium salt\n(d) alkane triol\n(e) diazonium salt. [5 marks]",
     "options": [],
     "modelAnswer": "(a) Tertiary amine (nitrogen bonded to three alkyl groups): trimethylamine, (CH₃)₃N, or triethylamine, (C₂H₅)₃N.\n\n(b) Organometallic compound (a carbon–metal bond): methylmagnesium bromide (a Grignard reagent), CH₃MgBr, or tetraethyl lead, (C₂H₅)₄Pb.\n\n(c) Quaternary ammonium salt (nitrogen bonded to four alkyl groups): tetramethylammonium chloride, (CH₃)₄N⁺Cl⁻.\n\n(d) Alkane triol (three –OH groups): propane-1,2,3-triol (glycerol), HOCH₂CH(OH)CH₂OH.\n\n(e) Diazonium salt: benzenediazonium chloride, C₆H₅N₂⁺Cl⁻ (C₆H₅–N≡N⁺ Cl⁻)."
   },
@@ -105,7 +105,7 @@
     "category": "Petroleum Industry",
     "type": "Essay",
     "questionNumber": "9",
-    "question": "List Five (5) conversion processes in the refining of crude oil (petroleum).",
+    "question": "List Five (5) conversion processes in the refining of crude oil (petroleum). [5 marks]",
     "options": [],
     "modelAnswer": "Any five:\n1. Thermal cracking: large molecules are broken into smaller ones by heat and pressure.\n2. Catalytic cracking: large molecules are broken down using a catalyst (e.g., zeolites, Al₂O₃/SiO₂) to give petrol and alkenes.\n3. Hydrocracking: cracking in the presence of hydrogen.\n4. Catalytic reforming: straight-chain alkanes are converted to cyclic and aromatic hydrocarbons (e.g., using a Pt catalyst) to raise the octane number.\n5. Isomerisation: straight-chain alkanes are converted to branched isomers.\n6. Alkylation: small alkanes and alkenes are combined into larger branched molecules for high-octane petrol.\n7. Polymerisation: small alkenes are joined into larger molecules.\n8. Coking: heavy residues are converted to lighter products and petroleum coke."
   },
@@ -116,7 +116,7 @@
   "category": "Organic Reactions",
   "type": "Essay",
   "questionNumber": "10",
-  "question": "Consider the following scheme of reactions.\n(a) Identify a reagent for Reaction 2. Name the organic product, P.\n(b) Identify a reagent for Reaction 5. Name the organic product, Q.\n(c) Identify a reagent for Reaction 3.",
+  "question": "Consider the following scheme of reactions.\n(a) Identify a reagent for Reaction 2. Name the organic product, P.\n(b) Identify a reagent for Reaction 5. Name the organic product, Q.\n(c) Identify a reagent for Reaction 3. [5 marks]",
   "image": {
     "src": "images/ijmb/chemistry/2016/chem-2016-paper2-10.png",
     "alt": "Reaction scheme: ethene to bromoethane with HBr (Reaction 1); bromoethane to CH₃CH₂CN, P (Reaction 2) and to CH₃CH₂NH₂, Q (Reaction 5); ethene to epoxyethane C₂H₄O (Reaction 3); epoxyethane to ethane-1,2-diol (Reaction 4)"

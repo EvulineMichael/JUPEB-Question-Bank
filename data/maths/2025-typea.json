@@ -681,7 +681,7 @@
     "category": "Introduction to Statistics",
     "type": "Essay",
     "questionNumber": "5a",
-    "question": "(a) The table below shows the distribution of marks of 100 candidates in a JUPEB examination.\nMark range: 21-33, 31-44, 41-55, 51-66, 61-77, 71-88\nFrequency: 9, 22, 25, 20, 16, 8\n(i) Draw the cumulative frequency curve for the distribution;\n(ii) from the curve, obtain the semi-interquartile range of the distribution;\n(iii) how many students passed the examination if 50% was the pass mark?",
+    "question": "(a) The table below shows the distribution of marks of 100 candidates in a JUPEB examination.\nMark range: 21-33, 31-44, 41-55, 51-66, 61-77, 71-88\nFrequency: 9, 22, 25, 20, 16, 8\n(i) Draw the cumulative frequency curve for the distribution;\n(ii) from the curve, obtain the semi-interquartile range of the distribution;\n(iii) how many students passed the examination if 50% was the pass mark? [8 marks]",
     "options": [],
     "modelAnswer": "Note: the class limits are misprinted in the paper (21-33, 31-44, ...). They are read as 21-30, 31-40, 41-50, 51-60, 61-70, 71-80, with upper class boundaries 30.5, 40.5, 50.5, 60.5, 70.5, 80.5.\n\nCumulative frequencies: 9, 31, 56, 76, 92, 100.\n\n(i) Plot cumulative frequency against upper class boundaries and draw a smooth ogive.\n\n(ii) Q1 is at cf = 25, in the 31-40 class: Q1 ≈ 30.5 + (25 − 9)/22 × 10 ≈ 37.8.\nQ3 is at cf = 75, in the 51-60 class: Q3 ≈ 50.5 + (75 − 56)/20 × 10 ≈ 60.0.\n\nSemi-interquartile range = (Q3 − Q1)/2 = (60.0 − 37.8)/2 ≈ 11.1.\n(Values read from a hand-drawn ogive will be close to these.)\n\n(iii) Students scoring below 50 are those up to the boundary 49.5: cf ≈ 31 + (49.5 − 40.5)/10 × 25 ≈ 53.5.\n\nNumber who passed ≈ 100 − 53.5 ≈ 46 students (about 46 to 47)."
   },
@@ -691,7 +691,7 @@
     "category": "Normal Distribution",
     "type": "Essay",
     "questionNumber": "5b",
-    "question": "(b) The average height of a certain age group of people is 53 inches. The standard deviation is 4 inches. If the variable is normally distributed, find the probability that the selected individual's height will be\n(i) greater than 55 inches;\n(ii) between 50 and 55 inches.",
+    "question": "(b) The average height of a certain age group of people is 53 inches. The standard deviation is 4 inches. If the variable is normally distributed, find the probability that the selected individual's height will be\n(i) greater than 55 inches;\n(ii) between 50 and 55 inches. [4 marks]",
     "options": [],
     "modelAnswer": "X ~ N(53, 4²).\n\n(i) Z = (55-53)/4 = 0.5.\nP(X > 55) = P(Z > 0.5) = 1 - 0.6915 = 0.3085.\n\n(ii) Z₁ = (50-53)/4 = -0.75.\nZ₂ = 0.5.\nP(50 < X < 55) = Φ(0.5) - Φ(-0.75)\n= 0.6915 - 0.2266\n= 0.4649."
   },

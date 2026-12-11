@@ -1,0 +1,68 @@
+[
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Biological Methods and Application",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "The following table presents data obtained from an experiment to determine the number of pods produced per plant in an experiment in which nitrogen was added in varying concentrations. Each treatment was replicated ten (10) times.\nNitrogen concentration in growth media (mg/g), replications 1–10:\n0 mg/g: 8, 4, 6, 7, 6, 5, 8, 9, 5, 5\n5 mg/g: 7, 8, 7, 9, 8, 7, 6, 7, 8, 9\n10 mg/g: 9, 8, 9, 8, 7, 9, 8, 9, 9, 9\n20 mg/g: 10, 9, 9, 10, 11, 12, 9, 7, 9, 8\n40 mg/g: 9, 7, 7, 6, 7, 8, 6, 6, 7, 8\nUse the data to answer the following:\n(i) What is the range of the number of pods produced from each treatment (concentration of nitrogen)? (6 marks)\n(ii) What is the arithmetic mean of the number of pods produced from each treatment? (6 marks)\n(iii) Present the mean number of pods produced from the treatments on a bar chart. (5 marks)\n(iv) What is the median number of pods produced by each treatment? (11 marks)\n(v) What is the modal number of pods produced by each treatment? (6 marks)\n(vi) Calculate the variance of the number of pods produced by the 10 mg/g treatment. (5 marks)\n(vii) Calculate the standard error of the number of pods produced by the 10 mg/g treatment. (4 marks)",
+  "options": [],
+  "modelAnswer": "Data in order (lowest to highest):\n0 mg/g: 4, 5, 5, 5, 6, 6, 7, 8, 8, 9 (sum 63)\n5 mg/g: 6, 7, 7, 7, 7, 8, 8, 8, 9, 9 (sum 76)\n10 mg/g: 7, 8, 8, 8, 9, 9, 9, 9, 9, 9 (sum 85)\n20 mg/g: 7, 8, 9, 9, 9, 9, 10, 10, 11, 12 (sum 94)\n40 mg/g: 6, 6, 6, 7, 7, 7, 7, 8, 8, 9 (sum 71)\n\n(i) Range = highest − lowest:\n0 mg/g: 9 − 4 = 5\n5 mg/g: 9 − 6 = 3\n10 mg/g: 9 − 7 = 2\n20 mg/g: 12 − 7 = 5\n40 mg/g: 9 − 6 = 3\n\n(ii) Mean = sum ÷ 10:\n0 mg/g: 6.3\n5 mg/g: 7.6\n10 mg/g: 8.5\n20 mg/g: 9.4\n40 mg/g: 7.1\n\n(iii) Bar chart: nitrogen concentration (0, 5, 10, 20, 40 mg/g) on the x-axis and mean number of pods (0–10) on the y-axis; draw bars of equal width and equal spacing with heights 6.3, 7.6, 8.5, 9.4 and 7.1. Give the chart a title and label both axes. It shows pod number rising with nitrogen up to 20 mg/g, then falling at 40 mg/g (too much nitrogen reduces yield).\n\n(iv) Median (n = 10, so the average of the 5th and 6th values):\n0 mg/g: (6 + 6)/2 = 6\n5 mg/g: (7 + 8)/2 = 7.5\n10 mg/g: (9 + 9)/2 = 9\n20 mg/g: (9 + 9)/2 = 9\n40 mg/g: (7 + 7)/2 = 7\n\n(v) Mode (most frequent value):\n0 mg/g: 5 (occurs 3 times)\n5 mg/g: 7 (4 times)\n10 mg/g: 9 (6 times)\n20 mg/g: 9 (4 times)\n40 mg/g: 7 (4 times)\n\n(vi) 10 mg/g treatment, mean x̄ = 8.5.\nDeviations (x − 8.5): 0.5, −0.5, 0.5, −0.5, −1.5, 0.5, −0.5, 0.5, 0.5, 0.5.\nSquared deviations: six values of 9 → (0.5)² = 0.25 each = 1.50; three values of 8 → (−0.5)² = 0.25 each = 0.75; one value of 7 → (−1.5)² = 2.25.\nΣ(x − x̄)² = 1.50 + 0.75 + 2.25 = 4.50.\nSample variance s² = Σ(x − x̄)²/(n − 1) = 4.50/9 = 0.50.\n(If the population formula is used, variance = 4.50/10 = 0.45.)\n\n(vii) Standard deviation s = √0.50 = 0.707.\nStandard error SE = s/√n = 0.707/√10 = 0.707/3.162 = 0.224."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Taxonomy of Lower and Higher Plants",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "Answer the following questions by providing the most appropriate response in the blank spaces (spelling of single-word answers and scientific terms must be correct):\n(i) Seed-bearing vascular plants are referred to as ____\n(ii) A plastid that stores starch is called ____\n(iii) The arrangement of the calyx and corolla in the floral bud is known as ____\n(iv) ____ refers to the type of reproduction in algae in which the male and female gametes are morphologically different.\n(v) The spores produced in Basidiomycotina are called ____\n(vi) Rod-shaped bacteria are called ____\n(vii) The structure responsible for the absorption of water and nutrients in bryophytes is called ____\n(viii) The extinct class of the Pteridophyta is called ____\n(ix) Organisms with membrane-bound organelles in their cells are referred to as ____\n(x) The entire mass of hyphae in fungi is termed ____ [20 marks]",
+  "options": [],
+  "modelAnswer": "(i) Spermatophytes (seed plants)\n(ii) Amyloplast (a leucoplast that stores starch)\n(iii) Aestivation\n(iv) Heterogamy (anisogamy; oogamy when the female gamete is a large non-motile egg)\n(v) Basidiospores\n(vi) Bacilli (singular: bacillus)\n(vii) Rhizoids\n(viii) Psilophytopsida (Psilophytales, e.g. Rhynia); the class of extinct early vascular plants\n(ix) Eukaryotes\n(x) Mycelium"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Ecology",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "Give a brief explanation of the following concepts: (i) conservation of biodiversity (ii) ecological succession (iii) ecosystem (iv) food chain. (5 marks each)",
+  "options": [],
+  "modelAnswer": "(i) Conservation of biodiversity: the protection, preservation, management and sustainable use of the variety of living organisms (genetic, species and ecosystem diversity) to prevent their loss or extinction. Methods include in-situ conservation (national parks such as Yankari and Kainji Lake, game and forest reserves, sacred groves) and ex-situ conservation (zoos, botanical gardens, seed banks, gene banks, tissue culture), together with laws against poaching and deforestation and public education.\n\n(ii) Ecological succession: the gradual, orderly change in the species composition of a community over time until a stable climax community is reached. Primary succession starts on bare surfaces with no soil (e.g. bare rock, new volcanic land): lichens and mosses (pioneers) → grasses and herbs → shrubs → trees (climax forest). Secondary succession occurs where an existing community has been destroyed but soil remains (e.g. abandoned farmland or after fire).\n\n(iii) Ecosystem: a natural unit consisting of a community of living organisms (biotic components: producers, consumers, decomposers) interacting with each other and with their non-living (abiotic) environment (soil, water, air, temperature, light), with flow of energy and cycling of nutrients. Examples: a pond, a forest, a grassland.\n\n(iv) Food chain: a linear sequence of feeding relationships showing how energy passes from producers through a series of consumers, each organism being eaten by the next. Example: grass → grasshopper → lizard → hawk. Energy decreases at each trophic level (about 10% is transferred)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Taxonomy of Lower and Higher Plants",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "(a) In a tabular form, present the differences between algae and bryophytes. (10 marks)\n(b) Write short notes on the types and range of forms of lichens. (10 marks)",
+  "options": [],
+  "modelAnswer": "(a)\nAlgae | Bryophytes\n1. Mostly aquatic (fresh and marine water) | Mostly terrestrial, in damp shady places\n2. Body is a thallus, unicellular, colonial or filamentous, with no tissue differentiation | Body is differentiated into a leafy shoot (mosses) or thallus (liverworts), with rhizoids\n3. Sex organs are usually unicellular | Sex organs (antheridia and archegonia) are multicellular and protected by a jacket of sterile cells\n4. No embryo formed | Zygote develops into an embryo retained on the gametophyte\n5. No clear alternation of generations in many | Clear alternation of generations; gametophyte dominant\n6. No rhizoids (some have holdfasts) | Have rhizoids for anchorage and absorption\n7. Various pigments (chlorophyll, phycoerythrin, fucoxanthin): green, red, brown | Only green (chlorophyll a and b)\n8. Examples: Spirogyra, Chlamydomonas, Fucus | Examples: Funaria (moss), Marchantia (liverwort)\n\n(b) Lichens are composite organisms formed by a symbiotic association between a fungus (mycobiont, usually an ascomycete) and an alga or cyanobacterium (photobiont). The fungus gives protection, water and minerals; the alga makes food by photosynthesis.\nTypes (by form of thallus):\n1. Crustose lichens: flat, crust-like, tightly attached to rocks or bark; cannot be removed without damaging the surface (e.g. Graphis, Lecanora).\n2. Foliose lichens: leaf-like, flat lobes loosely attached by rhizines; can be peeled off (e.g. Parmelia, Physcia).\n3. Fruticose lichens: shrub-like, branched, upright or hanging, attached at one point (e.g. Usnea, Cladonia).\n4. Squamulose and leprose forms also occur.\nRange: they grow on bare rocks, tree bark, soil, walls and roofs, from deserts to the poles; they are pioneers in succession, and many are sensitive indicators of air pollution (sulphur dioxide)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Plant Morphology/Anatomy",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Discuss the different forms of root modifications in angiosperms. (20 marks)",
+  "options": [],
+  "modelAnswer": "Roots are modified to perform functions other than anchorage and absorption.\n\nModifications of tap roots (for food storage):\n1. Conical root: broad at the top, tapering downwards (e.g. carrot).\n2. Fusiform (spindle) root: swollen in the middle, tapering at both ends (e.g. radish).\n3. Napiform root: very swollen at the top, round, abruptly tapering (e.g. turnip, beetroot).\n4. Tuberous root: irregularly swollen (e.g. Mirabilis).\n\nModifications of adventitious roots:\n1. Root tubers (fasciculated/storage): food stored in clusters of swollen adventitious roots (e.g. sweet potato, cassava, dahlia).\n2. Prop (pillar) roots: grow down from branches to the ground for support (e.g. banyan, Ficus).\n3. Stilt roots: grow from the lower nodes of the stem obliquely into the soil for support (e.g. maize, sugarcane, Rhizophora mangrove).\n4. Climbing roots: arise from nodes to help weak stems climb (e.g. Piper betel, Pothos, ivy).\n5. Aerial (epiphytic) roots: hang in the air with a spongy velamen tissue to absorb moisture (e.g. orchids).\n6. Pneumatophores (respiratory roots): grow upwards out of waterlogged mud with lenticels for gaseous exchange (e.g. Avicennia in mangrove swamps).\n7. Buttress roots: plank-like roots at the base of large trees for support (e.g. silk cotton tree, Ceiba).\n8. Haustoria (sucking roots): parasitic plants penetrate the host's vascular tissue (e.g. Cuscuta (dodder), mistletoe/Loranthus).\n9. Contractile roots: pull bulbs and corms deeper into the soil (e.g. onion, Crocus).\n10. Photosynthetic (assimilatory) roots: green roots that photosynthesise (e.g. Tinospora, some orchids).\n11. Root nodules: swellings housing nitrogen-fixing bacteria (Rhizobium) in legumes.\n12. Floating roots (e.g. Jussiaea) for buoyancy.\n(Diagrams of each type earn marks.)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2023,
+  "paper": "Paper I",
+  "category": "Nutrition in Plants",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "(a) Write explanatory notes on photosynthesis. (10 marks)\n(b) Outline the general characteristics of the bryophytes. (10 marks)",
+  "options": [],
+  "modelAnswer": "(a) Photosynthesis is the process by which green plants (and some algae and bacteria) use light energy, absorbed by chlorophyll, to make carbohydrates (glucose) from carbon dioxide and water, releasing oxygen as a by-product.\n6CO₂ + 6H₂O → (light, chlorophyll) → C₆H₁₂O₆ + 6O₂ (or with 12H₂O on the left and 6H₂O on the right, showing that the oxygen comes from water).\n\nSite: the chloroplasts, mainly in the palisade mesophyll of leaves.\n\nStages:\n1. Light-dependent reactions (in the grana/thylakoids): chlorophyll absorbs light; water is split (photolysis) into hydrogen ions, electrons and oxygen, which is released; ATP and NADPH (reduced NADP) are produced.\n2. Light-independent reactions (Calvin cycle, in the stroma): CO₂ is fixed by the enzyme RuBisCO with ribulose bisphosphate; using ATP and NADPH, it is reduced to triose phosphate, which forms glucose, starch and other organic compounds.\n\nFactors affecting the rate: light intensity, carbon dioxide concentration, temperature, water supply, chlorophyll content (limiting factors).\n\nImportance: provides food for all living things; releases oxygen for respiration; removes carbon dioxide from the atmosphere; source of energy in fossil fuels.\n\n(b) General characteristics of bryophytes (mosses, liverworts, hornworts):\n1. Small, simple land plants growing in moist, shady places; 'amphibians of the plant kingdom'.\n2. The gametophyte (haploid) is the dominant, independent, photosynthetic generation; the sporophyte is dependent on it.\n3. No true roots, stems or leaves; anchored by rhizoids.\n4. No vascular tissue (no xylem or phloem).\n5. Water is needed for fertilisation: biflagellate antherozoids swim to the egg.\n6. Multicellular sex organs: antheridia (male) and archegonia (female).\n7. Alternation of generations.\n8. Spores are produced in a capsule; dispersed by wind.\n9. Asexual reproduction by gemmae, fragmentation.\n10. Examples: Funaria and Polytrichum (mosses), Marchantia and Riccia (liverworts)."
+ }
+]

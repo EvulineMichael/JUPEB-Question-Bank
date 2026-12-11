@@ -583,7 +583,7 @@
     "category": "Ionic Equilibria",
     "type": "Essay",
     "questionNumber": "1c",
-    "question": "(c) State whether a reaction will occur or not among the following pairs and write the molecular, total ionic, net ionic equations where applicable:\n(i) Sodium sulphate (Na2SO4) solution + strontium nitrate (Sr(NO3)2) solution\n(ii) Ammonium perchlorate (NH4ClO4) solution and sodium bromide (NaBr) solution",
+    "question": "(c) State whether a reaction will occur or not among the following pairs and write the molecular, total ionic, net ionic equations where applicable:\n(i) Sodium sulphate (Na2SO4) solution + strontium nitrate (Sr(NO3)2) solution\n(ii) Ammonium perchlorate (NH4ClO4) solution and sodium bromide (NaBr) solution [3 marks]",
     "options": [],
     "modelAnswer": "(i) Reaction WILL occur:\nNa₂SO₄ + Sr(NO₃)₂ → SrSO₄(s) + 2NaNO₃.\nNet ionic: Sr²⁺ + SO₄²⁻ → SrSO₄(s).\n\n(ii) Reaction will NOT occur — all products soluble.\nNo net reaction."
   },
@@ -593,7 +593,7 @@
     "category": "Coordination Chemistry",
     "type": "Essay",
     "questionNumber": "1d",
-    "question": "(d) Determine the oxidation number of Zinc in the following compounds:\n(i) Zn(NH3)4SO4\n(ii) [Zn(NH3)5Cl]^{2-}",
+    "question": "(d) Determine the oxidation number of Zinc in the following compounds:\n(i) Zn(NH3)4SO4\n(ii) [Zn(NH3)5Cl]^{2-} [2 marks]",
     "options": [],
     "modelAnswer": "(i) Zn(NH₃)₄SO₄: Zn = +2.\n\n(ii) [Zn(NH₃)₅Cl]²⁻: x + 5(0) + (−1) = −2 → x = −1.\n\nNote: A −1 oxidation state for zinc is highly unusual — the formula may contain a typo."
   },
@@ -613,7 +613,7 @@
     "category": "Ionic Equilibria",
     "type": "Essay",
     "questionNumber": "2b",
-    "question": "(b) What is meant by the term Precipitation reaction?",
+    "question": "(b) What is meant by the term Precipitation reaction? [1 mark]",
     "options": [],
     "modelAnswer": "A double displacement reaction where two aqueous solutions form an insoluble solid (precipitate)."
   },
@@ -663,7 +663,7 @@
     "category": "Chemical Kinetics",
     "type": "Essay",
     "questionNumber": "4a",
-    "question": "(a) State the expressions for the Integrated rate law and the unit of the rate constant for:\n(i) zeroth-order reaction\n(ii) First-order reaction",
+    "question": "(a) State the expressions for the Integrated rate law and the unit of the rate constant for:\n(i) zeroth-order reaction\n(ii) First-order reaction [3 marks]",
     "options": [],
     "modelAnswer": "(i) Zero-order: [A] = [A]₀ − kt. Unit of k: mol L⁻¹ s⁻¹.\n\n(ii) First-order: ln[A] = ln[A]₀ − kt. Unit of k: s⁻¹."
   },
@@ -673,7 +673,7 @@
     "category": "Thermochemistry",
     "type": "Essay",
     "questionNumber": "4b",
-    "question": "(b) The enthalpy change for the reaction: C2H4 + Cl2 → C2H4Cl2 is -129 kJmol^{-1}. Given the following bond energy values:\nBond: C-C (+330), C=C (+612), C-H (+415), Cl-Cl (+243)\nDetermine the bond energy for the C-Cl bond.",
+    "question": "(b) The enthalpy change for the reaction: C2H4 + Cl2 → C2H4Cl2 is -129 kJmol^{-1}. Given the following bond energy values:\nBond: C-C (+330), C=C (+612), C-H (+415), Cl-Cl (+243)\nDetermine the bond energy for the C-Cl bond. [3 marks]",
     "options": [],
     "modelAnswer": "Bonds broken: C=C (612) + 4C–H (1660) + Cl–Cl (243) = 2515 kJ.\nBonds formed: C–C (330) + 4C–H (1660) + 2C–Cl (2x) = 1990 + 2x.\n\n−129 = 2515 − (1990 + 2x).\n2x = 654.\nx = 327 kJ/mol."
   },
@@ -683,7 +683,7 @@
     "category": "Chemical Kinetics",
     "type": "Essay",
     "questionNumber": "4c",
-    "question": "(c) The rate constants for the reaction A2(g) + B2(g) → 2AB(g) are 4.52 dm^3 mol^{-1} sec at 298 K and 12.64 dm^3 mol^{-1} sec at 400 K. Calculate the activation energy Ea for this reaction. (R = 8.314 J/mol.K)",
+    "question": "(c) The rate constants for the reaction A2(g) + B2(g) → 2AB(g) are 4.52 dm^3 mol^{-1} sec at 298 K and 12.64 dm^3 mol^{-1} sec at 400 K. Calculate the activation energy Ea for this reaction. (R = 8.314 J/mol.K) [3 marks]",
     "options": [],
     "modelAnswer": "ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂).\n\n1.0286 = (Ea/8.314) × 8.556×10⁻⁴.\nEa ≈ 10.0 kJ/mol."
   },
@@ -703,7 +703,7 @@
     "category": "Periodicity",
     "type": "Essay",
     "questionNumber": "5a",
-    "question": "(a) Give a reason each for the following:\n(i) Electronegativity increase from left to right in the periodic table.\n(ii) Ionisation enthalpy decrease in a group from top to bottom.\n(iii) Helium has electronic configuration of 1s^2 but it is placed in p-block in group 18.",
+    "question": "(a) Give a reason each for the following:\n(i) Electronegativity increase from left to right in the periodic table.\n(ii) Ionisation enthalpy decrease in a group from top to bottom.\n(iii) Helium has electronic configuration of 1s^2 but it is placed in p-block in group 18. [3 marks]",
     "options": [],
     "modelAnswer": "(i) Increasing effective nuclear charge across a period → stronger attraction for bonding electrons.\n\n(ii) Increased atomic radius and shielding down a group → outer electrons held less tightly.\n\n(iii) He has a filled valence shell and chemical properties identical to other noble gases → placed in Group 18."
   },
@@ -713,7 +713,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "5b",
-    "question": "(b) Account for why:\n(i) the second ionization energy of alkali metals is higher than that of alkaline earth metals?\n(ii) the solution of alkali metals in liquid ammonia is conducting in nature?\n(iii) HF is the weakest acid among haloacids in spite of the fact that F is most electronegative?",
+    "question": "(b) Account for why:\n(i) the second ionization energy of alkali metals is higher than that of alkaline earth metals?\n(ii) the solution of alkali metals in liquid ammonia is conducting in nature?\n(iii) HF is the weakest acid among haloacids in spite of the fact that F is most electronegative? [3 marks]",
     "options": [],
     "modelAnswer": "(i) Alkali metals: first IE removes ns¹ electron leaving noble gas core — second IE breaks into filled inner shell (very high).\n\n(ii) Alkali metals in liquid ammonia release solvated electrons that act as charge carriers → conducting.\n\n(iii) H–F bond is very strong (565 kJ/mol) — does not fully ionize despite high polarity."
   },
@@ -723,7 +723,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "5c",
-    "question": "(c) Using appropriate chemical equations, show what happens when Calcium is treated with:\n(i) Nitrogen.\n(ii) dilute tetraoxosulphate (VI) acid.",
+    "question": "(c) Using appropriate chemical equations, show what happens when Calcium is treated with:\n(i) Nitrogen.\n(ii) dilute tetraoxosulphate (VI) acid. [2 marks]",
     "options": [],
     "modelAnswer": "(i) 3Ca + N₂ → Ca₃N₂ (calcium nitride).\n\n(ii) Ca + H₂SO₄ → CaSO₄ + H₂ (reaction self-limits due to insoluble CaSO₄ passivation layer)."
   },
@@ -733,7 +733,7 @@
     "category": "Coordination Chemistry",
     "type": "Essay",
     "questionNumber": "5d",
-    "question": "(d) What is the oxidation state of Co in the complex [Co(NH3)2(NO2)Cl][Au(CN)2]?",
+    "question": "(d) What is the oxidation state of Co in the complex [Co(NH3)2(NO2)Cl][Au(CN)2]? [2 marks]",
     "options": [],
     "modelAnswer": "[Au(CN)₂]⁻ has charge −1.\n\nOverall neutral → [Co(NH₃)₂(NO₂)Cl]⁺ has charge +1.\n\nx + 2(0) + (−1) + (−1) = +1 → x = +3.\n\nCo oxidation state = +3."
   },
@@ -743,7 +743,7 @@
     "category": "Coordination Chemistry",
     "type": "Essay",
     "questionNumber": "6a",
-    "question": "(a) Write the correct formula for the following compounds:\n(i) CrCl3·6H2O (violet, with three chloride ions/unit formula)\n(ii) CrCl3·6H2O (light green colour with two chloride ions/unit formula)\n(iii) CrCl3·6H2O (dark green colour with one chloride ion/unit formula)",
+    "question": "(a) Write the correct formula for the following compounds:\n(i) CrCl3·6H2O (violet, with three chloride ions/unit formula)\n(ii) CrCl3·6H2O (light green colour with two chloride ions/unit formula)\n(iii) CrCl3·6H2O (dark green colour with one chloride ion/unit formula) [3 marks]",
     "options": [],
     "modelAnswer": "(i) [Cr(H₂O)₆]Cl₃ (violet).\n(ii) [Cr(H₂O)₅Cl]Cl₂·H₂O (light green).\n(iii) [Cr(H₂O)₄Cl₂]Cl·2H₂O (dark green)."
   },
@@ -753,7 +753,7 @@
     "category": "Coordination Chemistry",
     "type": "Essay",
     "questionNumber": "6b",
-    "question": "(b) Arrange the following complexes in order of increasing electrical conductivity: [Co(NH3)3Cl3]; [Co(NH3)5Cl]Cl2; [Co(NH3)6]Cl3; [Co(NH3)4Cl2]Cl.",
+    "question": "(b) Arrange the following complexes in order of increasing electrical conductivity: [Co(NH3)3Cl3]; [Co(NH3)5Cl]Cl2; [Co(NH3)6]Cl3; [Co(NH3)4Cl2]Cl. [2 marks]",
     "options": [],
     "modelAnswer": "[Co(NH₃)₃Cl₃] < [Co(NH₃)₄Cl₂]Cl < [Co(NH₃)₅Cl]Cl₂ < [Co(NH₃)₆]Cl₃\n\n(0, 2, 3, and 4 ions respectively per formula unit)."
   },
@@ -763,7 +763,7 @@
     "category": "Chemistry of Hydrogen",
     "type": "Essay",
     "questionNumber": "6c",
-    "question": "(c) Hydrogen forms compounds with elements W, X, Y and Z having atomic number 9, 11, 12 and 17 respectively.\n(i) Write a balanced chemical equation for the formation of each of the compounds in (c) above.\n(ii) What type of hydride is each of the compound in (ci) above?",
+    "question": "(c) Hydrogen forms compounds with elements W, X, Y and Z having atomic number 9, 11, 12 and 17 respectively.\n(i) Write a balanced chemical equation for the formation of each of the compounds in (c) above.\n(ii) What type of hydride is each of the compound in (ci) above? [3 marks]",
     "options": [],
     "modelAnswer": "(i) H₂ + F₂ → 2HF (covalent).\n2Na + H₂ → 2NaH (ionic/saline).\nMg + H₂ → MgH₂ (ionic/saline).\nH₂ + Cl₂ → 2HCl (covalent).\n\n(ii) HF: covalent hydride.\nNaH: ionic (saline) hydride.\nMgH₂: ionic (saline) hydride.\nHCl: covalent hydride."
   },
@@ -783,7 +783,7 @@
     "category": "Macromolecules",
     "type": "Essay",
     "questionNumber": "7a",
-    "question": "(a) Differentiate between the following sets of terms:\n(i) Thermoplastics and Thermosets\n(ii) Natural and Synthetic polymers\n(iii) Addition and condensation polymers",
+    "question": "(a) Differentiate between the following sets of terms:\n(i) Thermoplastics and Thermosets\n(ii) Natural and Synthetic polymers\n(iii) Addition and condensation polymers [3 marks]",
     "options": [],
     "modelAnswer": "(i) Thermoplastics: soften on heating, remouldable (e.g., PE, PVC).\nThermosets: irreversible cross-linking, cannot remelt (e.g., Bakelite).\n\n(ii) Natural: produced by living organisms (e.g., proteins, cellulose, natural rubber).\nSynthetic: man-made (e.g., nylon, polyester, PVC).\n\n(iii) Addition: monomers with C=C join without by-product.\nCondensation: monomers with two functional groups join with elimination of small molecule (H₂O, HCl)."
   },
@@ -813,7 +813,7 @@
     "category": "Alkanes, Alkenes, Alkynes",
     "type": "Essay",
     "questionNumber": "7d",
-    "question": "(d) Give reasons for the following observations:\n(i) Alkynes generally have higher boiling points than corresponding alkenes.\n(ii) Benzenes readily undergo substitution reaction instead of addition reactions.",
+    "question": "(d) Give reasons for the following observations:\n(i) Alkynes generally have higher boiling points than corresponding alkenes.\n(ii) Benzenes readily undergo substitution reaction instead of addition reactions. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Alkynes have stronger London dispersion forces due to higher electron density and linear geometry.\n\n(ii) Substitution preserves aromatic delocalized π-system (resonance stabilization); addition destroys it."
   },
@@ -823,7 +823,7 @@
     "category": "Alkyl Halides",
     "type": "Essay",
     "questionNumber": "8a",
-    "question": "(a) Sodium hydroxide solution was mixed in three different vessels A, B, C containing haloalkanes. The mixture was acidified with dilute nitric acid, followed by silver nitrate solution. The precipitates obtained in vessels A, B and C were yellow, white and pale yellow respectively.\n(i) Identify the halide ions present in each vessel.\n(ii) Arrange the halide ions in their order of increasing reactivity.",
+    "question": "(a) Sodium hydroxide solution was mixed in three different vessels A, B, C containing haloalkanes. The mixture was acidified with dilute nitric acid, followed by silver nitrate solution. The precipitates obtained in vessels A, B and C were yellow, white and pale yellow respectively.\n(i) Identify the halide ions present in each vessel.\n(ii) Arrange the halide ions in their order of increasing reactivity. [2 marks]",
     "options": [],
     "modelAnswer": "(i) A (yellow) = I⁻ (AgI). B (white) = Cl⁻ (AgCl). C (pale yellow) = Br⁻ (AgBr).\n\n(ii) Cl⁻ < Br⁻ < I⁻."
   },

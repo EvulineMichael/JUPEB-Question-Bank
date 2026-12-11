@@ -311,9 +311,9 @@ await db.collection("surveys").doc(user.email).set({
     name: user.displayName || null,
     source: finalSource,
     referredBy: referrerEl?.value.trim() || null,
-    referralCode: refCode,
+    ...(refCode ? { referralCode: refCode } : {}),   // never overwrite a saved code with nothing
     submittedAt: firebase.firestore.FieldValue.serverTimestamp()
-});
+}, { merge: true });
 // After successful submit
 localStorage.removeItem("jupeb_referral_code");
 

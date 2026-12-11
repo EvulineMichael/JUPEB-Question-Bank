@@ -1,0 +1,122 @@
+[
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Market Structure",
+    "type": "Essay",
+    "questionNumber": "1a",
+    "question": "(a) With the aid of appropriate diagrams, discuss how a perfectly competitive firm maximises profit in the short run. [7 Marks]",
+    "options": [],
+    "modelAnswer": "A perfectly competitive firm is a price taker: it sells any quantity at the market price, so its demand curve is horizontal and P = AR = MR.\nProfit is maximised where MC = MR, with MC cutting MR from below (rising MC).\nDiagram: draw a horizontal line P = AR = MR; U-shaped AC and AVC curves; MC rising through the minimum points of AVC and AC. Output Q* is where MC meets MR.\nShort-run positions:\n1. Supernormal profit: if price is above AC at Q*, profit = (P − AC) × Q*, shown as the rectangle between price and AC.\n2. Normal profit: if price equals AC at Q* (MR touches the bottom of AC), the firm just covers all costs.\n3. Loss: if AVC < P < AC, the firm makes a loss but keeps producing because it covers its variable costs and part of its fixed costs.\n4. Shut-down point: if price falls below minimum AVC, the firm stops production in the short run.\nSo the firm's short-run supply curve is the part of the MC curve above minimum AVC."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Market Structure",
+    "type": "Essay",
+    "questionNumber": "1b",
+    "question": "(b) What are the main causes of monopoly? [8 Marks]",
+    "options": [],
+    "modelAnswer": "1. Legal protection: patents, copyrights and trademarks give one firm sole rights over a product or process.\n2. Government licence or franchise: the state may grant one firm the exclusive right to supply (e.g. power distribution, postal service).\n3. Control of essential raw materials: a firm that owns the only source of an input can keep rivals out.\n4. Natural monopoly / economies of scale: where one large firm can supply the whole market at a lower average cost than several small ones.\n5. Huge capital requirement: very high start-up costs discourage new entrants.\n6. Mergers, takeovers and collusion: firms combine to remove competition.\n7. Exclusive technical know-how or trade secrets.\n8. Strong brand loyalty and restrictive practices (e.g. exclusive dealing) that block new firms."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "The Price System",
+    "type": "Essay",
+    "questionNumber": "2a",
+    "question": "(a) Explain the concept of:\n(i) price elasticity of demand; [2 Marks]\n(ii) cross elasticity of demand; [2 Marks]\n(iii) income elasticity of demand. [2 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Price elasticity of demand measures how responsive quantity demanded of a good is to a change in its own price: PED = % change in quantity demanded ÷ % change in price. If |PED| > 1 demand is elastic; if < 1 inelastic.\n(ii) Cross elasticity of demand measures how responsive the demand for one good (X) is to a change in the price of another good (Y): XED = % change in Qx ÷ % change in Py. Positive for substitutes, negative for complements, zero for unrelated goods.\n(iii) Income elasticity of demand measures how responsive quantity demanded is to a change in consumers' income: YED = % change in quantity demanded ÷ % change in income. Positive for normal goods (above 1 for luxuries), negative for inferior goods."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Theory of the Firm",
+    "type": "Essay",
+    "questionNumber": "2b",
+    "question": "(b) Given the demand function of a firm as P = 100 − 2X and total cost function TC = 50 + 40X, where P = price, TC = total cost and X = output:\n(i) find MC and MR; [4 Marks]\n(ii) find the output level that maximises the firm's profit; [2 Marks]\n(iii) what is the profit of the firm? [3 Marks]",
+    "options": [],
+    "modelAnswer": "TR = P × X = (100 − 2X)X = 100X − 2X²\n(i) MR = dTR/dX = 100 − 4X; MC = dTC/dX = 40\n(ii) Profit is maximised where MR = MC: 100 − 4X = 40 → X = 15 units\n(Second-order check: dMR/dX = −4 < dMC/dX = 0, so this is a maximum.)\n(iii) Price = 100 − 2(15) = 70\nTR = 70 × 15 = 1050; TC = 50 + 40(15) = 650\nProfit = 1050 − 650 = 400."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Public Finance",
+    "type": "Essay",
+    "questionNumber": "3a",
+    "question": "(a) Explain any three principles (canons) of taxation. [6 Marks]",
+    "options": [],
+    "modelAnswer": "1. Equity (ability to pay): the tax burden should be shared fairly according to each person's ability to pay, so those who earn more pay more.\n2. Certainty: the taxpayer should know clearly how much to pay, when and how, so the tax is not arbitrary.\n3. Convenience: the tax should be collected at a time and in a manner convenient to the taxpayer (e.g. PAYE deducted at source when salaries are paid).\n4. Economy: the cost of collecting the tax should be small compared with the revenue it yields.\n(Others: flexibility, productivity, simplicity.)"
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Theory of National Income Determination",
+    "type": "Essay",
+    "questionNumber": "3b",
+    "question": "(b) Outline three reasons for saving. [3 Marks]",
+    "options": [],
+    "modelAnswer": "1. Precaution: to meet unforeseen emergencies such as illness or job loss.\n2. Future purchases and investment: to buy costly items (land, house, car) or to start or expand a business.\n3. Old age and retirement: to provide income when one is no longer working.\n(Also: to earn interest, to provide for children's education, social obligations such as marriage.)"
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "National Income Accounting",
+    "type": "Essay",
+    "questionNumber": "3c",
+    "question": "(c) Discuss THREE problems that can hinder effective measurement of national income. [6 Marks]",
+    "options": [],
+    "modelAnswer": "1. Double counting: the value of intermediate goods may be counted again in the value of final goods, overstating national income unless the value-added method is used carefully.\n2. Non-monetised and informal activities: subsistence farming, housework and much informal trade are never recorded, so national income is understated, especially in Nigeria.\n3. Inadequate and unreliable data: poor record-keeping, illiteracy and lack of statistical staff make figures inaccurate.\n4. Price changes: inflation raises money national income without any rise in real output, so values must be deflated.\n5. Valuing government services and depreciation: there is no market price for many public services, and depreciation is hard to estimate."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Money and Banking",
+    "type": "Essay",
+    "questionNumber": "4a",
+    "question": "(a) Discuss the motives for liquidity preference according to Keynes. [6 Marks]",
+    "options": [],
+    "modelAnswer": "Liquidity preference is the desire to hold wealth in the form of money (cash) rather than interest-earning assets. Keynes gave three motives:\n1. Transactions motive: money is held to pay for day-to-day purchases between one income receipt and the next. It depends mainly on the level of income.\n2. Precautionary motive: money is held to meet unexpected expenses such as illness or accidents. It also rises with income.\n3. Speculative motive: money is held to take advantage of future changes in the price of bonds. When interest rates are expected to rise (bond prices to fall), people hold more money; so speculative demand is inversely related to the rate of interest."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Money and Banking",
+    "type": "Essay",
+    "questionNumber": "4b",
+    "question": "(b) Explain any three functions of money in an economy. [9 Marks]",
+    "options": [],
+    "modelAnswer": "1. Medium of exchange: money is generally accepted in payment for goods and services. It removes the need for a double coincidence of wants that makes barter difficult.\n2. Unit of account (measure of value): prices of all goods are expressed in money, which makes it easy to compare values, keep accounts and calculate profit.\n3. Store of value: money can be saved and used later, since it does not perish like goods, although inflation reduces its value.\n4. Standard of deferred payment: money is used to settle debts and contracts payable in future, such as loans and hire purchase."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "International Trade",
+    "type": "Essay",
+    "questionNumber": "5",
+    "question": "Analyse how fluctuations in the following can affect the Balance of Payments:\n(a) exchange rate; [5 Marks]\n(b) interest rate; [5 Marks]\n(c) inflation rate. [5 Marks]",
+    "options": [],
+    "modelAnswer": "(a) Exchange rate: when the naira depreciates, Nigerian exports become cheaper to foreigners and imports dearer at home, so exports may rise and imports fall, improving the current account (if demand is elastic — the Marshall–Lerner condition). An appreciation does the opposite and can worsen the balance. Frequent swings also create uncertainty that discourages trade and foreign investment.\n(b) Interest rate: a rise in domestic interest rates relative to other countries attracts foreign capital (portfolio investment, deposits), improving the capital/financial account and supporting the currency. A fall causes capital flight and worsens the balance. Higher rates may also reduce domestic spending on imports.\n(c) Inflation rate: if domestic inflation is higher than in trading partners, local goods become relatively expensive, so exports fall and imports rise, worsening the current account. Low and stable inflation keeps exports competitive and improves the balance of payments."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Growth and Development",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "(a) Explain the term 'economic development' using appropriate examples. [5 Marks]",
+    "options": [],
+    "modelAnswer": "Economic development is a sustained improvement in the standard of living and well-being of the people of a country. It involves not only growth in real national income per head but also structural and social changes: less poverty, unemployment and inequality, better health, education, housing and infrastructure, and a shift from primary production to industry and services.\nExamples: a rise in life expectancy and literacy rates; more people with access to clean water and electricity; growth of manufacturing. A country can have economic growth (rising GDP from oil exports, for instance) without development if poverty and unemployment remain high."
+  },
+  {
+    "subject": "Economics",
+    "year": 2026,
+    "category": "Growth and Development",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b) Science and technology have been noted for their roles in contributing to the development process. Discuss. [10 Marks]",
+    "options": [],
+    "modelAnswer": "1. Higher productivity: improved machines, seeds, fertilisers and methods raise output per worker and per hectare.\n2. Industrialisation: technology makes it possible to process raw materials locally and diversify the economy away from primary products.\n3. Better health: medical science (vaccines, drugs, diagnostics) reduces death rates and raises the quality of the labour force.\n4. Infrastructure: modern transport, power and communication systems lower the cost of doing business.\n5. Information and communication technology: mobile phones, the internet and digital payments widen markets and financial inclusion.\n6. Job and wealth creation: new industries (software, telecoms) create employment and incomes.\n7. Efficient use of resources: technology helps find and use natural resources more efficiently and protect the environment.\n8. Competitiveness: technologically advanced firms can compete in world markets, improving export earnings.\nHowever, imported technology may be costly, capital-intensive (causing unemployment) or unsuited to local conditions, so developing countries need research, education and appropriate technology to gain fully."
+  }
+]

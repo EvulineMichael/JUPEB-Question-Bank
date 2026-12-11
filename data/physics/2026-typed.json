@@ -1,0 +1,164 @@
+[
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Circular and Oscillatory Motions",
+    "type": "Essay",
+    "questionNumber": "1a",
+    "question": "(a) Define the following terms with one example each:\n(i) damped oscillation;\n(ii) forced oscillation. [3 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Damped oscillation: an oscillation whose amplitude decreases gradually with time because energy is lost to resistive forces such as friction or air resistance. Example: a pendulum swinging in air that slowly comes to rest; the shock absorbers of a car.\n(ii) Forced oscillation: an oscillation in which a body is made to vibrate by an external periodic force, at the frequency of that force rather than at its own natural frequency. Example: a child on a swing being pushed regularly; the soundboard of a guitar; a bridge vibrating as soldiers march."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Essay",
+    "questionNumber": "1b",
+    "question": "(b) An object starts from rest with a constant acceleration of 20 m/s² along a straight line. Determine the:\n(i) speed at the end of 4 seconds;\n(ii) distance travelled in 4 seconds;\n(iii) distance covered in the fifth complete second. [5 Marks]",
+    "options": [],
+    "modelAnswer": "u = 0, a = 20 m/s²\n(i) v = u + at = 0 + 20 × 4 = 80 m/s\n(ii) s = ut + ½at² = ½ × 20 × 4² = 160 m\n(iii) Distance in the nth second: sₙ = u + ½a(2n − 1) = 0 + ½ × 20 × (2 × 5 − 1) = 10 × 9 = 90 m\n(Check: s₅ = ½ × 20 × 25 = 250 m; 250 − 160 = 90 m.)"
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Work, Energy and Power",
+    "type": "Essay",
+    "questionNumber": "1c",
+    "question": "(c) A pump is used to spray water from a pool to form a fountain. If the pump ejects 50 kg of water per minute through a vertical height of 4 m, calculate the minimum power of the pump. [g = 9.8 m/s²] [2 Marks]",
+    "options": [],
+    "modelAnswer": "Work done per minute = mgh = 50 × 9.8 × 4 = 1960 J\nPower = work/time = 1960/60 ≈ 32.7 W."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Hydrostatics",
+    "type": "Essay",
+    "questionNumber": "2a",
+    "question": "(a)(i) State the principle of floatation. [2 Marks]\n(ii) List two differences between free and damped oscillation. [2 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Principle of floatation: a floating body displaces a weight of fluid equal to its own weight.\n(ii) Free oscillation: no resistive forces act, so energy and amplitude stay constant; the body vibrates at its natural frequency indefinitely.\nDamped oscillation: resistive forces act, so energy is lost and amplitude decreases with time until the motion stops; its frequency is slightly lower than the natural frequency."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Circular and Oscillatory Motions",
+    "type": "Essay",
+    "questionNumber": "2b",
+    "question": "(b) A particle executing simple harmonic motion has displacement y = 4 sin(0.2t + 0.3), all quantities in SI units. Calculate the:\n(i) amplitude; (ii) angular frequency; (iii) period; (iv) phase of the motion; (v) initial velocity; (vi) acceleration of the particle. [6 Marks]",
+    "options": [],
+    "modelAnswer": "Compare with y = A sin(ωt + φ):\n(i) Amplitude A = 4 m\n(ii) Angular frequency ω = 0.2 rad/s\n(iii) Period T = 2π/ω = 2π/0.2 = 10π ≈ 31.4 s\n(iv) Phase = (0.2t + 0.3) rad; the initial phase (phase constant) is 0.3 rad\n(v) v = dy/dt = Aω cos(ωt + φ) = 0.8 cos(0.2t + 0.3). At t = 0: v = 0.8 cos 0.3 = 0.8 × 0.955 ≈ 0.76 m/s\n(vi) a = −ω²y = −0.04 × 4 sin(0.2t + 0.3) = −0.16 sin(0.2t + 0.3) m/s². At t = 0: a = −0.16 sin 0.3 ≈ −0.047 m/s²; maximum acceleration = ω²A = 0.16 m/s²."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Heat and Energy",
+    "type": "Essay",
+    "questionNumber": "3a",
+    "question": "(a)(i) Define the term specific latent heat of fusion. [3 Marks]\n(ii) Distinguish between longitudinal and transverse waves.",
+    "options": [],
+    "modelAnswer": "(i) Specific latent heat of fusion of a substance is the quantity of heat required to change unit mass (1 kg) of the substance from solid to liquid at its melting point without a change in temperature. Unit: J/kg (for ice, about 3.36 × 10⁵ J/kg).\n(ii) In a longitudinal wave, the particles of the medium vibrate parallel to the direction in which the wave travels, producing compressions and rarefactions (e.g. sound waves). In a transverse wave, the particles vibrate perpendicular to the direction of travel, producing crests and troughs (e.g. light waves, water ripples, waves on a string). Transverse waves can be polarised; longitudinal waves cannot."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Ideal Gases",
+    "type": "Essay",
+    "questionNumber": "3b",
+    "question": "(b) Compute the average translational kinetic energy of diatomic oxygen molecules in air if the temperature is 1027 °C. [3 Marks]",
+    "options": [],
+    "modelAnswer": "T = 1027 + 273 = 1300 K, k = 1.38 × 10⁻²³ J/K\nAverage translational KE = (3/2)kT = 1.5 × 1.38 × 10⁻²³ × 1300 ≈ 2.69 × 10⁻²⁰ J\n(Translational KE depends only on temperature, not on whether the molecule is diatomic.)"
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Heat and Energy",
+    "type": "Essay",
+    "questionNumber": "3c",
+    "question": "(c) In an experiment, the mass of a copper calorimeter was 65.0 g. The total mass of calorimeter and water was 450.0 g. The initial temperature of the water was 30 °C. Steam of mass 24 g at 100 °C was passed in. If the specific latent heat of vaporisation of water is 2.25 × 10⁶ J/kg, calculate the final temperature of the mixture. [Specific heat capacity of copper = 0.4 J/g K] [4 Marks]",
+    "options": [],
+    "modelAnswer": "Mass of water = 450 − 65 = 385 g; take c(water) = 4.2 J/g K; L = 2.25 × 10⁶ J/kg = 2250 J/g. Let final temperature = θ.\nHeat given out by steam = condensing + cooling = 24 × 2250 + 24 × 4.2 × (100 − θ) = 54 000 + 10 080 − 100.8θ\nHeat gained by calorimeter and water = (65 × 0.4 + 385 × 4.2)(θ − 30) = (26 + 1617)(θ − 30) = 1643θ − 49 290\n64 080 − 100.8θ = 1643θ − 49 290\n113 370 = 1743.8θ → θ ≈ 65 °C."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electromagnetic Induction",
+    "type": "Essay",
+    "questionNumber": "5c",
+    "question": "(c) The inductance of an inductor is 30 mH when the current through it increases uniformly from zero to 4 A in 5 × 10⁻³ s. Calculate the:\n(i) energy stored;\n(ii) magnitude of the e.m.f. induced.\n(The other parts of this question were not readable on the paper.)",
+    "options": [],
+    "modelAnswer": "L = 30 mH = 0.03 H, I = 4 A, Δt = 5 × 10⁻³ s\n(i) Energy stored E = ½LI² = 0.5 × 0.03 × 4² = 0.24 J\n(ii) e.m.f. = L(ΔI/Δt) = 0.03 × 4/(5 × 10⁻³) = 24 V"
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Electrostatics",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "(a)(i) Describe electric field lines and state their properties. [4 Marks]\n(ii) A positive and a negative charge of the same magnitude are on the same straight line, as shown in Figure 1. State the direction of the electric field at points A, B, C and D. [2 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Electric field lines are imaginary lines drawn so that the tangent at any point gives the direction of the electric field there, i.e. the direction a small positive test charge would move. Properties:\n1. They start on positive charges and end on negative charges.\n2. They never cross each other.\n3. They are closer together where the field is stronger.\n4. They meet the surface of a conductor at right angles.\n5. Lines from like charges repel (push apart); lines between unlike charges run from one to the other.\n(ii) Rule (equal and opposite charges): at any point BETWEEN the charges, the field points from the positive charge towards the negative charge. At a point OUTSIDE the pair on the side of the positive charge, the field points away from the positive charge (away from the pair), because the nearer positive charge dominates. At a point outside on the side of the negative charge, the field points towards the negative charge (towards the pair). Apply this to the positions of A, B, C and D in Figure 1.",
+    "diagramMissing": true,
+    "diagramNote": "Figure 1 (positions of points A, B, C and D relative to the two charges) was not clear on the paper. Please refer to the original question paper."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Current Electricity",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b)(i) The capacity of storage batteries is rated in ampere-hours (Ah). An 80 Ah battery can supply 80 A for 1 hour or 40 A for 2 hours, and so on. Calculate the total energy in joules stored in a 12 V, 80 Ah car battery. [2 Marks]\n(ii) Two resistors each of resistance R are connected first in series and then in parallel. Show that the ratio of the combined resistance in series to the combined resistance in parallel is 4. [2 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Charge Q = 80 A × 3600 s = 288 000 C\nEnergy = QV = 288 000 × 12 = 3 456 000 J ≈ 3.46 × 10⁶ J\n(ii) Series: Rs = R + R = 2R\nParallel: 1/Rp = 1/R + 1/R = 2/R → Rp = R/2\nRs/Rp = 2R ÷ (R/2) = 4. Shown."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Atomic Structure",
+    "type": "Essay",
+    "questionNumber": "7a",
+    "question": "(a) Briefly explain the following:\n(i) atomic number;\n(ii) mass number;\n(iii) thermionic emission. [3 Marks]",
+    "options": [],
+    "modelAnswer": "(i) Atomic number (Z): the number of protons in the nucleus of an atom (equal to the number of electrons in a neutral atom); it identifies the element.\n(ii) Mass number (A): the total number of protons and neutrons (nucleons) in the nucleus.\n(iii) Thermionic emission: the emission of electrons from the surface of a metal when it is heated to a high temperature, so that the electrons gain enough energy to overcome the work function (used in cathode-ray tubes and X-ray tubes)."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Essay",
+    "questionNumber": "7b",
+    "question": "(b) Write the mathematical equation of Einstein's mass–energy relation and state the meaning of each of its parameters. [2 Marks]",
+    "options": [],
+    "modelAnswer": "E = mc²\nE = energy released (equivalent energy) in joules;\nm = mass converted (mass defect) in kilograms;\nc = speed of light in vacuum = 3.0 × 10⁸ m/s."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Essay",
+    "questionNumber": "7c",
+    "question": "(c) A radioactive material of half-life 15 days has an initial mass of 16 g. Calculate the fraction that would have decayed after 45 days. [3 Marks]",
+    "options": [],
+    "modelAnswer": "Number of half-lives = 45/15 = 3\nMass remaining = 16 × (½)³ = 2 g\nMass decayed = 16 − 2 = 14 g\nFraction decayed = 14/16 = 7/8."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Radioactivity and Nuclear Energy",
+    "type": "Essay",
+    "questionNumber": "7d",
+    "question": "(d) Briefly describe a Geiger–Müller tube and state its use. [2 Marks]",
+    "options": [],
+    "modelAnswer": "A Geiger–Müller tube is a metal cylinder (cathode) with a thin mica window at one end, containing a gas (argon with a little halogen or alcohol as quenching agent) at low pressure, and a thin central wire (anode) kept at a high positive potential (about 400 V). Radiation entering through the window ionises the gas; the ions are accelerated and cause an avalanche of further ionisation, producing a pulse of current that is amplified and counted by a scaler or ratemeter (often with a click).\nUse: to detect and measure ionising radiation (alpha, beta and gamma) — e.g. checking radioactive contamination, measuring count rate and half-life."
+  },
+  {
+    "subject": "Physics",
+    "year": 2026,
+    "category": "Elements of Modern Physics",
+    "type": "Essay",
+    "questionNumber": "8a",
+    "question": "(a) Define the following terms:\n(i) photoelectric effect; (ii) doping; (iii) thermionic emission; (iv) half-life; (v) rectification. [5 Marks]\n(The rest of this question was not readable on the paper.)",
+    "options": [],
+    "modelAnswer": "(i) Photoelectric effect: the emission of electrons from a metal surface when light (electromagnetic radiation) of sufficiently high frequency falls on it.\n(ii) Doping: the deliberate addition of a small amount of impurity to a pure (intrinsic) semiconductor to increase its conductivity, producing n-type (pentavalent impurity) or p-type (trivalent impurity) semiconductors.\n(iii) Thermionic emission: the emission of electrons from a heated metal surface.\n(iv) Half-life: the time taken for half the atoms (nuclei) in a radioactive sample to decay.\n(v) Rectification: the conversion of alternating current (a.c.) to direct current (d.c.), e.g. using a diode."
+  }
+]

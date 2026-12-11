@@ -564,7 +564,7 @@
     "category": "Hydrostatics",
     "type": "Essay",
     "questionNumber": "1a",
-    "question": "(a) Define the following terms:\n(i) Relative density;\n(ii) Viscosity;\n(iii) Moment of inertia;\n(iv) Surface tension.",
+    "question": "(a) Define the following terms:\n(i) Relative density;\n(ii) Viscosity;\n(iii) Moment of inertia;\n(iv) Surface tension. [4 marks]",
     "options": [],
     "modelAnswer": "(i) Relative Density: The ratio of the density of a substance to the density of water. Dimensionless.\n\n(ii) Viscosity: The internal resistance of a fluid to flow or to relative motion between adjacent layers. F = ηA(dv/dx). SI unit: Pa·s.\n\n(iii) Moment of Inertia: The rotational analogue of mass; resistance to angular acceleration. I = Σmᵢrᵢ². SI unit: kg m².\n\n(iv) Surface Tension: Force per unit length acting along a liquid surface. γ = F/L. SI unit: N/m."
   },
@@ -574,7 +574,7 @@
     "category": "The Gravitational Field",
     "type": "Essay",
     "questionNumber": "1b",
-    "question": "(b) State Kepler's third law.",
+    "question": "(b) State Kepler's third law. [1 mark]",
     "options": [],
     "modelAnswer": "Kepler's Third Law: The square of the orbital period (T) of a planet is directly proportional to the cube of the semi-major axis (r) of its orbit:\nT² ∝ r³\nor T²/r³ = constant."
   },
@@ -594,7 +594,7 @@
     "category": "Hydrodynamics",
     "type": "Essay",
     "questionNumber": "1d",
-    "question": "(c) Using dimensional analysis, find the relation between the viscous force F on a spherical body of radius r, angular velocity ω and its coefficient of viscosity, η.",
+    "question": "(c) Using dimensional analysis, find the relation between the viscous force F on a spherical body of radius r, angular velocity ω and its coefficient of viscosity, η. [3 marks]",
     "options": [],
     "modelAnswer": "Let F = k η^a r^b ω^c, where k is a dimensionless constant.\n\nDimensions:\n[F] = MLT⁻², [η] = ML⁻¹T⁻¹, [r] = L, [ω] = T⁻¹\n\nSo MLT⁻² = (ML⁻¹T⁻¹)^a (L)^b (T⁻¹)^c = M^a L^(−a+b) T^(−a−c)\n\nEquate the powers:\nM: a = 1\nL: −a + b = 1 → b = 2\nT: −a − c = −2 → c = 1\n\nTherefore F = k η r² ω, i.e. F ∝ η r² ω.\n\nCheck: ηr²ω has dimensions (ML⁻¹T⁻¹)(L²)(T⁻¹) = MLT⁻², the dimensions of force. ✓"
   },
@@ -604,7 +604,7 @@
     "category": "Dynamics (Newton's Laws and Forces)",
     "type": "Essay",
     "questionNumber": "2a",
-    "question": "(a) Differentiate between contact force and field force and give TWO examples of each type of force.",
+    "question": "(a) Differentiate between contact force and field force and give TWO examples of each type of force. [2 marks]",
     "options": [],
     "modelAnswer": "Contact Force: Acts only when objects are physically touching.\nExamples: Normal reaction force, Frictional force.\n\nField Force: Acts at a distance without physical contact.\nExamples: Gravitational force, Electrostatic force."
   },
@@ -614,7 +614,7 @@
     "category": "Kinematics",
     "type": "Essay",
     "questionNumber": "2b",
-    "question": "(b) (i) Explain each of the following as used in projectile motion: Time of flight and Range.\n(ii) A particle accelerates at 10 m/s² from rest for 6 s. Calculate the distance covered by the particle in the 6th second.",
+    "question": "(b) (i) Explain each of the following as used in projectile motion: Time of flight and Range.\n(ii) A particle accelerates at 10 m/s² from rest for 6 s. Calculate the distance covered by the particle in the 6th second. [4 marks]",
     "options": [],
     "modelAnswer": "(i) Time of Flight: Total time the projectile remains in the air. T = 2u sinθ/g.\nRange: Total horizontal distance covered during flight. R = u² sin2θ/g.\n\n(ii) Distance in nth second: s_n = u + ½a(2n - 1).\ns₆ = 0 + ½ × 10 × 11 = 55 m."
   },
@@ -674,7 +674,7 @@
     "category": "Electrostatics",
     "type": "Essay",
     "questionNumber": "5",
-    "question": "(a) Define the following:\n(i) Electric field intensity;\n(ii) Electric potential.\n\n(b) (i) State the Gauss law mathematically and define the terms in the equation.\n(ii) A point charge of 50 μC is placed at the centre of a cube of sides 15 cm, find the: total flux through the whole surface of the cube and the flux through each face of the cube.\n\n(c) Calculate the electric field intensity and electric potential due to a positive charge of 5.2 × 10⁻⁹ C at a point 20 cm away.",
+    "question": "(a) Define the following:\n(i) Electric field intensity;\n(ii) Electric potential.\n\n(b) (i) State the Gauss law mathematically and define the terms in the equation.\n(ii) A point charge of 50 μC is placed at the centre of a cube of sides 15 cm, find the: total flux through the whole surface of the cube and the flux through each face of the cube.\n\n(c) Calculate the electric field intensity and electric potential due to a positive charge of 5.2 × 10⁻⁹ C at a point 20 cm away. [10 marks]",
     "options": [],
     "modelAnswer": "(a)(i) Electric Field Intensity: Force per unit positive charge. E = F/q₀. Unit: N/C.\n(ii) Electric Potential: Work done per unit charge in bringing a test charge from infinity. V = W/q₀. Unit: Volt.\n\n(b)(i) Φ_E = ∮E·dA = Q_enclosed/ε₀.\nΦ_E = total electric flux, E = electric field, dA = area element, Q_enclosed = enclosed charge, ε₀ = permittivity of free space.\n\n(ii) Total flux = Q/ε₀ = (50×10⁻⁶)/(8.85×10⁻¹²) = 5.65 × 10⁶ N·m²/C.\nFlux through each face = 5.65×10⁶/6 = 9.42 × 10⁵ N·m²/C.\n\n(c) E = kq/r² = (9×10⁹ × 5.2×10⁻⁹)/(0.20)² = 1170 N/C.\nV = kq/r = (9×10⁹ × 5.2×10⁻⁹)/0.20 = 234 V."
   },
@@ -684,7 +684,7 @@
     "category": "Capacitors",
     "type": "Essay",
     "questionNumber": "6a",
-    "question": "(a) (i) Explain the term 'capacitance' of a capacitor.\n(ii) Define the term 'Coulomb'.",
+    "question": "(a) (i) Explain the term 'capacitance' of a capacitor.\n(ii) Define the term 'Coulomb'. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Capacitance: The ratio of charge stored to potential difference. C = Q/V. Unit: Farad (F).\n\n(ii) Coulomb: The SI unit of electric charge. 1 C = 1 A × 1 s."
   },
@@ -694,7 +694,7 @@
     "category": "Current Electricity",
     "type": "Essay",
     "questionNumber": "6b",
-    "question": "(b) Evaluate the amount of charge through the filament of a 220 V, 100 W electric bulb in 4 s.\n\n(c) Give THREE examples of non-ohmic conductors with their respective I-V characteristics.",
+    "question": "(b) Evaluate the amount of charge through the filament of a 220 V, 100 W electric bulb in 4 s.\n\n(c) Give THREE examples of non-ohmic conductors with their respective I-V characteristics. [8 marks]",
     "options": [],
     "modelAnswer": "(b) I = P/V = 100/220 = 0.4545 A.\nQ = I × t = 0.4545 × 4 = 1.82 C.\n\n(c) 1. Semiconductor Diode: Exponential forward current, near-zero reverse current.\n2. Filament Lamp: Resistance increases with temperature; I-V graph curves away from I-axis.\n3. Thermistor (NTC): Resistance decreases with temperature; I-V graph curves toward I-axis."
   },
@@ -704,7 +704,7 @@
     "category": "Applied Physics",
     "type": "Essay",
     "questionNumber": "7a",
-    "question": "(a) Give TWO applications each of X-rays, ultrasound and NMR.",
+    "question": "(a) Give TWO applications each of X-rays, ultrasound and NMR. [3 marks]",
     "options": [],
     "modelAnswer": "X-rays:\n1. Medical radiography (bone imaging, tumour detection).\n2. Industrial non-destructive testing.\n\nUltrasound:\n1. Medical imaging (sonography).\n2. Industrial cleaning and thickness measurement.\n\nNMR:\n1. MRI (Magnetic Resonance Imaging).\n2. Chemical structure determination (NMR spectroscopy)."
   },
@@ -734,7 +734,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "8a",
-    "question": "(a) Explain the following terms and give two examples of each.\n(i) Isotopes;\n(ii) Isobar.",
+    "question": "(a) Explain the following terms and give two examples of each.\n(i) Isotopes;\n(ii) Isobar. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Isotopes: Same atomic number (protons), different mass numbers (neutrons).\nExamples: ¹H and ²H; ¹²C and ¹⁴C.\n\n(ii) Isobars: Different atomic numbers, same mass number.\nExamples: ⁴⁰Ar and ⁴⁰Ca; ¹⁴C and ¹⁴N."
   },
@@ -744,7 +744,7 @@
     "category": "Radioactivity and Nuclear Energy",
     "type": "Essay",
     "questionNumber": "8b",
-    "question": "(b) Define the following terms:\n(i) Decay constant (λ)\n(ii) Half-life.",
+    "question": "(b) Define the following terms:\n(i) Decay constant (λ)\n(ii) Half-life. [2 marks]",
     "options": [],
     "modelAnswer": "(i) Decay Constant: The probability per unit time that a single nucleus will decay. λ = dN/dt ÷ (-N). Unit: s⁻¹.\n\n(ii) Half-Life: Time required for half the atoms in a sample to decay. T½ = ln2/λ."
   },
@@ -754,7 +754,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "8c",
-    "question": "(c) The ground state of hydrogen is -13.6 eV and the first excited state is -0.85 eV. Calculate the wavelength of the radiation emitted if the atom returns from this excited state to the ground state.",
+    "question": "(c) The ground state of hydrogen is -13.6 eV and the first excited state is -0.85 eV. Calculate the wavelength of the radiation emitted if the atom returns from this excited state to the ground state. [3 marks]",
     "options": [],
     "modelAnswer": "ΔE = -0.85 - (-13.6) = 12.75 eV = 2.043 × 10⁻¹⁸ J.\n\nλ = hc/E = (6.626×10⁻³⁴ × 3×10⁸)/(2.043×10⁻¹⁸) = 97.3 nm.\n\nNote: The first excited state of hydrogen is actually n=2 with energy -3.4 eV, not -0.85 eV. The calculation uses the values as given."
   },
@@ -764,7 +764,7 @@
     "category": "Radioactivity and Nuclear Energy",
     "type": "Essay",
     "questionNumber": "8c(ii)",
-    "question": "(ii) A piece of bone from an archaeological site is found to give a count rate 15 counts/min. A similar sample of fresh bone gives a count rate of 19 counts/min. Calculate the age of the specimen. [Given that the half-life of carbon-14 is 5530 years]",
+    "question": "(ii) A piece of bone from an archaeological site is found to give a count rate 15 counts/min. A similar sample of fresh bone gives a count rate of 19 counts/min. Calculate the age of the specimen. [Given that the half-life of carbon-14 is 5530 years] [3 marks]",
     "options": [],
     "modelAnswer": "λ = ln2/T½ = 0.6931/5530 = 1.2534 × 10⁻⁴ year⁻¹.\n\n15 = 19 × e^(-λt).\nln(15/19) = -λt.\n-0.2363 = -1.2534×10⁻⁴ × t.\nt = 1885 years."
   }

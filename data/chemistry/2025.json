@@ -555,7 +555,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "1a",
-    "question": "(a) Write the electronic configuration of the elements with the following atomic numbers:\n(i) 35\n(ii) 26",
+    "question": "(a) Write the electronic configuration of the elements with the following atomic numbers:\n(i) 35\n(ii) 26 [1 mark]",
     "options": [],
     "modelAnswer": "(i) Z = 35 (Br): [Ar] 3d¹⁰ 4s² 4p⁵.\n(ii) Z = 26 (Fe): [Ar] 3d⁶ 4s²."
   },
@@ -565,7 +565,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "1b",
-    "question": "(b) Write the designation for the orbital occupied by an electron described by the following quantum numbers:\n(i) n = 3, l = 1\n(ii) n = 4, l = 0\n(iii) n = 3, l = 2\n(iv) n = 3, l = 0",
+    "question": "(b) Write the designation for the orbital occupied by an electron described by the following quantum numbers:\n(i) n = 3, l = 1\n(ii) n = 4, l = 0\n(iii) n = 3, l = 2\n(iv) n = 3, l = 0 [2 marks]",
     "options": [],
     "modelAnswer": "(i) 3p\n(ii) 4s\n(iii) 3d\n(iv) 3s"
   },
@@ -585,7 +585,7 @@
     "category": "Measurement",
     "type": "Essay",
     "questionNumber": "1d",
-    "question": "(d) Five persons measure the length of a room and obtained the following results: 10.325m, 10.320m, 10.315m, 10.313m and 10.327m. Determine the:\n(i) mean deviation\n(ii) standard deviation",
+    "question": "(d) Five persons measure the length of a room and obtained the following results: 10.325m, 10.320m, 10.315m, 10.313m and 10.327m. Determine the:\n(i) mean deviation\n(ii) standard deviation [3 marks]",
     "options": [],
     "modelAnswer": "Mean = 10.320 m.\n\n(i) Mean deviation = 0.0048 m ≈ 0.005 m.\n\n(ii) Standard deviation (sample) = √(0.000148/4) = 0.006 m."
   },
@@ -605,7 +605,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "2b",
-    "question": "(b) The following equation shows the reaction of phosphine (PH3) with a hydrogen ion, H+: PH3 + H+ → PH4+\n(i) Predict the shape and bond angle of phosphine\n(ii) State the type of bonds present in PH4+",
+    "question": "(b) The following equation shows the reaction of phosphine (PH3) with a hydrogen ion, H+: PH3 + H+ → PH4+\n(i) Predict the shape and bond angle of phosphine\n(ii) State the type of bonds present in PH4+ [2 marks]",
     "options": [],
     "modelAnswer": "(i) Trigonal pyramidal; bond angle ≈ 93.5°.\n\n(ii) Three covalent bonds + one coordinate (dative) bond."
   },
@@ -625,7 +625,7 @@
     "category": "Atomic Structure",
     "type": "Essay",
     "questionNumber": "2c",
-    "question": "(c) Briefly explain how a mass spectrometer works.",
+    "question": "(c) Briefly explain how a mass spectrometer works. [2 marks]",
     "options": [],
     "modelAnswer": "Mass spectrometer separates ions by mass-to-charge ratio:\n1. Ionization (electron bombardment)\n2. Acceleration (electric field)\n3. Deflection (magnetic field — lighter ions deflected more)\n4. Detection (ion current proportional to abundance)\n\nVacuum is required to prevent ion collisions."
   },
@@ -635,7 +635,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": "2d",
-    "question": "(d) Define with a balanced chemical equation, the term \"displacement reaction.\"",
+    "question": "(d) Define with a balanced chemical equation, the term \"displacement reaction.\" [2 marks]",
     "options": [],
     "modelAnswer": "A more reactive element displaces a less reactive element from its compound.\n\nExample: Zn + CuSO₄ → ZnSO₄ + Cu."
   },
@@ -655,7 +655,7 @@
     "category": "Equilibrium State",
     "type": "Essay",
     "questionNumber": "3c",
-    "question": "(c) Decomposition of COCl2 is a reversible process written as COCl2(g) ⇌ CO(g) + Cl2(g). When the reaction is at equilibrium, what will be the effect of:\n(i) Adding more COCl2\n(ii) Adding more Cl2",
+    "question": "(c) Decomposition of COCl2 is a reversible process written as COCl2(g) ⇌ CO(g) + Cl2(g). When the reaction is at equilibrium, what will be the effect of:\n(i) Adding more COCl2\n(ii) Adding more Cl2 [2 marks]",
     "options": [],
     "modelAnswer": "(i) Adding COCl₂ (reactant): Equilibrium shifts RIGHT (forward) to consume excess reactant.\n\n(ii) Adding Cl₂ (product): Equilibrium shifts LEFT (reverse) to consume excess product."
   },
@@ -675,7 +675,7 @@
     "category": "Equilibrium State",
     "type": "Essay",
     "questionNumber": "4b",
-    "question": "(b) Consider the reaction for the combustion of iron: 4Fe(aq) + 3O2(g) ⇌ 2Fe2O3(aq) at 25°C. An equilibrium mixture contains 0.2 moles of Fe, 0.3 moles of O2 and 0.4 moles of Fe2O3 all in a 2000 mL reaction vessel.\n(i) Write the equilibrium constant expression for the reaction\n(ii) Calculate the values of Kc and Kp for the reaction",
+    "question": "(b) Consider the reaction for the combustion of iron: 4Fe(aq) + 3O2(g) ⇌ 2Fe2O3(aq) at 25°C. An equilibrium mixture contains 0.2 moles of Fe, 0.3 moles of O2 and 0.4 moles of Fe2O3 all in a 2000 mL reaction vessel.\n(i) Write the equilibrium constant expression for the reaction\n(ii) Calculate the values of Kc and Kp for the reaction [3 marks]",
     "options": [],
     "modelAnswer": "(i) Kc = [Fe₂O₃]²/([Fe]⁴ × [O₂]³).\n\n(ii) [Fe] = 0.1 M, [O₂] = 0.15 M, [Fe₂O₃] = 0.2 M.\nKc = (0.2)²/[(0.1)⁴ × (0.15)³] = 1.19 × 10⁵.\n\nΔn = −3.\nKp = Kc(RT)^(−3) = 1.185 × 10⁵ × (24.45)⁻³ = 8.10."
   },
@@ -685,7 +685,7 @@
     "category": "Electrochemistry",
     "type": "Essay",
     "questionNumber": "4c",
-    "question": "(c) Balance the redox equation in basic medium: MnO4^- + C2O4^{2-} → MnO2 + CO2",
+    "question": "(c) Balance the redox equation in basic medium: MnO4^- + C2O4^{2-} → MnO2 + CO2 [2 marks]",
     "options": [],
     "modelAnswer": "2MnO₄⁻ + 3C₂O₄²⁻ + 4H₂O → 2MnO₂ + 6CO₂ + 8OH⁻."
   },
@@ -695,7 +695,7 @@
     "category": "Ionic Equilibria",
     "type": "Essay",
     "questionNumber": "4d",
-    "question": "(d) (i) Write an expression for the Ksp of magnesium hydroxide, stating its unit.\n(ii) Given that the numerical value of the Ksp of magnesium hydroxide is 2.0 × 10^{-11}, calculate the concentration of Mg(OH)2 in a saturated solution.",
+    "question": "(d) (i) Write an expression for the Ksp of magnesium hydroxide, stating its unit.\n(ii) Given that the numerical value of the Ksp of magnesium hydroxide is 2.0 × 10^{-11}, calculate the concentration of Mg(OH)2 in a saturated solution. [3 marks]",
     "options": [],
     "modelAnswer": "(i) Ksp = [Mg²⁺][OH⁻]². Unit: mol³ dm⁻⁹.\n\n(ii) Ksp = 4s³.\ns = ∛(2.0 × 10⁻¹¹/4) = 1.71 × 10⁻⁴ mol/dm³."
   },
@@ -715,7 +715,7 @@
     "category": "d-block elements",
     "type": "Essay",
     "questionNumber": "5b",
-    "question": "(b) Write the electronic configuration of the following atoms/ions and indicate the magnetic property:\n(i) V^{3+}\n(ii) Fe^{3+}\n(iii) Ti\n(iv) Cr^{+}",
+    "question": "(b) Write the electronic configuration of the following atoms/ions and indicate the magnetic property:\n(i) V^{3+}\n(ii) Fe^{3+}\n(iii) Ti\n(iv) Cr^{+} [4 marks]",
     "options": [],
     "modelAnswer": "(i) V³⁺: [Ar] 3d² — paramagnetic (2 unpaired).\n(ii) Fe³⁺: [Ar] 3d⁵ — paramagnetic (5 unpaired).\n(iii) Ti: [Ar] 3d² 4s² — paramagnetic (2 unpaired).\n(iv) Cr⁺: [Ar] 3d⁵ — paramagnetic (5 unpaired)."
   },
@@ -735,7 +735,7 @@
     "category": "Structure and Bonding in Organic Compounds",
     "type": "Essay",
     "questionNumber": "5d",
-    "question": "(d) Deduce the hybrid orbitals involved in the bonding molecules of CH4 and BCl3.",
+    "question": "(d) Deduce the hybrid orbitals involved in the bonding molecules of CH4 and BCl3. [1 mark]",
     "options": [],
     "modelAnswer": "CH₄: sp³ (tetrahedral).\nBCl₃: sp² (trigonal planar)."
   },
@@ -745,7 +745,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "6a",
-    "question": "(a) Arrange the hydroxides and the sulphates of alkaline earth metals in increasing order of solubilities.",
+    "question": "(a) Arrange the hydroxides and the sulphates of alkaline earth metals in increasing order of solubilities. [2 marks]",
     "options": [],
     "modelAnswer": "Hydroxides: Be(OH)₂ < Mg(OH)₂ < Ca(OH)₂ < Sr(OH)₂ < Ba(OH)₂.\n\nSulphates: BaSO₄ < SrSO₄ < CaSO₄ < MgSO₄ < BeSO₄."
   },
@@ -755,7 +755,7 @@
     "category": "Nanochemistry",
     "type": "Essay",
     "questionNumber": "6b",
-    "question": "(b) Write the classification of nanostructured materials based on their dimensionality.",
+    "question": "(b) Write the classification of nanostructured materials based on their dimensionality. [2 marks]",
     "options": [],
     "modelAnswer": "0D: quantum dots, nanoparticles (all dimensions nanoscale).\n1D: nanotubes, nanowires (two dimensions nanoscale).\n2D: graphene, thin films (one dimension nanoscale).\n3D: nanocrystalline bulk materials (nanoscale features in bulk)."
   },
@@ -765,7 +765,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "6c",
-    "question": "(c) Na2O, Al2O3 and P4O10 are oxides of period 3. Explain using balanced equations, what is observed when each compound is reacted with:\n(i) An alkali\n(ii) An acid\n(iii) Which oxide(s) in c(i) above will give a solution whose pH is higher than 7 in water?",
+    "question": "(c) Na2O, Al2O3 and P4O10 are oxides of period 3. Explain using balanced equations, what is observed when each compound is reacted with:\n(i) An alkali\n(ii) An acid\n(iii) Which oxide(s) in c(i) above will give a solution whose pH is higher than 7 in water? [5 marks]",
     "options": [],
     "modelAnswer": "(i) With alkali:\nNa₂O: no reaction with NaOH (basic oxide).\nAl₂O₃: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (dissolves).\nP₄O₁₀: P₄O₁₀ + 12NaOH → 4Na₃PO₄ + 6H₂O (dissolves).\n\n(ii) With acid:\nNa₂O: Na₂O + 2HCl → 2NaCl + H₂O (dissolves).\nAl₂O₃: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O (dissolves).\nP₄O₁₀: no reaction with HCl (acidic oxide).\n\n(iii) Only Na₂O gives pH > 7 in water (forms NaOH)."
   },
@@ -775,7 +775,7 @@
     "category": "Chemistry of Hydrogen",
     "type": "Essay",
     "questionNumber": "6d",
-    "question": "(d) Justify the placement of hydrogen into groups I and VII of the periodic table.",
+    "question": "(d) Justify the placement of hydrogen into groups I and VII of the periodic table. [1 mark]",
     "options": [],
     "modelAnswer": "Group I: 1 valence electron, forms H⁺ like alkali metals.\nGroup VII: needs one electron, forms H⁻ like halides, exists as diatomic H₂."
   },
@@ -785,7 +785,7 @@
     "category": "Carbonyl Compounds",
     "type": "Essay",
     "questionNumber": "7a",
-    "question": "(a) HCN reacts with propanal (CH3CH2CHO) to form compound F.\n(i) Give the name and the structure of the organic product F.\n(ii) State the type of reaction involved.\n(iii) Write the formula and name the product obtained when Compound F is hydrolysed in acid (H2O/H+).",
+    "question": "(a) HCN reacts with propanal (CH3CH2CHO) to form compound F.\n(i) Give the name and the structure of the organic product F.\n(ii) State the type of reaction involved.\n(iii) Write the formula and name the product obtained when Compound F is hydrolysed in acid (H2O/H+). [3 marks]",
     "options": [],
     "modelAnswer": "(i) F = CH₃CH₂CH(OH)CN — 2-hydroxybutanenitrile.\n(ii) Nucleophilic addition.\n(iii) CH₃CH₂CH(OH)COOH — 2-hydroxybutanoic acid."
   },
@@ -795,7 +795,7 @@
   "category": "Petroleum Industry",
   "type": "Essay",
   "questionNumber": "7b",
-  "question": "(b) The table below is obtained in the fractions obtained from crude petroleum. Fill in the missing components.",
+  "question": "(b) The table below is obtained in the fractions obtained from crude petroleum. Fill in the missing components. [3 marks]",
   "dataTable": {
     "headers": ["Temp. of Separation", "No. of C atoms", "Fraction", "Use"],
     "rows": [
@@ -817,7 +817,7 @@
     "category": "Aromatic Compounds",
     "type": "Essay",
     "questionNumber": "7c",
-    "question": "(c) Write equations to illustrate the following reactions:\n(i) Nitration of bromobenzene\n(ii) Bromination of nitrobenzene",
+    "question": "(c) Write equations to illustrate the following reactions:\n(i) Nitration of bromobenzene\n(ii) Bromination of nitrobenzene [2 marks]",
     "options": [],
     "modelAnswer": "(i) C₆H₅Br + HNO₃ → o-BrC₆H₄NO₂ + p-BrC₆H₄NO₂ + H₂O (conc. H₂SO₄, ~55°C).\n\n(ii) C₆H₅NO₂ + Br₂ → m-BrC₆H₄NO₂ + HBr (FeBr₃, heat)."
   },
@@ -827,7 +827,7 @@
     "category": "Macromolecules",
     "type": "Essay",
     "questionNumber": "7d",
-    "question": "(d) (i) Write the open-chain structures of D-glucose and D-fructose.\n(ii) Explain why Fehling's solution is reduced by glucose and not by sucrose.",
+    "question": "(d) (i) Write the open-chain structures of D-glucose and D-fructose.\n(ii) Explain why Fehling's solution is reduced by glucose and not by sucrose. [2 marks]",
     "options": [],
     "modelAnswer": "(i) D-Glucose: aldohexose (CHO at C1).\nD-Fructose: ketohexose (C=O at C2).\n\n(ii) Glucose has a free aldehyde group → reducing sugar.\nSucrose has both anomeric carbons linked by glycosidic bond → no free aldehyde/ketone → non-reducing."
   },

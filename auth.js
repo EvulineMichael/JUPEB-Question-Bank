@@ -40,8 +40,8 @@ function getUserExams(userData) {
   return list.length ? list : ['jupeb'];
 }
 
-// ===== ACCESS LASTS ONE YEAR =====
-// Each exam runs for a year from the day it was paid for. admin.html saves
+// ===== ACCESS LASTS 3 MONTHS =====
+// Each exam runs for 3 months from the day it was paid for. admin.html saves
 // access_until: { jupeb: "2027-11-20", ijmb: "..." }. Students who joined before
 // this have none: they all have until LEGACY_ACCESS_UNTIL. The server
 // (api/papers.js) does the same check, so this is only for showing the right screen.
@@ -65,7 +65,7 @@ function accessDates(record) {
   getUserExams(record).forEach(e => { dates[e] = accessUntil(record, e); });
   return dates;
 }
-// Exams whose year hasn't run out (dates as made by accessDates)
+// Exams whose access hasn't run out (dates as made by accessDates)
 function activeExamsFrom(exams, dates) {
   const today = todayInNigeria();
   return exams.filter(e => !dates || !dates[e] || dates[e] >= today);
@@ -94,7 +94,7 @@ function saveAccess(email, exams, until) {
   localStorage.setItem(ACCESS_KEY, JSON.stringify({ email: email, exams: exams, until: until || null }));
 }
 // Uses a saved or fresh record to set window.userExams (exams still running) and
-// window.accessUntilDates. Returns false if every exam's year has run out.
+// window.accessUntilDates. Returns false if every exam's access has run out.
 function applyAccess(exams, until) {
   const active = activeExamsFrom(exams, until);
   window.accessUntilDates = until || null;
@@ -117,6 +117,68 @@ function forgetSavedPapers() {
 }
 
 const IS_LOCAL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+
+// ===== DEVICE PASSES =====
+// Each sign-in gets a device pass from /api/session, saved on this device. The
+// question server only answers active passes. When this device's pass is no
+// longer active (the account signed in elsewhere), this device is signed out and
+// its saved questions removed. This stops one paid Gmail being shared with a whole class.
+const SESSION_KEY = 'qb_session';
+let _sessionClaim = null;
+let _sessionWatch = null;
+
+function getDeviceSession(email) {
+  try {
+    const s = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null');
+    return s && s.email === email ? s.id : null;
+  } catch (e) { return null; }
+}
+
+async function claimDeviceSession(user) {
+  const token = await user.getIdToken();
+  const response = await fetch('/api/session', { method: 'POST', headers: { Authorization: 'Bearer ' + token } });
+  if (!response.ok) throw new Error('session ' + response.status);
+  const body = await response.json();
+  localStorage.setItem(SESSION_KEY, JSON.stringify({ email: user.email, id: body.sessionId }));
+  watchDeviceSession(user);
+  return body.sessionId;
+}
+
+// The pass for this device; asks for one if there isn't one yet (or force = true)
+function ensureDeviceSession(user, force) {
+  if (IS_LOCAL || !user) return Promise.resolve('');
+  const id = force ? null : getDeviceSession(user.email);
+  if (id) return Promise.resolve(id);
+  if (!_sessionClaim) _sessionClaim = claimDeviceSession(user).finally(() => { _sessionClaim = null; });
+  return _sessionClaim;
+}
+
+// Notices straight away when the account is opened on another device
+function watchDeviceSession(user) {
+  if (IS_LOCAL) return;
+  if (_sessionWatch) _sessionWatch();
+  _sessionWatch = db.collection('sessions').doc(user.email).onSnapshot(snap => {
+    if (snap.metadata.fromCache || !snap.exists) return;   // only trust what the server says
+    const mine = getDeviceSession(user.email);
+    const data = snap.data();
+    const active = Array.isArray(data.passes) ? data.passes.map(p => p && p.id) : [data.sessionId];
+    if (mine && !active.includes(mine)) signedInElsewhere();
+  }, () => { /* offline or not allowed yet: the question server still checks */ });
+}
+
+function stopDeviceSession() {
+  if (_sessionWatch) { _sessionWatch(); _sessionWatch = null; }
+  localStorage.removeItem(SESSION_KEY);
+}
+
+function signedInElsewhere() {
+  stopDeviceSession();
+  showAuthMessage('warn',
+    'Your account was signed in on another device, so this device has been signed out. If that was you, just sign in again here to continue.');
+  forgetAccess();
+  forgetSavedPapers();
+  auth.signOut();
+}
 
 // Before Firebase has even answered, a returning student sees their dashboard,
 // not the home screen.
@@ -142,7 +204,7 @@ function startFromSavedAccess() {
   if (window.jupebAppStarted) return;          // Firebase already answered
   const saved = getSavedAccess();
   if (!saved) return;
-  if (!applyAccess(getUserExams({ exams: saved.exams }), saved.until)) {   // the year ran out, even offline
+  if (!applyAccess(getUserExams({ exams: saved.exams }), saved.until)) {   // access ran out, even offline
     if (typeof auth !== 'undefined') showAccessEnded(saved.email, saved.until);
     return;
   }
@@ -187,11 +249,11 @@ function revealDashboard(user) {
   if (typeof syncStatsWithCloud === 'function') syncStatsWithCloud();
 }
 
-// Every exam on the account has run its year: they can buy again like a new student
+// Every exam on the account has run out: they can buy again like a new student
 function showAccessEnded(email, until) {
   const last = Object.values(until || {}).sort().pop();
   showAuthMessage('warn',
-    `Your access for <strong>${escapeAuthText(email)}</strong> ended${last ? ` on <strong>${escapeAuthText(formatAccessDate(last))}</strong>` : ''}. Access lasts one year from payment. To study for another year, pay again and send your receipt and this Gmail to us on WhatsApp.`,
+    `Your access for <strong>${escapeAuthText(email)}</strong> ended${last ? ` on <strong>${escapeAuthText(formatAccessDate(last))}</strong>` : ''}. Access lasts 3 months from payment. To keep studying, renew and send your receipt and this Gmail to us on WhatsApp.`,
     `<button type="button" class="auth-msg-btn" onclick="document.getElementById('lp-pricing')?.scrollIntoView({behavior:'smooth'}); if (document.getElementById('access-info').style.display === 'none') toggleAccessInfo();">See prices</button>`);
   forgetAccess();
   auth.signOut();
@@ -222,7 +284,8 @@ async function recheckAccess(user, docRef) {
     const before = (window.userExams || []).join();
     if (!applyAccess(exams, until)) { showAccessEnded(user.email, until); return; }
     saveAccess(user.email, exams, until);
-    if (window.userExams.join() !== before) {                // e.g. IJMB was just unlocked, or a year ran out
+    if (typeof renderRenewBanner === 'function') renderRenewBanner();   // e.g. just renewed
+    if (window.userExams.join() !== before) {                // e.g. IJMB was just unlocked, or access ran out
       if (typeof renderExamSwitch === 'function') renderExamSwitch();
       if (typeof applyExamMode === 'function') applyExamMode();
     }
@@ -244,6 +307,9 @@ auth.onAuthStateChanged(async (user) => {
       revealDashboard(user);
       if (typeof maybeShowWelcome === "function") maybeShowWelcome(user, docRef);
       recheckAccess(user, docRef);
+      // Keep (or, for students from before this check, get) this device's pass
+      if (navigator.onLine) ensureDeviceSession(user).catch(() => {});
+      watchDeviceSession(user);
       return;
     }
 
@@ -262,11 +328,14 @@ auth.onAuthStateChanged(async (user) => {
 
     if (doc.exists) {
       clearAuthMessage();
-      // Each exam lasts a year from payment
+      // Each exam lasts 3 months from payment
       const exams = getUserExams(doc.data());
       const until = accessDates(doc.data());
       if (!applyAccess(exams, until)) { showAccessEnded(email, until); return; }
       saveAccess(email, exams, until);
+      // A new sign-in on this device: it gets a new pass
+      localStorage.removeItem(SESSION_KEY);
+      ensureDeviceSession(user).catch(() => { /* asked again when questions load */ });
       revealDashboard(user);
       if (typeof maybeShowWelcome === "function") maybeShowWelcome(user, docRef);
     } else {
@@ -276,6 +345,7 @@ auth.onAuthStateChanged(async (user) => {
     if (!sessionStorage.getItem(REDIRECT_FLAG)) setSigningIn(false);
     forgetAccess();
     forgetSavedPapers();
+    stopDeviceSession();
     showScreen("login-screen", { pushHistory: false });
     document.getElementById('app-sidebar').style.display = 'none';
     document.body.classList.remove('has-sidebar');

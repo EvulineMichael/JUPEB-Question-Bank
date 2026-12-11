@@ -1,0 +1,90 @@
+[
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Living Things in Nature and Biological Molecules",
+  "type": "Essay",
+  "questionNumber": "1a",
+  "question": "(a) Explain the following terms: (i) Fatty acids (ii) Endocrine glands (iii) Cellular respiration (iv) Diploblastic organisation.",
+  "options": [],
+  "modelAnswer": "(i) Fatty acids: long-chain carboxylic acids (a hydrocarbon chain with a –COOH group) that combine with glycerol to form fats and oils (triglycerides). They may be saturated (no C=C double bonds, e.g. palmitic and stearic acid) or unsaturated (one or more double bonds, e.g. oleic and linoleic acid).\n\n(ii) Endocrine glands: ductless glands that secrete hormones directly into the bloodstream, which carries them to target organs, e.g. pituitary, thyroid, adrenal glands, pancreas (islets of Langerhans), ovaries and testes.\n\n(iii) Cellular respiration: the process by which food substances (mainly glucose) are oxidised in cells to release energy in the form of ATP; it may be aerobic (with oxygen, producing CO₂ and water) or anaerobic.\n\n(iv) Diploblastic organisation: a body plan in which the body wall consists of only two germ layers, an outer ectoderm and an inner endoderm, separated by a non-cellular jelly-like mesoglea, e.g. cnidarians (Hydra, jellyfish)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "1b",
+  "question": "(b) (i) Using appropriate genetic symbols and showing your crossings, explain the possible blood groups of children whose father and mother are heterozygous with blood group A and blood group B respectively.\n(ii) Assuming these parents have non-identical twins, what is the probability that the twins will have blood group A? (Show your crossings.)",
+  "options": [],
+  "modelAnswer": "(i) Alleles: Iᴬ and Iᴮ are codominant; Iᴼ (i) is recessive.\nFather (heterozygous group A): IᴬIᴼ. Mother (heterozygous group B): IᴮIᴼ.\n\nGametes: father Iᴬ, Iᴼ; mother Iᴮ, Iᴼ.\n\nPunnett square:\n        | Iᴮ     | Iᴼ\nIᴬ      | IᴬIᴮ   | IᴬIᴼ\nIᴼ      | IᴮIᴼ   | IᴼIᴼ\n\nGenotypes and blood groups:\nIᴬIᴮ – group AB (¼)\nIᴬIᴼ – group A (¼)\nIᴮIᴼ – group B (¼)\nIᴼIᴼ – group O (¼)\nThe children can have any of the four blood groups, A, B, AB or O, each with a probability of ¼ (ratio 1 : 1 : 1 : 1).\n\n(ii) Non-identical (fraternal) twins come from two separate fertilisations, so each twin's blood group is independent.\nP(one child is group A) = ¼.\nP(both twins are group A) = ¼ × ¼ = 1/16."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "1c",
+  "question": "(c) Fill in the blank spaces:\n(i) a, b, c and d are different tastes which can be detected by taste neurons in humans.\n(ii) The arteries going from the right ventricle of the heart take blood to the ___ e ___\n(iii) Each replicated chromosome consists of two identical/sister ___ f ___\n(iv) The haploid sex gamete in males is known as ___ g ___\n(v) Blinking of the eyes is an example of ___ h ___\n(vi) The highly muscular pharynx of Ascaris is for the ___ i ___ from the host.\n(vii) ___ j ___ is a major element in the synthesis of bones and teeth.",
+  "options": [],
+  "modelAnswer": "a, b, c, d: sweet, sour, salty, bitter (umami is a fifth taste).\ne: lungs (the pulmonary arteries).\nf: chromatids.\ng: sperm (spermatozoon).\nh: reflex action.\ni: sucking (pumping) of food (blood, gut contents or digested food).\nj: calcium (with phosphorus)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Nervous System",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "(a) Define: (i) Reflex arc (ii) Reflex action.\n(b) Draw a large (8–9 cm) labelled diagram of a reflex arc and explain its components. [20 marks]",
+  "options": [],
+  "modelAnswer": "(a)(i) A reflex arc is the nerve pathway followed by an impulse during a reflex action: from the receptor through the sensory neurone, relay neurone (in the spinal cord) and motor neurone to the effector.\n(ii) A reflex action is a rapid, automatic (involuntary) response to a stimulus that does not involve conscious thought by the brain, e.g. withdrawing the hand from a hot object, blinking, the knee-jerk.\n\n(b) Diagram: draw a cross-section of the spinal cord (grey matter in the centre shaped like a butterfly, white matter outside), with the dorsal root and dorsal root ganglion, ventral root, and a sensory neurone entering from a receptor in the skin, a relay neurone in the grey matter, and a motor neurone leaving to a muscle. Label all parts and show the direction of impulses with arrows.\n\nComponents:\n1. Receptor: detects the stimulus (e.g. pain receptors in the skin) and starts a nerve impulse.\n2. Sensory (afferent) neurone: carries the impulse from the receptor to the spinal cord through the dorsal root; its cell body is in the dorsal root ganglion.\n3. Relay (intermediate/connector) neurone: in the grey matter of the spinal cord; passes the impulse from the sensory to the motor neurone (and also sends a message to the brain).\n4. Motor (efferent) neurone: carries the impulse out through the ventral root to the effector.\n5. Effector: a muscle or gland that produces the response (e.g. the biceps contracts, pulling the hand away).\n6. Synapses: junctions between neurones, where transmission is by chemical neurotransmitters."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Invertebrates",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "(a) Draw a labelled diagram (8–9 cm) of the tracheal system of insects.\n(b) Mention three (3) functions of each of the following in insects: (i) antennae (ii) cuticle (iii) wings (iv) abdomen.\n(c) List any four (4) reasons for locomotion in animals. [20 marks]",
+  "options": [],
+  "modelAnswer": "(a) Diagram: outline of an insect body showing spiracles (openings) along the sides of the thorax and abdomen, connected to main longitudinal tracheal trunks running along each side, with branching tracheae and fine tracheoles reaching the tissues; air sacs may be shown. Labels: spiracles, tracheae, tracheoles, air sacs, main tracheal trunks.\n\n(b)\n(i) Antennae: sense of smell (detecting chemicals/food and mates); touch (feeling surroundings); detecting vibrations/sound, humidity and temperature.\n(ii) Cuticle: forms the exoskeleton, giving support and shape; protects against injury and infection; waterproof layer (wax) that prevents water loss; provides attachment for muscles.\n(iii) Wings: flight (locomotion); escape from enemies; finding food, mates and new habitats (dispersal); in some, sound production or courtship display, and protection (elytra in beetles).\n(iv) Abdomen: contains the digestive, excretory (Malpighian tubules) and reproductive organs; bears spiracles for breathing; ventilation movements pump air; bears the ovipositor or sting in some insects.\n\n(c) Reasons for locomotion:\n1. To search for food.\n2. To escape from predators and danger.\n3. To find mates for reproduction.\n4. To find shelter and suitable habitats.\n5. To avoid unfavourable conditions (e.g. migration).\n6. To disperse and avoid overcrowding and competition."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Sense Organ",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "(a) Explain the mechanism of perception of smell in man.\n(b) Outline five (5) characteristics of the taxonomic class Arachnida. [20 marks]",
+  "options": [],
+  "modelAnswer": "(a) Smell (olfaction):\n1. Odour molecules (volatile chemicals) in the air enter the nasal cavity when we breathe in.\n2. They dissolve in the mucus covering the olfactory epithelium in the roof of the nasal cavity.\n3. They bind to specific receptor proteins on the cilia of olfactory receptor cells (chemoreceptors).\n4. This binding causes depolarisation, generating nerve impulses.\n5. The impulses pass through the olfactory nerves (cranial nerve I) to the olfactory bulb and then to the olfactory centre in the cerebrum.\n6. The brain interprets the impulses as a particular smell.\nThe sense of smell adapts quickly with continued exposure, and it contributes greatly to flavour.\n\n(b) Characteristics of Arachnida (spiders, scorpions, ticks, mites):\n1. Body divided into two parts: cephalothorax (prosoma) and abdomen (opisthosoma).\n2. Four pairs of walking legs (eight legs).\n3. No antennae and no wings.\n4. Have chelicerae (often with poison glands/fangs) and pedipalps as mouthparts.\n5. Simple eyes (ocelli), no compound eyes.\n6. Breathe by book lungs and/or tracheae.\n7. Excretion by Malpighian tubules and coxal glands.\n8. Mostly carnivorous; many produce silk (spiders) or venom.\n9. Mostly terrestrial; sexes separate."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Write short notes on any four (4) of the following: (a) smoking preservation (b) photoreceptors (c) albinism in man (d) red blood cell (e) factors affecting growth in animals. [20 marks]",
+  "options": [],
+  "modelAnswer": "(a) Smoking preservation: food (fish, meat) is exposed to smoke from burning wood. It dries the food, and the smoke contains chemicals (phenols, aldehydes) that kill or inhibit bacteria and fungi and add flavour and colour. It is common in Nigeria for fish and meat.\n\n(b) Photoreceptors: light-sensitive cells in the retina of the eye. Rods contain rhodopsin (visual purple), work in dim light and give black-and-white vision; cones work in bright light and are responsible for colour vision and detail, and are concentrated in the fovea (yellow spot). Light changes their pigments, generating impulses carried by the optic nerve to the brain.\n\n(c) Albinism in man: an inherited condition controlled by a recessive allele (aa), in which the body cannot produce the pigment melanin. Albinos have very pale skin, white hair and pinkish or pale eyes; they are sensitive to sunlight, have poor eyesight and a high risk of skin cancer. Two carrier parents (Aa × Aa) have a ¼ chance of an albino child.\n\n(d) Red blood cell (erythrocyte): a biconcave, disc-shaped cell without a nucleus (in mammals), containing haemoglobin, which carries oxygen as oxyhaemoglobin (and some CO₂). It is made in the red bone marrow, lives about 120 days, and is destroyed in the liver and spleen. Its shape and lack of nucleus increase surface area and space for haemoglobin. Normal count: about 5 million per mm³.\n\n(e) Factors affecting growth in animals: genetic factors (heredity); nutrition (balanced diet with protein, vitamins, minerals); hormones (growth hormone, thyroxine, sex hormones); diseases and parasites; environmental factors (temperature, light, space); exercise; age."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper II",
+  "category": "Cell Organisation, Structure and Functions",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "In a tabular form, name ten (10) organelles of an animal cell and give one function of each. [20 marks]",
+  "options": [],
+  "modelAnswer": "Organelle | Function\n1. Nucleus | Contains DNA; controls all the activities of the cell and heredity\n2. Cell (plasma) membrane | Controls what enters and leaves the cell (selectively permeable)\n3. Mitochondrion | Site of aerobic respiration; produces energy (ATP)\n4. Ribosome | Site of protein synthesis\n5. Rough endoplasmic reticulum | Transports proteins made by its ribosomes\n6. Smooth endoplasmic reticulum | Synthesises lipids and steroids; detoxification\n7. Golgi apparatus (body) | Modifies, packages and secretes proteins (forms secretory vesicles and lysosomes)\n8. Lysosome | Contains digestive enzymes; breaks down worn-out organelles and engulfed materials\n9. Centriole (centrosome) | Forms spindle fibres during cell division\n10. Nucleolus | Makes ribosomal RNA and ribosomes\n11. Vacuole (small) | Stores substances; food vacuoles digest food\n12. Cytoplasm | Site of many metabolic reactions (e.g. glycolysis)\n13. Peroxisome | Breaks down hydrogen peroxide and fatty acids"
+ }
+]

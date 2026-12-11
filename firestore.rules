@@ -41,7 +41,8 @@ service cloud.firestore {
 
     // ============ SURVEYS (welcome answers, referral claims) ============
     // Each student reads and writes only their own; admin sees all.
-    // Once a referral code is saved, the student can't change or remove it
+    // Once a referral code is saved (older surveys may hold referralCode: null,
+    // which counts as none), the student can't change or remove it
     // (first link wins), and can't mark it dismissed: only admin can.
     match /surveys/{email} {
       allow read: if isAdmin() || isOwnEmail(email);
@@ -52,9 +53,19 @@ service cloud.firestore {
                     || (isOwnEmail(email)
                         && !request.resource.data.diff(resource.data).affectedKeys()
                              .hasAny(['referralDismissed', 'referralDismissedAt'])
-                        && (!('referralCode' in resource.data)
+                        && (resource.data.get('referralCode', null) == null
                             || request.resource.data.get('referralCode', null) == resource.data.referralCode));
       allow delete: if isAdmin();
+    }
+
+    // ============ SESSIONS (active device passes) ============
+    // Written only by the server (api/session.js), which ignores these rules.
+    // A student can read their own, so the site notices at once when the account
+    // is opened on another device; admin can read all to spot shared accounts.
+    match /sessions/{email} {
+      allow get: if isAdmin() || isOwnEmail(email);
+      allow list: if isAdmin();
+      allow write: if false;
     }
 
     // ============ STUDENT STATS (dashboard numbers on every device) ============

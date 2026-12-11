@@ -1,0 +1,132 @@
+[
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "The Price System",
+    "type": "Essay",
+    "questionNumber": "1",
+    "question": "Discuss the relationship between elasticity of demand and the total revenue of the seller. [15 Marks]",
+    "options": [],
+    "modelAnswer": "Total revenue TR = price × quantity sold. How TR changes when price changes depends on the price elasticity of demand (PED):\n1. Elastic demand (PED > 1): quantity changes by a larger percentage than price. A price cut raises TR; a price rise reduces TR. E.g. if price falls by 10% and sales rise by 25%, TR rises.\n2. Inelastic demand (PED < 1): quantity changes by a smaller percentage than price. A price rise raises TR; a price cut reduces TR. This is why sellers of necessities (salt, fuel) gain from raising prices.\n3. Unitary elasticity (PED = 1): percentage changes are equal, so TR is unchanged when price changes; TR is at its maximum here.\n4. Perfectly inelastic demand (PED = 0): quantity does not change, so TR changes in direct proportion to price.\n5. Perfectly elastic demand (PED = ∞): any rise in price makes sales fall to zero.\nOn a straight-line demand curve, the upper half is elastic, the midpoint unitary and the lower half inelastic, so TR rises as price falls down to the midpoint and falls thereafter. In terms of marginal revenue, MR > 0 when demand is elastic, MR = 0 at unit elasticity and MR < 0 when demand is inelastic.\nImplications: sellers and government use this knowledge to set prices and taxes; a monopolist never produces on the inelastic part of its demand curve."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Theory of Consumer Behavior",
+    "type": "Essay",
+    "questionNumber": "2a",
+    "question": "(a) Explain what is meant by indifference curve and marginal rate of substitution. [8 Marks]",
+    "options": [],
+    "modelAnswer": "An indifference curve is a curve showing different combinations of two goods (say X and Y) that give a consumer the same level of satisfaction, so the consumer is indifferent between them. A set of such curves is an indifference map; higher curves represent higher satisfaction.\nThe marginal rate of substitution of X for Y (MRSxy) is the amount of Y the consumer is willing to give up to obtain one more unit of X while remaining on the same indifference curve. It is the slope of the indifference curve: MRSxy = −ΔY/ΔX = MUx/MUy. The MRS diminishes as more X is consumed (diminishing marginal rate of substitution), which is why indifference curves are convex to the origin."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Theory of Consumer Behavior",
+    "type": "Essay",
+    "questionNumber": "2b",
+    "question": "(b) Discuss the basic properties of an indifference curve. [7 Marks]",
+    "options": [],
+    "modelAnswer": "1. It slopes downwards from left to right: to get more of one good the consumer must give up some of the other to stay equally satisfied.\n2. It is convex to the origin, because of the diminishing marginal rate of substitution.\n3. Two indifference curves never intersect: if they did, one point would represent two different levels of satisfaction, which is contradictory.\n4. A higher indifference curve (further from the origin) represents a higher level of satisfaction.\n5. Indifference curves do not touch either axis (on the usual assumption that the consumer wants some of both goods).\n6. They are continuous: there is an infinite number of curves in an indifference map."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Theory of National Income Determination",
+    "type": "Essay",
+    "questionNumber": "3",
+    "question": "The economic model of a country is as follows:\nConsumption function: C = 85 + 0.5Yd\nInvestment: I = 85\nGovernment spending: G = 60\nNet taxes: T = 40 + 0.25Y\nSolve for:\n(a) equilibrium income; (b) equilibrium consumption; (c) net taxes; (d) what type of budget the economy is operating; (e) by how much output will increase when investment spending increases by 50%. [3 Marks each]",
+    "options": [],
+    "modelAnswer": "Yd = Y − T = Y − 40 − 0.25Y = 0.75Y − 40\nC = 85 + 0.5(0.75Y − 40) = 65 + 0.375Y\n(a) Y = C + I + G = 65 + 0.375Y + 85 + 60 → 0.625Y = 210 → Y = 336\n(b) C = 65 + 0.375(336) = 65 + 126 = 191\n(c) T = 40 + 0.25(336) = 40 + 84 = 124\n(d) T (124) > G (60), so the government is running a budget surplus of 64.\n(e) New investment = 1.5 × 85 = 127.5, so ΔI = 42.5.\nMultiplier k = 1/(1 − b(1 − t)) = 1/(1 − 0.5 × 0.75) = 1/0.625 = 1.6\nΔY = 1.6 × 42.5 = 68. Output rises by 68 (to 404)."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Circular Flow of Income",
+    "type": "Essay",
+    "questionNumber": "4a",
+    "question": "(a) With the aid of a well-labelled diagram, explain the circular flow of income in a three-sector economy. [8 Marks]",
+    "options": [],
+    "modelAnswer": "The three sectors are households, firms and government.\nDiagram: two boxes, Households and Firms, joined by flows, with a Government box linked to both.\n1. Households supply factors of production (land, labour, capital, enterprise) to firms and receive factor incomes (rent, wages, interest, profit).\n2. Households spend their income on goods and services produced by firms (consumption expenditure), and firms supply goods and services to households.\n3. Government collects taxes from households (income tax) and firms (company tax) — a leakage from the flow.\n4. Government spends on goods and services bought from firms, pays salaries to households and makes transfer payments — an injection into the flow.\n5. Households also save part of their income (leakage), and firms invest (injection).\nThe economy is in equilibrium when total injections equal total leakages: I + G = S + T. If injections exceed leakages, income rises; if leakages exceed injections, income falls."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Theory of National Income Determination",
+    "type": "Essay",
+    "questionNumber": "4b",
+    "question": "(b) The income of civil servants earning ₦75,000 per month increases by 40% and their consumption expenditure consequently increases from ₦52,000 to ₦65,000 per month.\n(i) Calculate the multiplier. [4 Marks]\n(ii) By how much will national income increase if total consumption expenditure increases by ₦20,000? [3 Marks]",
+    "options": [],
+    "modelAnswer": "(i) ΔY = 40% of ₦75,000 = ₦30,000; ΔC = 65,000 − 52,000 = ₦13,000\nMPC = ΔC/ΔY = 13,000/30,000 = 0.433\nMultiplier k = 1/(1 − MPC) = 1/(1 − 0.433) = 1/0.567 ≈ 1.76\n(ii) ΔY = k × ΔC (autonomous) = 1.76 × 20,000 ≈ ₦35,300 (₦35,294 using exact k = 30/17)."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Population",
+    "type": "Essay",
+    "questionNumber": "5a",
+    "question": "(a) Explain the term 'demographic transition'. [5 Marks]",
+    "options": [],
+    "modelAnswer": "Demographic transition is the change a country's population goes through as it develops, from high birth and death rates to low birth and death rates. It has stages:\nStage 1 (pre-industrial): high birth and death rates; population grows slowly.\nStage 2 (early expansion): death rates fall due to better food, health and sanitation, while birth rates stay high; population grows rapidly.\nStage 3 (late expansion): birth rates begin to fall with urbanisation, education and family planning; growth slows.\nStage 4 (low stationary): low birth and death rates; population is stable.\n(Some writers add Stage 5, where birth rates fall below death rates.) Nigeria is still between stages 2 and 3."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Population",
+    "type": "Essay",
+    "questionNumber": "5b",
+    "question": "(b) Discuss the implications of the Malthusian theory of population. [10 Marks]",
+    "options": [],
+    "modelAnswer": "Malthus argued that population tends to grow in geometric progression (1, 2, 4, 8...) while food supply grows only in arithmetic progression (1, 2, 3, 4...), because of diminishing returns on land. Population will therefore outrun food unless checked by preventive checks (late marriage, moral restraint) or positive checks (famine, disease, war).\nImplications:\n1. Food shortage and hunger as population outgrows food supply.\n2. Poverty and low living standards, with wages pushed down to subsistence.\n3. Pressure on land and natural resources, leading to environmental damage.\n4. Need for population control: family planning and delayed marriage.\n5. Need to increase agricultural productivity and invest in food production.\n6. Rising unemployment and social problems such as crime and conflict.\nCriticisms: Malthus underestimated technological progress (the Green Revolution greatly raised food output), ignored international trade in food, and did not foresee that birth rates fall with development. Yet his warnings remain relevant to fast-growing, poor countries."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Population",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "(a) Examine the effects of increasing population on the Nigerian economy. [10 Marks]",
+    "options": [],
+    "modelAnswer": "Negative effects:\n1. Unemployment and underemployment, as the labour force grows faster than jobs.\n2. Pressure on social amenities: schools, hospitals, housing, water and electricity become overstretched.\n3. Food insecurity and higher food imports.\n4. Low per capita income and savings, since output is shared among more people.\n5. High dependency ratio: a large young population depends on fewer workers.\n6. Rural–urban migration, slums, congestion and crime in cities.\n7. Environmental degradation: deforestation, erosion and pollution.\nPositive effects:\n1. A large labour force and a large domestic market that can attract investment.\n2. Possible demographic dividend if the young population is educated and employed."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Population",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b) How could the trend be curtailed? [5 Marks]",
+    "options": [],
+    "modelAnswer": "1. Family planning: wide access to contraception and reproductive health services.\n2. Education, especially of girls and women, which delays marriage and lowers fertility.\n3. Public enlightenment on the costs of large families.\n4. Poverty reduction and social security, so parents do not rely on many children for old-age support.\n5. Better health care to reduce infant mortality, so parents need fewer births.\n6. Policies discouraging child marriage and incentives for smaller families."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Stabilization Policies in Developing Countries",
+    "type": "Essay",
+    "questionNumber": "7a",
+    "question": "(a) Using a diagram, explain what is meant by a recessionary gap. [5 Marks]",
+    "options": [],
+    "modelAnswer": "A recessionary (deflationary) gap exists when equilibrium national income is below the full-employment level of income. It is the amount by which aggregate demand falls short of what is needed to reach full-employment output.\nDiagram: 45° line and an aggregate expenditure (C + I + G) line. The AE line cuts the 45° line at Ye, to the left of full-employment income Yf. At Yf, the vertical distance between the 45° line and the AE line is the recessionary gap. It shows unemployment and unused capacity in the economy."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Stabilization Policies in Developing Countries",
+    "type": "Essay",
+    "questionNumber": "7b",
+    "question": "(b) What policies might government use to correct a recessionary gap? [10 Marks]",
+    "options": [],
+    "modelAnswer": "The aim is to raise aggregate demand.\n1. Expansionary fiscal policy: increase government spending on infrastructure and other projects.\n2. Tax cuts: reducing personal and company taxes raises disposable income, consumption and investment.\n3. Higher transfer payments and social spending to boost household income.\n4. Expansionary monetary policy: lower the monetary policy rate, reduce the cash reserve ratio, and buy government securities through open market operations to increase money supply and credit.\n5. Selective credit to productive sectors (agriculture, manufacturing).\n6. Exchange rate and trade policy: devaluation or export incentives to raise export demand.\n7. Supply-side and incentive policies: subsidies, tax holidays and support for small businesses to encourage investment and employment."
+  },
+  {
+    "subject": "Economics",
+    "year": 2023,
+    "category": "Measurement and Application in Macroeconomics",
+    "type": "Essay",
+    "questionNumber": "8",
+    "question": "Read a passage on the Nigerian economic outlook (about Nigeria's 2016 recession and the 2017 outlook, from the African Economic Outlook 2017) and answer the questions:\ni. What do you understand by the term 'economic recession'? [2 Marks]\nii. With good examples, explain the term 'economic shocks' and how they can affect the Nigerian economy. [2 Marks]\niii. With good examples and illustration, explain the term 'expansionary fiscal policy' and how it can affect an economy. [3 Marks]\niv. Mention four macroeconomic objectives that all governments can pursue. [4 Marks]\nv. Aside from the reasons given for the recession in Nigeria, explain some other reasons that can cause economic recession, especially in West Africa. [4 Marks]",
+    "options": [],
+    "modelAnswer": "(The passage itself was not available; the answers below rely on general knowledge of Nigeria's 2016 recession.)\ni. An economic recession is a significant decline in economic activity spread across the economy, usually defined as two consecutive quarters of negative real GDP growth, with falling output, incomes and employment. Nigeria entered recession in 2016.\nii. An economic shock is a sudden, unexpected event, outside normal economic forces, that disrupts the economy. Examples: the 2014–2016 crash in crude oil prices, which cut Nigeria's export earnings and government revenue; militant attacks on oil installations that reduced output; the COVID-19 lockdown. Effects: lower revenue, foreign exchange scarcity, naira depreciation, inflation and job losses.\niii. Expansionary fiscal policy is the use of increased government spending and/or tax cuts to raise aggregate demand. Example: Nigeria's 2016–2017 budgets raised capital spending on roads, rail and power. Illustration: the AD curve shifts right (or the C + I + G line shifts up), raising output and employment through the multiplier, though it may increase the budget deficit, debt and inflation.\niv. Full employment; price stability (low inflation); economic growth; balance of payments equilibrium (also equitable income distribution).\nv. Other causes of recession in West Africa: dependence on one or a few primary exports whose prices fall; political instability and coups; insecurity and conflict; corruption and poor economic management; heavy external debt servicing; drought, floods and other climate shocks hurting agriculture; global recessions reducing demand for exports; tight monetary policy or sudden capital outflows."
+  }
+]

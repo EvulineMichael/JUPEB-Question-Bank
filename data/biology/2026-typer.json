@@ -1,0 +1,342 @@
+[
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Enzymes",
+    "type": "Essay",
+    "questionNumber": "1a",
+    "question": "BIO 001: General Biology.\n(a) In an investigation into the effect of temperature on enzyme, the enzyme urease and the indicator bromothymol blue were mixed and then maintained at 35°C for 5 minutes. (Bromothymol blue is yellow in neutral solution and blue in alkaline solution). A pinch of urea was then added and within a few seconds an intense blue coloration had formed. The time taken for the blue colour to form was noted and the experiment was repeated at other temperatures. When urease and indicator (or urea and indicator) only were mixed together, no blue colour formed. The results of the experiment are shown in the table below.\ni. Plot these results on the graph paper. [3 Marks]\nii. Suggest why the indicator changes colour when urease was added to urea. [½ Mark]\niii. At which temperature was urease most active? [½ Mark]",
+    "dataTable": {
+      "headers": [
+        "Temperature (°C)",
+        "Time taken for the blue colour to form (seconds)"
+      ],
+      "rows": [
+        [
+          "0",
+          "93"
+        ],
+        [
+          "15",
+          "23"
+        ],
+        [
+          "35",
+          "6"
+        ],
+        [
+          "45",
+          "18"
+        ],
+        [
+          "55",
+          "35"
+        ]
+      ]
+    },
+    "options": [],
+    "modelAnswer": "i. Graph: put temperature (°C) on the x-axis (0 to 60) and time taken for the blue colour (s) on the y-axis (0 to 100). Plot the points (0, 93), (15, 23), (35, 6), (45, 18), (55, 35) and join them with a smooth curve. Give the graph a title, label both axes with units and use a sensible scale.\nThe curve falls steeply from 0°C to a minimum at 35°C, then rises again at 45°C and 55°C. (A shorter time means a faster reaction, so the rate of reaction is highest at 35°C.)\n\nii. Urease breaks down (hydrolyses) urea into ammonia and carbon dioxide: CO(NH₂)₂ + H₂O → 2NH₃ + CO₂. The ammonia dissolves to form an alkaline solution (ammonium hydroxide), which turns bromothymol blue from yellow to blue. Without the enzyme (or without the substrate) no ammonia forms, so the colour does not change.\n\niii. 35°C. The blue colour formed in the shortest time (6 s), so this is the optimum temperature of urease."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Biological Methods and Application",
+    "type": "Essay",
+    "questionNumber": "1b",
+    "question": "(b) Outline in sequence FOUR scientific methods of investigation in Biology. [2 Marks]",
+    "options": [],
+    "modelAnswer": "1. Observation: noticing a problem or event and asking a question.\n2. Hypothesis: suggesting a possible, testable explanation.\n3. Experimentation: testing the hypothesis with a controlled experiment and collecting data.\n4. Conclusion: analysing the results to accept or reject the hypothesis (and reporting it; a hypothesis that is repeatedly supported may become a theory or law)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Ecology",
+    "type": "Essay",
+    "questionNumber": "1c",
+    "question": "(c) i. Briefly explain the steps in carbon cycle. [3 Marks]\nii. Name TWO main natural ecosystems. [1 Mark]",
+    "options": [],
+    "modelAnswer": "i. Steps in the carbon cycle:\n1. Photosynthesis: green plants absorb CO₂ from the atmosphere and convert it into carbohydrates (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂).\n2. Feeding: carbon passes along food chains as animals eat plants and other animals.\n3. Respiration: plants, animals and microorganisms break down food and release CO₂ back into the air.\n4. Decomposition: when organisms die, bacteria and fungi break down their bodies, releasing CO₂.\n5. Fossilisation: some dead matter becomes coal, petroleum and natural gas over millions of years.\n6. Combustion: burning of fuels and forests returns CO₂ to the atmosphere.\n(CO₂ also dissolves in oceans and forms carbonates in shells and rocks.)\n\nii. Two main natural ecosystems:\n1. Terrestrial (land) ecosystem, e.g. forest, grassland/savanna, desert.\n2. Aquatic (water) ecosystem, e.g. freshwater (lakes, rivers) and marine (seas, oceans)."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+    "type": "Essay",
+    "questionNumber": "2a",
+    "question": "2. (a) Two tall parents have four children, two short and two tall. This is a source of concern for the family because they are informed that two tall parents cannot genetically birth short children. As a geneticist, you are asked to explain to the family why they should not doubt the fidelity of the couple. Give reasons why this is possible. [3 Marks]",
+    "options": [],
+    "modelAnswer": "Explanation: Tallness (T) is dominant over shortness (t). A tall person can be homozygous (TT) or heterozygous (Tt). If both parents are heterozygous (Tt), each carries a hidden recessive allele for shortness.\n\nCross: Tt × Tt\nGametes: T, t × T, t\nOffspring: TT, Tt, Tt, tt\nPhenotypes: 3 tall : 1 short.\n\nReasons this is possible:\n1. Both parents are carriers (Tt) of the recessive allele for shortness, which is not expressed in them because tallness is dominant.\n2. Each child has a 1 in 4 (25%) chance of inheriting the recessive allele from both parents (tt) and being short.\n3. The 3:1 ratio is a probability for each birth, not a fixed result for every family. In a small family of four children, getting two short children can happen by chance.\nSo the short children are genetically consistent with both parents, and there is no reason to doubt the couple's fidelity."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Living Things in Nature and Biological Molecules",
+    "type": "Essay",
+    "questionNumber": "2b",
+    "question": "(b) List SIX functions of protein. [3 Marks]",
+    "options": [],
+    "modelAnswer": "1. Growth and repair of body tissues.\n2. Enzymes: they catalyse biochemical reactions (e.g. amylase, pepsin).\n3. Hormones: some regulate body processes (e.g. insulin).\n4. Antibodies: they defend the body against diseases.\n5. Transport: e.g. haemoglobin carries oxygen; carrier proteins in membranes.\n6. Structural support: e.g. keratin in hair and nails, collagen in bone and skin.\n7. Movement: actin and myosin in muscle contraction.\n8. Source of energy when carbohydrates and fats are lacking.\n(Any six.)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Ecology",
+    "type": "Essay",
+    "questionNumber": "2c",
+    "question": "(c) i. The following organisms are found in a fresh water ecosystem — diatom, tilapia, catfish, copepod and frog. Use the information provided to draw a food chain. [2 Marks]\nii. Why is food web considered to be more stable than food chain? [2 Marks]",
+    "options": [],
+    "modelAnswer": "i. Food chain:\nDiatom → Copepod → Tilapia → Catfish\n(producer → primary consumer → secondary consumer → tertiary consumer)\nThe frog can also feed on small aquatic animals such as copepods and insects, giving the branch Diatom → Copepod → Frog, and catfish may in turn feed on frogs. Any correct chain starting with the producer (diatom) is acceptable.\n\nii. A food web is more stable because:\n1. It is made of many interconnected food chains, so each organism has more than one source of food.\n2. If one species decreases or disappears, consumers can switch to other prey, so the community is not easily disrupted. In a single food chain, the loss of one organism breaks the chain and affects all the organisms above it."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Microorganisms and their Application in Biotechnology",
+    "type": "Essay",
+    "questionNumber": "3a",
+    "question": "BIO 002: Microbiology.\n3. (a) i. Define a Microbial Culture? [1 Mark]\n(ii) Mention TWO examples of culture media used for bacterial growth. [1 Mark]",
+    "options": [],
+    "modelAnswer": "i. A microbial culture is a population of microorganisms grown (multiplied) under controlled laboratory conditions in a suitable nutrient medium.\n\nii. Examples of culture media for bacteria (any two): nutrient agar, nutrient broth, MacConkey agar, blood agar, chocolate agar, Mueller–Hinton agar, eosin methylene blue (EMB) agar."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Microbial Nucleic Acids in Information Storage and Transfer",
+    "type": "Essay",
+    "questionNumber": "3b",
+    "question": "(b) State SIX different stages of viral multiplication. [3 Marks]",
+    "options": [],
+    "modelAnswer": "1. Attachment (adsorption): the virus attaches to specific receptor sites on the host cell.\n2. Penetration: the virus, or its nucleic acid, enters the host cell.\n3. Uncoating: the protein coat (capsid) is removed, releasing the viral nucleic acid.\n4. Replication (biosynthesis): the host's machinery is used to copy the viral nucleic acid and make viral proteins.\n5. Assembly (maturation): new viral particles are put together from the nucleic acid and proteins.\n6. Release: new viruses leave the cell by lysis (bursting) or budding, and go on to infect other cells."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Types and Taxonomic Groupings of Microorganisms",
+    "type": "Essay",
+    "questionNumber": "3c",
+    "question": "(c) Highlight FOUR differences between Mould and Yeast. [2 Marks]",
+    "options": [],
+    "modelAnswer": "Mould | Yeast\n1. Multicellular, filamentous fungus | Unicellular fungus\n2. Body made of hyphae forming a mycelium | No true hyphae (may form pseudohyphae); oval or round cells\n3. Reproduces mainly by spores (e.g. sporangiospores, conidia) | Reproduces mainly by budding (or fission)\n4. Colonies are fuzzy, cottony or powdery | Colonies are smooth, moist and creamy\n5. Example: Rhizopus, Mucor, Aspergillus, Penicillium | Example: Saccharomyces cerevisiae, Candida"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Microbial Ecology",
+    "type": "Essay",
+    "questionNumber": "3d",
+    "question": "(d) Briefly explain the following:\ni. Genetic recombination\nii. Phagocytosis\niii. Herd immunity [3 Marks]",
+    "options": [],
+    "modelAnswer": "i. Genetic recombination: the exchange or combination of genetic material between two organisms to give offspring (or cells) with new combinations of genes. In bacteria it happens by transformation, transduction and conjugation.\n\nii. Phagocytosis: the process by which a cell (e.g. a white blood cell such as a neutrophil or macrophage, or an amoeba) engulfs solid particles or microorganisms by surrounding them with its cell membrane, forming a vacuole in which they are digested.\n\niii. Herd immunity: indirect protection of a population from an infectious disease when a large proportion of its members have become immune (through vaccination or previous infection). This reduces the spread of the disease and protects those who are not immune."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Microorganisms and their Application in Biotechnology",
+    "type": "Essay",
+    "questionNumber": "4a",
+    "question": "4. (a) List FOUR apparatus and state their uses in a Microbiology laboratory. [4 Marks]",
+    "options": [],
+    "modelAnswer": "1. Autoclave: sterilises media and equipment using steam under pressure (121°C, 15 psi, about 15 minutes).\n2. Inoculating loop / wire loop: transfers and streaks microorganisms onto culture media.\n3. Petri dish: holds solid culture media (agar) for growing microorganisms.\n4. Incubator: keeps cultures at a constant temperature for growth (e.g. 37°C).\n5. Microscope: magnifies microorganisms for observation.\n6. Bunsen burner: sterilises the inoculating loop and creates an aseptic area.\n7. Hot-air oven: sterilises glassware by dry heat.\n(Any four.)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Structures, Morphology and Characteristics of Microorganisms",
+    "type": "Essay",
+    "questionNumber": "4b",
+    "question": "(b) With the aid of diagrams, show four morphological shapes of bacteria cells. [2 Marks]",
+    "options": [],
+    "modelAnswer": "Draw and label:\n1. Coccus (spherical/round), e.g. Staphylococcus (clusters), Streptococcus (chains), Diplococcus (pairs).\n2. Bacillus (rod-shaped), e.g. Bacillus, Escherichia coli.\n3. Spirillum (spiral, rigid), e.g. Spirillum; spirochaete (flexible spiral), e.g. Treponema.\n4. Vibrio (comma-shaped), e.g. Vibrio cholerae."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Microbial Ecology",
+    "type": "Essay",
+    "questionNumber": "4c",
+    "question": "(c) Define i. Amensalism ii. Commensalism [2 Marks]",
+    "options": [],
+    "modelAnswer": "i. Amensalism: an association between two organisms in which one is harmed or inhibited while the other is neither harmed nor benefited (0/−). Example: Penicillium produces penicillin, which inhibits the growth of bacteria around it.\n\nii. Commensalism: an association in which one organism (the commensal) benefits while the other (the host) is neither harmed nor benefited (+/0). Example: Escherichia coli living in the human large intestine; the remora fish attached to a shark."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Structures, Morphology and Characteristics of Microorganisms",
+    "type": "Essay",
+    "questionNumber": "4d",
+    "question": "(d) Below is a table of Prokaryotic cell structure and function in microorganism. Copy and complete. [2 Marks]",
+    "dataTable": {
+      "headers": [
+        "Structure",
+        "Function"
+      ],
+      "rows": [
+        [
+          "Gas Vacuoles",
+          ""
+        ],
+        [
+          "Flagella",
+          ""
+        ],
+        [
+          "Fimbrae",
+          ""
+        ],
+        [
+          "Mesosome",
+          ""
+        ]
+      ]
+    },
+    "options": [],
+    "modelAnswer": "Gas vacuoles: provide buoyancy, helping aquatic bacteria (e.g. cyanobacteria) float to positions with enough light and nutrients.\nFlagella: locomotion (movement) of the cell.\nFimbriae: attachment (adhesion) of the cell to surfaces and host cells.\nMesosome: infolding of the plasma membrane thought to be involved in respiration, cell division (DNA separation) and cell wall formation."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Plant Reproduction",
+    "type": "Essay",
+    "questionNumber": "5a",
+    "question": "BIO 003: Botany.\n5. (a) With the aid of a diagram explain the stages involved in the alternation of generation in bryophytes. [5 Marks]",
+    "options": [],
+    "modelAnswer": "In bryophytes (e.g. moss, Funaria), the life cycle alternates between a haploid gametophyte and a diploid sporophyte. The gametophyte is the dominant generation.\n\nStages:\n1. The leafy moss plant is the haploid (n) gametophyte. It bears sex organs: antheridia (male), which produce antherozoids, and archegonia (female), each with one egg.\n2. Fertilisation: in the presence of water (rain or dew), antherozoids swim to the archegonium and fuse with the egg, forming a diploid (2n) zygote.\n3. The zygote develops into the sporophyte (foot, seta and capsule), which grows on and depends on the gametophyte for nourishment.\n4. Meiosis in the capsule produces haploid spores.\n5. The capsule opens (the operculum falls off; the peristome teeth control release) and the spores are dispersed by wind.\n6. A spore germinates into a green, thread-like protonema, which grows buds that develop into new leafy gametophytes, and the cycle repeats.\n\nDiagram: a labelled cycle showing gametophyte (n) → antheridium and archegonium → antherozoid + egg → fertilisation → zygote (2n) → sporophyte (capsule, seta, foot) → meiosis → spores (n) → protonema → gametophyte."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Taxonomy of Lower and Higher Plants",
+    "type": "Essay",
+    "questionNumber": "5b",
+    "question": "(b) Outline the hierarchy of living organism from the highest to the least [3 Marks]",
+    "options": [],
+    "modelAnswer": "From the highest (largest, most inclusive) rank to the least:\nKingdom → Phylum (Division in plants) → Class → Order → Family → Genus → Species.\n(Domain is placed above Kingdom in modern classification.)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Respiration",
+    "type": "Essay",
+    "questionNumber": "5c",
+    "question": "(c) Briefly explain the mechanism of gaseous exchange in plants [2 Marks]",
+    "options": [],
+    "modelAnswer": "Gases (O₂ and CO₂) move in and out of plants by diffusion along concentration gradients, mainly through the stomata in leaves and the lenticels in stems (and the root surface).\n\nStomatal mechanism: in light, guard cells take in potassium ions (K⁺) and photosynthesis produces sugar, so water enters the guard cells by osmosis. They become turgid and bend apart because of their unevenly thickened walls, opening the pore. In darkness, or when water is short, K⁺ leaves the guard cells, water moves out, they become flaccid and the pore closes.\nInside the leaf, gases diffuse through the air spaces of the spongy mesophyll and dissolve in the moist cell surfaces. In daylight CO₂ moves in for photosynthesis and O₂ moves out; at night O₂ moves in and CO₂ moves out for respiration."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "General Characteristics and Diversity of Plants",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "6. (a) Highlight SIX general characteristics of Spermatophytes. [3 Marks]",
+    "options": [],
+    "modelAnswer": "1. They produce seeds (seed-bearing plants).\n2. The sporophyte is the dominant, independent plant body; the gametophyte is greatly reduced.\n3. They have well-developed vascular tissues (xylem and phloem).\n4. The body is differentiated into true roots, stems and leaves.\n5. They are heterosporous (produce microspores/pollen and megaspores).\n6. Fertilisation does not need water: the male gamete is carried by a pollen tube.\n7. They include gymnosperms (naked seeds) and angiosperms (seeds enclosed in fruits).\n(Any six.)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Plant Tissues and Functions",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b) State the distinguishing feature of Collenchyma, Parenchyma, Sclerenchyma and Chlorenchyma [2 Marks]",
+    "options": [],
+    "modelAnswer": "Collenchyma: living cells with walls unevenly thickened with cellulose (and pectin), mainly at the corners; give flexible support to young stems and petioles.\nParenchyma: living, thin-walled, roughly round cells with intercellular spaces; used for storage and packing.\nSclerenchyma: dead cells with thick, lignified walls (fibres and sclereids); give rigid mechanical support.\nChlorenchyma: parenchyma cells containing chloroplasts; carry out photosynthesis."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Transport System in Plants",
+    "type": "Essay",
+    "questionNumber": "6c",
+    "question": "(c) i. List SIX factors that affect the rate of transpiration [3 Marks]\nii. With the aid of equation only, describe photolysis of water. [2 Marks]",
+    "options": [],
+    "modelAnswer": "i. Factors affecting the rate of transpiration:\n1. Temperature\n2. Relative humidity\n3. Wind (air movement)\n4. Light intensity\n5. Availability of soil water\n6. Atmospheric pressure\n7. Leaf surface area, number and position of stomata, and thickness of cuticle\n(Any six.)\n\nii. Photolysis of water (in the light-dependent stage of photosynthesis):\n2H₂O --(light, chlorophyll)--> 4H⁺ + 4e⁻ + O₂\n(also written as 4H₂O → 4H⁺ + 4OH⁻; 4OH⁻ → 2H₂O + O₂ + 4e⁻)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Nervous System",
+    "type": "Essay",
+    "questionNumber": "7a",
+    "question": "BIO 004: Introductory Zoology.\n7. (a) Name and State the functions of THREE types of Neurones. [3 Marks]",
+    "options": [],
+    "modelAnswer": "1. Sensory (afferent) neurone: carries impulses from receptors (sense organs) to the central nervous system.\n2. Motor (efferent) neurone: carries impulses from the central nervous system to effectors (muscles and glands).\n3. Relay (intermediate, association or interneurone): connects sensory and motor neurones within the brain and spinal cord, passing and processing impulses."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Diversity and General Characteristics of Animals",
+    "type": "Essay",
+    "questionNumber": "7b",
+    "question": "(b) Copy and complete the table below with YES or NO for the characteristics of Animal groups (phyla). [5 Marks]",
+    "dataTable": {
+      "headers": [
+        "Phylum",
+        "Diploblastic",
+        "Triploblastic",
+        "Acoelomate",
+        "Coelomate",
+        "Radial Symmetry"
+      ],
+      "rows": [
+        [
+          "Platyhelminthes",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Arthropoda",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "options": [],
+    "modelAnswer": "Phylum | Diploblastic | Triploblastic | Acoelomate | Coelomate | Radial symmetry\nPlatyhelminthes | NO | YES | YES | NO | NO\nArthropoda | NO | YES | NO | YES | NO\n\nNotes: Both phyla have three germ layers (triploblastic) and are bilaterally symmetrical, not radially. Flatworms have no body cavity (acoelomate). Arthropods are coelomates, though their main body cavity is a blood-filled haemocoel."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Physiological Processes",
+    "type": "Essay",
+    "questionNumber": "7c",
+    "question": "(c) Write a short note on open circulatory system. [2 Marks]",
+    "options": [],
+    "modelAnswer": "In an open circulatory system, blood (haemolymph) is not always enclosed in vessels. The heart pumps it through short vessels into open spaces (sinuses) that together form the haemocoel, where it bathes the tissues and organs directly. It then returns to the heart through openings called ostia.\nFeatures: low pressure and slow circulation; no capillaries; the haemolymph mixes with tissue fluid and usually transports nutrients more than oxygen.\nExamples: arthropods (insects, crustaceans) and most molluscs."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Physiological Processes",
+    "type": "Essay",
+    "questionNumber": "8a",
+    "question": "8. (a) Name FOUR types of joints in mammals [2 Marks]",
+    "options": [],
+    "modelAnswer": "1. Ball and socket joint (e.g. shoulder, hip)\n2. Hinge joint (e.g. elbow, knee)\n3. Pivot joint (e.g. between atlas and axis vertebrae)\n4. Gliding joint (e.g. between wrist and ankle bones, vertebrae)\n5. Fixed (immovable) joint (e.g. sutures of the skull)\n6. Saddle joint (e.g. base of the thumb)\n(Any four.)"
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Endocrine System",
+    "type": "Essay",
+    "questionNumber": "8b",
+    "question": "(b) In a tabular form, state the glands that secrete the listed hormones and their functions.\ni. Adrenaline\nii. Oestrogen\niii. Glucagon\niv. Melatonin\nv. Luteinizing hormone [5 Marks]",
+    "options": [],
+    "modelAnswer": "Hormone | Gland | Function\ni. Adrenaline | Adrenal medulla | Prepares the body for 'fight or flight': increases heart rate, blood glucose and breathing rate.\nii. Oestrogen | Ovaries (Graafian follicles) | Develops female secondary sexual characteristics; repairs and thickens the uterine lining.\niii. Glucagon | Alpha cells of the islets of Langerhans (pancreas) | Raises blood glucose by converting glycogen to glucose in the liver.\niv. Melatonin | Pineal gland | Regulates sleep–wake cycles (circadian rhythm).\nv. Luteinizing hormone (LH) | Anterior pituitary gland | Triggers ovulation and formation of the corpus luteum in females; stimulates testosterone production in males."
+  },
+  {
+    "subject": "Biology",
+    "year": 2026,
+    "category": "Endocrine System",
+    "type": "Essay",
+    "questionNumber": "8c",
+    "question": "(c) i. List FOUR symptoms of Polycystic Ovary Syndrome (PCOS). [2 Marks]\nii. With the aid of diagram only, differentiate between haemolysis and crenation. [1 Mark]",
+    "options": [],
+    "modelAnswer": "i. Symptoms of PCOS (any four):\n1. Irregular, infrequent or absent menstrual periods\n2. Excess body and facial hair (hirsutism)\n3. Acne and oily skin\n4. Weight gain or obesity\n5. Difficulty in getting pregnant (infertility)\n6. Thinning hair or male-pattern baldness\n7. Many small cysts on the ovaries (seen on ultrasound)\n8. Darkened skin patches (e.g. on the neck)\n\nii. Diagrams:\n- Haemolysis: a red blood cell placed in a hypotonic solution (e.g. distilled water) takes in water by osmosis, swells and bursts. Draw a normal biconcave cell → a swollen, round cell → a burst cell (ruptured membrane, 'ghost').\n- Crenation: a red blood cell placed in a hypertonic solution (e.g. concentrated salt solution) loses water by osmosis and shrinks, with a wrinkled, spiky (crenated) outline. Draw a normal cell → a shrunken cell with notched edges."
+  }
+]

@@ -575,7 +575,7 @@
     "category": "Coordinate Geometry",
     "type": "Essay",
     "questionNumber": "1b",
-    "question": "(b) (i) Find the centre and radius of the circle x² + y² + 3x - 2y + 2 = 0.\n(ii) If the ends of a diameter of a circle have coordinates (5, 4) and (-3, 6), find the equation of the circle.",
+    "question": "(b) (i) Find the centre and radius of the circle x² + y² + 3x - 2y + 2 = 0.\n(ii) If the ends of a diameter of a circle have coordinates (5, 4) and (-3, 6), find the equation of the circle. [6 marks]",
     "options": [],
     "modelAnswer": "(i) Complete the square:\n(x² + 3x + 9/4) + (y² - 2y + 1) = -2 + 9/4 + 1\n(x + 3/2)² + (y - 1)² = 5/4\n\nCentre = (-3/2, 1)\nRadius = √5/2\n\n(ii) Centre = midpoint = ((5+(-3))/2, (4+6)/2) = (1, 5).\n\nRadius = half the diameter:\nDiameter = √((5-(-3))² + (4-6)²) = √(64+4) = √68 = 2√17\nRadius = √17\n\nEquation: (x-1)² + (y-5)² = 17\nx² + y² - 2x - 10y + 9 = 0."
   },
@@ -595,7 +595,7 @@
     "category": "Inequalities",
     "type": "Essay",
     "questionNumber": "2a",
-    "question": "(a) For what values of x is |x - 1| > 2|x + 3|?",
+    "question": "(a) For what values of x is |x - 1| > 2|x + 3|? [5 marks]",
     "options": [],
     "modelAnswer": "Square both sides (valid since both sides are non-negative):\n(x-1)² > 4(x+3)²\nx² - 2x + 1 > 4x² + 24x + 36\n0 > 3x² + 26x + 35\n3x² + 26x + 35 < 0\n\nSolve 3x² + 26x + 35 = 0:\nx = (-26 ± √(676-420))/6 = (-26 ± 16)/6\nx₁ = -5/3, x₂ = -7\n\nParabola opens upward, expression negative between roots:\n-7 < x < -5/3."
   },

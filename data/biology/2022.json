@@ -1,0 +1,232 @@
+[
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "1a",
+  "question": "(a) Define the following:\n(i) Genes (ii) Alleles (iii) Homozygous organism (iv) Heterozygous organism (v) Dominant allele (vi) Recessive allele (vii) Test cross (viii) Sex-linked genes (ix) Rhesus (x) Albinism. [5 marks]",
+  "options": [],
+  "modelAnswer": "(i) Gene: a segment of DNA on a chromosome that codes for a particular characteristic (protein); the unit of inheritance.\n(ii) Alleles: alternative forms of the same gene, found at the same locus on homologous chromosomes (e.g. T and t for height).\n(iii) Homozygous organism: one with two identical alleles for a trait (TT or tt); it breeds true.\n(iv) Heterozygous organism: one with two different alleles for a trait (Tt).\n(v) Dominant allele: an allele that shows its effect in the phenotype even when only one copy is present (heterozygous).\n(vi) Recessive allele: an allele that shows its effect only when two copies are present (homozygous); it is masked by the dominant allele.\n(vii) Test cross: crossing an organism showing the dominant trait (unknown genotype) with a homozygous recessive organism, to find out whether it is homozygous or heterozygous.\n(viii) Sex-linked genes: genes carried on the sex chromosomes (usually the X chromosome), e.g. genes for colour blindness and haemophilia.\n(ix) Rhesus (Rh) factor: an antigen (D antigen) on the surface of red blood cells; people who have it are Rh-positive and those without it are Rh-negative.\n(x) Albinism: an inherited condition caused by a recessive allele, in which the body cannot make the pigment melanin, so the skin, hair and eyes lack colour."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Biological Methods and Application",
+  "type": "Essay",
+  "questionNumber": "1b",
+  "question": "(b) The following set of data represents the lengths in millimetres of 20 maize fruits harvested and measured by students during a biology practical session. Study the data carefully and use it to answer the following questions.\nLength (mm) of maize fruits:\n100 120 125 140 140 110 100 150 140 130\n135 125 140 120 130 120 130 155 140 150\nArrange the set of data from lowest to highest values. Calculate the (i) mean (ii) median (iii) mode (iv) range. [4 marks]",
+  "options": [],
+  "modelAnswer": "In order (lowest to highest):\n100, 100, 110, 120, 120, 120, 125, 125, 130, 130, 130, 135, 140, 140, 140, 140, 140, 150, 150, 155.\n\n(i) Mean = sum ÷ number = 2600 ÷ 20 = 130 mm.\n(ii) Median: with 20 values, it is the average of the 10th and 11th values = (130 + 130) ÷ 2 = 130 mm.\n(iii) Mode = 140 mm (it occurs 5 times, more than any other value).\n(iv) Range = highest − lowest = 155 − 100 = 55 mm."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Cell Division, Principles of Genetics, Variations and Heredity",
+  "type": "Essay",
+  "questionNumber": "1c",
+  "question": "(c) Define genetic variation. [1 mark]",
+  "options": [],
+  "modelAnswer": "Genetic variation is the difference in the genetic make-up (alleles and genes) among individuals of the same species, which causes differences in their characteristics. It arises from mutation, crossing over and independent assortment during meiosis, and random fertilisation."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Ecology",
+  "type": "Essay",
+  "questionNumber": "2ab",
+  "question": "(a) A recent ecological study in a community put the mass of organisms found as follows: Rats 2000 g/m², Man 600 g/m², Yam 4000 g/m², Locust 3500 g/m². Represent this information using a pyramid of biomass. [4 marks]\n(b) What is the trophic level of each organism? [2 marks]",
+  "options": [],
+  "modelAnswer": "(a) Arrange the organisms by feeding level, producers at the base, with each bar drawn in proportion to its biomass:\n\nTop bar (narrowest): Man – 600 g/m²\nThird bar: Rats – 2000 g/m²\nSecond bar: Locust – 3500 g/m²\nBase (widest): Yam – 4000 g/m²\n\nThe food chain is: Yam → Locust → Rat → Man. The pyramid is upright because biomass decreases at each higher trophic level. Label the axis (biomass in g/m²) and each bar.\n\n(b) Trophic levels:\nYam – first trophic level (producer)\nLocust – second trophic level (primary consumer, herbivore)\nRat – third trophic level (secondary consumer)\nMan – fourth trophic level (tertiary consumer / top consumer)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Ecology",
+  "type": "Essay",
+  "questionNumber": "2c",
+  "question": "(c) It is said that only about 10% of the energy in one trophic level is transferred to the next level in an ecosystem. In a certain ecosystem, the grass contained 6000 kJ worth of energy, with varying quantities in grasshopper, man, lizard and bird. Use the above information to construct a pyramid of energy. [4 marks]",
+  "options": [],
+  "modelAnswer": "Food chain: Grass → Grasshopper → Lizard → Bird → Man.\nOnly about 10% of the energy passes from one level to the next (the rest is lost as heat in respiration, in faeces and in uneaten parts).\n\nGrass (producer): 6000 kJ\nGrasshopper (primary consumer): 10% of 6000 = 600 kJ\nLizard (secondary consumer): 10% of 600 = 60 kJ\nBird (tertiary consumer): 10% of 60 = 6 kJ\nMan (quaternary consumer): 10% of 6 = 0.6 kJ\n\nDraw horizontal bars, widest at the base (grass, 6000 kJ) and narrowing upwards to man (0.6 kJ), each labelled with the organism and its energy. A pyramid of energy is always upright.\n\n(The figure for grass is faint in the source photo; the method is the same whatever the starting value.)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Microorganisms and their Application in Biotechnology",
+  "type": "Essay",
+  "questionNumber": "3a",
+  "question": "(a) Distinguish between natural active immunity and artificial active immunity. [2 marks]",
+  "options": [],
+  "modelAnswer": "Natural active immunity: the body makes its own antibodies after being naturally infected with a disease-causing organism (e.g. after recovering from measles or chickenpox).\n\nArtificial active immunity: the body makes its own antibodies after being deliberately given a vaccine containing dead, weakened or harmless parts of the pathogen (e.g. BCG, polio or measles vaccine).\n\nIn both, the person's own immune system produces antibodies and memory cells, so the protection is long-lasting; the difference is how the antigen enters the body (natural infection vs vaccination)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "3b",
+  "question": "(b) Describe the process of binary fission in prokaryotic cells. [2 marks]",
+  "options": [],
+  "modelAnswer": "Binary fission is asexual reproduction in which one bacterial (prokaryotic) cell divides into two identical daughter cells:\n1. The single circular DNA molecule (chromosome) is copied (replicated), starting at the origin of replication.\n2. The two copies attach to the cell membrane and move apart as the cell grows longer.\n3. The cell membrane pinches inwards and a new cell wall (septum) forms across the middle.\n4. The cell splits into two genetically identical daughter cells.\nUnder good conditions this can happen every 20 minutes or so."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Microbial Ecology",
+  "type": "Essay",
+  "questionNumber": "3c",
+  "question": "(c) Define and provide examples of cases of pandemic and epidemic diseases. [3 marks]",
+  "options": [],
+  "modelAnswer": "Epidemic: a sudden increase in the number of cases of a disease, well above normal, in a particular community, region or country within a short time.\nExamples: cholera outbreaks in Nigeria, Lassa fever outbreaks, the 2014 Ebola outbreak in West Africa, meningitis in northern Nigeria.\n\nPandemic: an epidemic that spreads across several countries or continents and affects a very large number of people worldwide.\nExamples: COVID-19 (2019–2022), the 1918 Spanish influenza, H1N1 swine flu (2009), HIV/AIDS."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "History of the Discovery of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "3d",
+  "question": "(d) Outline the steps of Koch's postulates and state how they can be applied in medical microbiology. [3 marks]",
+  "options": [],
+  "modelAnswer": "Koch's postulates:\n1. The microorganism must be found in all organisms suffering from the disease, but not in healthy ones.\n2. The microorganism must be isolated from the diseased organism and grown in pure culture.\n3. The cultured microorganism should cause the same disease when introduced into a healthy, susceptible organism.\n4. The same microorganism must be re-isolated from the experimentally infected organism and shown to be identical to the original.\n\nApplication in medical microbiology: they are used to prove that a particular microbe causes a particular disease (e.g. Mycobacterium tuberculosis causes tuberculosis), which guides diagnosis, choice of treatment and vaccine development."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Microorganisms and their Application in Biotechnology",
+  "type": "Essay",
+  "questionNumber": "4a",
+  "question": "(a) Using a table, outline THREE differences between primary immune response and secondary immune response.",
+  "options": [],
+  "modelAnswer": "Primary immune response | Secondary immune response\n1. Occurs on first exposure to an antigen | Occurs on later exposure to the same antigen\n2. Slow: takes days to weeks (long lag period) | Fast: begins within hours to a few days\n3. Produces a small amount of antibody | Produces a much larger amount of antibody\n4. Antibody level falls quickly | Antibody level stays high for longer\n5. Mainly IgM antibodies | Mainly IgG antibodies\n6. Produced by naive B and T cells | Produced by memory cells formed in the primary response"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Types and Taxonomic Groupings of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "4b",
+  "question": "(b) List FOUR differences between bacteriophage and bacteria.",
+  "options": [],
+  "modelAnswer": "Bacteriophage | Bacteria\n1. A virus; not a cell (acellular) | A single-celled prokaryotic organism\n2. Made of nucleic acid (DNA or RNA) inside a protein coat (capsid) | Has cytoplasm, ribosomes, cell membrane and cell wall\n3. Can only reproduce inside a host bacterium (obligate parasite) | Can reproduce on its own by binary fission\n4. Much smaller; seen only with an electron microscope | Larger; visible with a light microscope\n5. Has no metabolism of its own | Carries out its own metabolism (respiration, protein synthesis)\n6. Not affected by antibiotics | Many are killed by antibiotics"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Structures, Morphology and Characteristics of Microorganisms",
+  "type": "Essay",
+  "questionNumber": "4c",
+  "question": "(c) Copy and complete the table below on the nutritional types of microorganisms, showing the energy source, electron (or carbon) source and an example of each: photoautotrophs, photoheterotrophs, chemoautotrophs, chemoheterotrophs.",
+  "options": [],
+  "modelAnswer": "Nutritional type | Energy source | Carbon/electron source | Example\nPhotoautotrophs | Light | CO₂ (electrons from water or H₂S) | Cyanobacteria, green and purple sulphur bacteria, algae\nPhotoheterotrophs | Light | Organic compounds | Purple and green non-sulphur bacteria (e.g. Rhodospirillum)\nChemoautotrophs (chemolithotrophs) | Oxidation of inorganic chemicals (NH₃, NO₂⁻, H₂S, Fe²⁺) | CO₂ | Nitrosomonas, Nitrobacter, sulphur bacteria\nChemoheterotrophs | Oxidation of organic compounds | Organic compounds | Most bacteria (e.g. E. coli), fungi, protozoa\n\n(The rows of the table are cut off in the source photo; these are the four standard nutritional types.)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Plant Tissues and Functions",
+  "type": "Essay",
+  "questionNumber": "5c",
+  "question": "(c) State the function of each of the following plant tissues: xylem, phloem, sclerenchyma, chlorenchyma.",
+  "options": [],
+  "modelAnswer": "Xylem: conducts water and dissolved mineral salts from the roots to the leaves; its lignified vessels also give mechanical support.\nPhloem: transports manufactured food (mainly sucrose) from the leaves to other parts of the plant (translocation).\nSclerenchyma: gives mechanical strength and support to mature parts of the plant (thick, lignified walls, e.g. fibres and sclereids).\nChlorenchyma: carries out photosynthesis; it is parenchyma containing many chloroplasts (e.g. the mesophyll of leaves)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Plant Reproduction",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "(a) Define fertilization.",
+  "options": [],
+  "modelAnswer": "Fertilisation is the fusion of a male gamete (nucleus) with a female gamete (egg) to form a diploid zygote. In flowering plants it takes place in the ovule inside the ovary."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Plant Reproduction",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) Differentiate between seeds and fruits of plants in a tabular form.",
+  "options": [],
+  "modelAnswer": "Seed | Fruit\n1. Develops from the fertilised ovule | Develops from the ovary (after fertilisation)\n2. Has one scar (hilum) | Has two scars: one from the style and one from the stalk\n3. Covered by a seed coat (testa) | Covered by the fruit wall (pericarp)\n4. Contains an embryo and food store (cotyledons or endosperm) | Contains one or more seeds\n5. Attached to the fruit wall by a funicle | Attached to the plant by a stalk (pedicel)\n6. Its function is to grow into a new plant | Its functions are to protect the seeds and help disperse them"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Plant Reproduction",
+  "type": "Essay",
+  "questionNumber": "6c",
+  "question": "(c) Describe the process of fertilization in plants.",
+  "options": [],
+  "modelAnswer": "1. Pollination: a pollen grain lands on a ripe, receptive stigma of the same species.\n2. The stigma secretes a sugary fluid; the pollen grain absorbs it and germinates.\n3. A pollen tube grows out, through the style, towards the ovary, digesting its way with enzymes. The tube nucleus leads at the tip.\n4. The generative nucleus divides by mitosis to form two male nuclei, which move down the tube.\n5. The tube enters the ovule through the micropyle and bursts, releasing the two male nuclei into the embryo sac. The tube nucleus degenerates.\n6. Double fertilisation: one male nucleus fuses with the egg cell to form a diploid zygote (which grows into the embryo); the other fuses with the two polar nuclei (or the secondary nucleus) to form a triploid endosperm nucleus (which becomes the food store).\n7. After fertilisation, the ovule becomes the seed, the integuments become the testa, and the ovary becomes the fruit."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Invertebrates",
+  "type": "Essay",
+  "questionNumber": "7a",
+  "question": "(a) Give SIX characteristics of the sub-kingdom protozoa.",
+  "options": [],
+  "modelAnswer": "1. They are single-celled (unicellular) eukaryotic organisms.\n2. They have a true nucleus surrounded by a nuclear membrane (some, like ciliates, have two: a macronucleus and a micronucleus).\n3. Most move using pseudopodia, flagella or cilia (some, like Plasmodium, have no locomotory organs).\n4. They are heterotrophic: they feed by ingesting food (holozoic), absorbing it (saprozoic) or as parasites; a few (e.g. Euglena) can photosynthesise.\n5. Food is digested in food vacuoles; freshwater forms have a contractile vacuole for osmoregulation.\n6. They reproduce asexually by binary or multiple fission; some also reproduce sexually by conjugation or syngamy.\n7. They live in water, damp soil or inside other organisms; many form cysts to survive harsh conditions.\n8. Their cytoplasm is often divided into outer ectoplasm and inner endoplasm."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Systematics (Taxonomy) of Animals",
+  "type": "Essay",
+  "questionNumber": "7b",
+  "question": "(b) Complete the table below by showing ONE example of each class of protozoa: free-living and parasitic forms.\nGroups: Sarcodina; Mastigophora (Flagellates); Ciliophora (Ciliates); Apicomplexa (Sporozoans).",
+  "options": [],
+  "modelAnswer": "Group | Free-living example | Parasitic form\nSarcodina | Amoeba proteus | Entamoeba histolytica (amoebic dysentery)\nMastigophora (Flagellates) | Euglena viridis (or Chlamydomonas) | Trypanosoma gambiense (sleeping sickness); Giardia lamblia\nCiliophora (Ciliates) | Paramecium caudatum (or Vorticella) | Balantidium coli\nApicomplexa (Sporozoans) | None: all are parasitic | Plasmodium falciparum (malaria); Toxoplasma gondii"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Invertebrates",
+  "type": "Essay",
+  "questionNumber": "7c",
+  "question": "(c) Differentiate between Paramecium and Amoeba.",
+  "options": [],
+  "modelAnswer": "Paramecium | Amoeba\n1. Fixed, slipper-shaped body | No fixed shape; constantly changes shape\n2. Covered by a firm pellicle | Covered by a thin, flexible plasma membrane\n3. Moves by cilia | Moves by pseudopodia\n4. Has a definite mouth (oral groove, cytostome) and gullet | No fixed mouth; food is taken in anywhere by engulfing (phagocytosis)\n5. Has two nuclei: macronucleus and micronucleus | Has one nucleus\n6. Has two contractile vacuoles at fixed positions | Has one contractile vacuole, with no fixed position\n7. Has a fixed anal pore (cytopyge) | Undigested food passes out anywhere\n8. Reproduces by transverse binary fission and conjugation | Reproduces by binary fission (and multiple fission in cysts)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8a",
+  "question": "(a) List FOUR reasons why transport is necessary in animals.",
+  "options": [],
+  "modelAnswer": "1. Large, multicellular animals have a small surface area to volume ratio, so diffusion alone is too slow to supply inner cells.\n2. To carry oxygen from the respiratory surface to all cells, and carbon dioxide back.\n3. To carry digested food (nutrients) from the gut to the tissues.\n4. To remove waste products such as urea from the tissues to the excretory organs.\n5. To distribute hormones from endocrine glands to their target organs.\n6. To distribute heat evenly and help regulate body temperature.\n7. To carry antibodies and white blood cells around the body for defence."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8b",
+  "question": "(b) Itemize SIX functions of blood.",
+  "options": [],
+  "modelAnswer": "1. Transports oxygen from the lungs to the tissues (as oxyhaemoglobin in red blood cells).\n2. Transports carbon dioxide from the tissues to the lungs.\n3. Transports digested food (glucose, amino acids, fatty acids) from the gut to the cells.\n4. Transports waste products, e.g. urea from the liver to the kidneys.\n5. Transports hormones from endocrine glands to target organs.\n6. Defends the body against disease: white blood cells engulf pathogens (phagocytosis) and make antibodies.\n7. Clots at wounds (platelets and fibrinogen) to stop bleeding and keep germs out.\n8. Distributes heat and helps regulate body temperature.\n9. Maintains water balance and pH (buffering) of body fluids."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8c",
+  "question": "(c) Differentiate between arteries and veins.",
+  "options": [],
+  "modelAnswer": "Arteries | Veins\n1. Carry blood away from the heart | Carry blood towards the heart\n2. Carry oxygenated blood (except the pulmonary artery) | Carry deoxygenated blood (except the pulmonary vein)\n3. Thick, muscular and elastic walls | Thinner walls with less muscle and elastic tissue\n4. Narrow lumen | Wide lumen\n5. No valves (except at the base of the aorta and pulmonary artery) | Have valves to prevent backflow\n6. Blood flows under high pressure, in pulses | Blood flows under low pressure, smoothly\n7. Usually deep in the body | Often near the surface"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "category": "Physiological Processes",
+  "type": "Essay",
+  "questionNumber": "8d",
+  "question": "(d) List FOUR functions of the skeleton.",
+  "options": [],
+  "modelAnswer": "1. Support: gives the body its shape and framework, and holds up soft tissues.\n2. Protection: protects delicate organs (skull – brain; rib cage – heart and lungs; vertebral column – spinal cord).\n3. Movement: provides points of attachment for muscles, and bones act as levers at joints.\n4. Production of blood cells: red bone marrow makes red blood cells, white blood cells and platelets.\n5. Storage of minerals such as calcium and phosphate.\n6. Hearing: the ear ossicles transmit sound vibrations."
+ }
+]

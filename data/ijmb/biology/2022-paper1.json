@@ -1,0 +1,90 @@
+[
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Biological Methods and Application",
+  "type": "Essay",
+  "questionNumber": "1a",
+  "question": "(a) Citing relevant examples, write explanatory notes on the following terms: (i) Continuous variables (ii) Histogram (iii) Variance (iv) Data.",
+  "options": [],
+  "modelAnswer": "(i) Continuous variables: variables that can take any value within a range, including fractions and decimals, because they are measured rather than counted, e.g. height, weight, length of leaves, temperature, blood pressure. (Contrast with discrete variables such as number of seeds.)\n\n(ii) Histogram: a graph of a frequency distribution of continuous data, made of adjacent rectangles (bars) with no gaps; the width of each bar is the class interval and the area/height is proportional to the frequency, e.g. a histogram of the heights of 50 students in classes 150–154 cm, 155–159 cm, etc.\n\n(iii) Variance: a measure of dispersion showing how spread out the values are about the mean; it is the mean of the squared deviations from the mean: σ² = Σ(x − x̄)²/n (or n − 1 for a sample). E.g. for 2, 4, 6: mean = 4, variance = (4 + 0 + 4)/3 = 2.67. Its square root is the standard deviation.\n\n(iv) Data: facts, figures or observations collected in an investigation for analysis, e.g. the number of COVID-19 cases recorded per month, or the lengths of maize cobs. Data may be qualitative (descriptive, e.g. flower colour) or quantitative (numerical), and primary or secondary."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Biological Methods and Application",
+  "type": "Essay",
+  "questionNumber": "1b",
+  "question": "(b) The following data represents the number of Covid-19 positive cases from ten (10) towns in Nigeria (January, February, March, April, May):\nAbuja: 07, 08, 10, 07, 04\nSokoto: 08, 08, 08, 06, 03\nNnewi: 06, 09, 11, 05, 05\nMubi: 07, 07, 07, 06, 03\nEkpoma: 06, 07, 09, 05, 05\nBabura: 08, 09, 09, 06, 02\nJibia: 07, 07, 10, 07, 03\nIlela: 06, 08, 08, 06, 04\nOtuoke: 07, 09, 07, 05, 03\nZuba: 08, 08, 11, 05, 04\n(i) Calculate the percentage change in the number of positive cases recorded in each town from data obtained in the months of January and May.\n(ii) State the method of sampling used if samples were collected only from persons showing symptoms of Covid-19.\n(iii) What town(s) had the highest percentage change in the two months considered in b(i) above?\n(iv) What town(s) had the lowest rate of change in the two months considered in b(i) above?",
+  "options": [],
+  "modelAnswer": "(i) Percentage change = (May − January)/January × 100%.\nAbuja: (4 − 7)/7 × 100 = −42.9%\nSokoto: (3 − 8)/8 × 100 = −62.5%\nNnewi: (5 − 6)/6 × 100 = −16.7%\nMubi: (3 − 7)/7 × 100 = −57.1%\nEkpoma: (5 − 6)/6 × 100 = −16.7%\nBabura: (2 − 8)/8 × 100 = −75.0%\nJibia: (3 − 7)/7 × 100 = −57.1%\nIlela: (4 − 6)/6 × 100 = −33.3%\nOtuoke: (3 − 7)/7 × 100 = −57.1%\nZuba: (4 − 8)/8 × 100 = −50.0%\nAll towns recorded a decrease.\n\n(ii) Purposive (judgemental) sampling: a non-random method in which only individuals with particular characteristics (here, symptoms) are deliberately chosen.\n\n(iii) Babura had the highest percentage change (a 75% decrease).\n\n(iv) Nnewi and Ekpoma had the lowest rate of change (16.7% decrease each)."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Taxonomy of Lower and Higher Plants",
+  "type": "Essay",
+  "questionNumber": "1c",
+  "question": "(c) Answer the following questions by providing the most appropriate response:\n(i) Plants with seeds borne on exposed surfaces are called ____\n(ii) The male gametophyte in seed plants is called ____\n(iii) The pattern of arrangement of ovules in a flower is called ____\n(iv) ____ refers to the type of reproduction in algae in which the male and female gametes are morphologically identical.\n(v) The spores produced after sexual reproduction in fungi are called ____\n(vi) Spherical bacterial cells are called ____\n(vii) The structure responsible for the absorption of water and nutrients in vascular plants is called ____\n(viii) Leaves in the pteridophyta are called ____\n(ix) Organisms with membrane-bound organelles in their cells are referred to as ____\n(x) The mode of nutrition in fungi is generally termed ____",
+  "options": [],
+  "modelAnswer": "(i) Gymnosperms\n(ii) Pollen grain\n(iii) Placentation\n(iv) Isogamy\n(v) Sexual spores, e.g. zygospores (Zygomycota), ascospores (Ascomycota) or basidiospores (Basidiomycota)\n(vi) Cocci (singular: coccus)\n(vii) The root (root hairs)\n(viii) Fronds (megaphylls)\n(ix) Eukaryotes\n(x) Heterotrophic, by absorption: saprophytic (and in some, parasitic or symbiotic)"
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Economic and Ecological Importance of Plants",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "Write concise notes on the economic importance of fungi. [20 marks]",
+  "options": [],
+  "modelAnswer": "Beneficial:\n1. Food: mushrooms (e.g. Agaricus, Pleurotus) are eaten; yeast is used in baking bread.\n2. Fermentation: yeast (Saccharomyces) produces alcohol in brewing beer, palm wine and wine.\n3. Medicine: antibiotics such as penicillin (Penicillium notatum) and griseofulvin; ergot alkaloids; cyclosporin (immunosuppressant).\n4. Decomposition: saprophytic fungi break down dead organic matter, recycling nutrients and forming humus.\n5. Industry: production of organic acids (citric acid by Aspergillus niger), enzymes and vitamins; cheese ripening (Penicillium roquefortii).\n6. Mycorrhizae: symbiosis with plant roots improves water and mineral uptake.\n7. Research: Neurospora and yeast are used in genetic research.\n8. Biological control of pests (e.g. Beauveria against insects).\n\nHarmful:\n1. Plant diseases: rusts, smuts, blights, wilts and black pod of cocoa, reducing crop yields.\n2. Human diseases: ringworm, athlete's foot, thrush (Candida), aspergillosis.\n3. Animal diseases.\n4. Food spoilage: moulds spoil bread, fruits and stored grains; some produce toxins (aflatoxins from Aspergillus flavus).\n5. Poisonous mushrooms (e.g. Amanita).\n6. Destruction of wood, leather, textiles and paper."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Nutrition in Plants",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "Give a brief explanation of the following terms: (i) chemosynthesis (ii) respiration (iii) plasmolysis (iv) fermentation. [20 marks]",
+  "options": [],
+  "modelAnswer": "(i) Chemosynthesis: the manufacture of organic food (carbohydrates) from carbon dioxide and water using energy released by the oxidation of inorganic substances (e.g. ammonia, nitrites, hydrogen sulphide, iron), instead of light. It is carried out by chemosynthetic bacteria such as Nitrosomonas and Nitrobacter.\n\n(ii) Respiration: the oxidation (breakdown) of food substances, mainly glucose, in living cells to release energy stored as ATP. Aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.\n\n(iii) Plasmolysis: the shrinking of the cytoplasm and withdrawal of the cell membrane from the cell wall when a plant cell loses water by osmosis after being placed in a hypertonic solution (more concentrated than the cell sap). Prolonged plasmolysis can kill the cell.\n\n(iv) Fermentation: anaerobic respiration in which glucose is broken down without oxygen by micro-organisms such as yeast, producing ethanol (alcohol), carbon dioxide and a little energy: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energy. Some bacteria produce lactic acid instead."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Microorganisms and their Application in Biotechnology",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "(a) Discuss the different methods of control of bacterial activity in food.\n(b) Write explanatory notes on integrated pest management. [20 marks]",
+  "options": [],
+  "modelAnswer": "(a) Methods of controlling bacterial activity in food (food preservation):\n1. High temperature: cooking, boiling, pasteurisation (milk heated to 72 °C for 15 s) and sterilisation/canning kill bacteria.\n2. Low temperature: refrigeration (slows growth) and freezing (stops growth).\n3. Drying (dehydration): removing water, e.g. sun-drying fish, grains, meat (kilishi).\n4. Salting and sugaring: high salt or sugar concentration draws water out of bacteria by osmosis (salted fish, jam).\n5. Smoking: dries food and adds antimicrobial chemicals.\n6. Chemical preservatives: sodium benzoate, sulphur dioxide, vinegar (pickling, low pH).\n7. Irradiation: exposing food to gamma rays or UV light.\n8. Canning/vacuum packing: excludes air and contaminants.\n9. Fermentation: lactic acid lowers pH (yoghurt, ogi).\n10. Good hygiene: clean handling and storage.\n\n(b) Integrated pest management (IPM) is an ecological approach to controlling pests that combines several compatible methods to keep pest populations below the level that causes economic damage, while minimising harm to people, beneficial organisms and the environment. Components:\n1. Cultural control: crop rotation, mixed cropping, early planting, resistant varieties, field sanitation.\n2. Biological control: using natural enemies (predators, parasites, pathogens), e.g. ladybirds against aphids.\n3. Mechanical/physical control: hand-picking, traps, barriers.\n4. Chemical control: selective pesticides used only when necessary, at the right dose and time.\n5. Monitoring: regular inspection of fields to decide when action is needed.\n6. Legislative control: quarantine laws.\nAdvantages: reduces pesticide resistance and pollution, protects beneficial insects, is cheaper and more sustainable."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Ecology",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Write an essay on environmental pollution. [20 marks]",
+  "options": [],
+  "modelAnswer": "Environmental pollution is the introduction of harmful substances or energy (pollutants) into the environment in amounts that damage living organisms, human health and property.\n\nTypes, causes and effects:\n1. Air pollution: caused by smoke and gases (CO, SO₂, NOₓ) from vehicles, factories, generators, bush burning and gas flaring. Effects: respiratory diseases, acid rain, smog, ozone depletion (CFCs) and global warming (CO₂).\n2. Water pollution: caused by sewage, industrial effluents, oil spills (Niger Delta), fertilisers and pesticides. Effects: water-borne diseases (cholera, typhoid), death of aquatic life, eutrophication (algal blooms that use up oxygen).\n3. Land (soil) pollution: caused by refuse dumping, plastics, chemicals, mining wastes and oil spills. Effects: loss of soil fertility, breeding of disease vectors, unsightly environment.\n4. Noise pollution: from generators, vehicles, industries and loudspeakers. Effects: hearing loss, stress, headaches.\n5. Radioactive/thermal pollution: from nuclear wastes and hot water discharge.\n\nControl measures:\n1. Proper waste management: recycling, safe disposal, sanitary landfills.\n2. Treatment of sewage and industrial effluents before discharge.\n3. Reduction of gas flaring and use of cleaner fuels and renewable energy.\n4. Enforcement of environmental laws (e.g. by NESREA).\n5. Afforestation and avoiding bush burning.\n6. Controlled use of fertilisers and pesticides.\n7. Public education and awareness.\n8. Regular vehicle maintenance and emission control."
+ },
+ {
+  "subject": "Biology",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "General Characteristics and Diversity of Plants",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "(a) Outline the general characteristics of the bryophytes.\n(b) What are the differences between the gymnosperms and angiosperms? [20 marks]",
+  "options": [],
+  "modelAnswer": "(a) Characteristics of bryophytes (mosses and liverworts):\n1. Small, simple land plants, usually found in damp, shady places.\n2. The gametophyte (haploid) is the dominant, independent generation; the sporophyte is dependent on it.\n3. They have no true roots, stems or leaves; they are anchored by rhizoids.\n4. No vascular (conducting) tissues: no xylem or phloem.\n5. They need water for fertilisation: the male gametes (antherozoids) swim to the egg.\n6. Sex organs are antheridia (male) and archegonia (female).\n7. Show alternation of generations.\n8. Reproduce by spores formed in a capsule; asexually by gemmae and fragmentation.\n9. Contain chlorophyll and are autotrophic.\n\n(b) Gymnosperms | Angiosperms\n1. Seeds are naked (not enclosed in an ovary) | Seeds are enclosed in an ovary/fruit\n2. Bear cones (strobili) | Bear flowers\n3. No fruits | Form fruits\n4. Xylem has tracheids only (no vessels) | Xylem has vessels\n5. No companion cells in phloem | Phloem has companion cells\n6. Single fertilisation; endosperm is haploid | Double fertilisation; endosperm is triploid\n7. Mostly wind-pollinated | Pollinated by wind, insects, birds, etc.\n8. Mostly woody trees and shrubs | Herbs, shrubs and trees\n9. Examples: pine, cycads, Gnetum | Examples: mango, maize, hibiscus"
+ }
+]

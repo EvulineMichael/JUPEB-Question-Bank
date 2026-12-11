@@ -794,7 +794,7 @@
     "category": "Introduction to Economics",
     "type": "Essay",
     "questionNumber": "1a",
-    "question": "(a) With the use of examples, distinguish between positive economics and normative economics",
+    "question": "(a) With the use of examples, distinguish between positive economics and normative economics [7 marks]",
     "options": [],
     "modelAnswer": "Positive Economics deals with facts, empirical evidence, and 'what is' — objective and testable statements. Example: 'Inflation in Nigeria is 15%'. Normative Economics deals with value judgments and 'what ought to be' — subjective and prescriptive statements. Example: 'The government should reduce inflation'."
 },
@@ -804,7 +804,7 @@
     "category": "Market Structure",
     "type": "Essay",
     "questionNumber": "1b",
-    "question": "(b) In a perfectly competitive market, Marginal Revenue (MR) = 4q + 6 and Marginal Cost (MC) = 5q - 12\n(i) Calculate the value of q (the profit maximizing quantity)\n(ii) Calculate the price at which the firm will sell its product",
+    "question": "(b) In a perfectly competitive market, Marginal Revenue (MR) = 4q + 6 and Marginal Cost (MC) = 5q - 12\n(i) Calculate the value of q (the profit maximizing quantity)\n(ii) Calculate the price at which the firm will sell its product [8 marks]",
     "options": [],
     "modelAnswer": "(i) Profit maximization: MR = MC. 4q + 6 = 5q - 12 → -q = -18 → q = 18.\n(ii) In perfect competition, P = MR = 4(18) + 6 = 78."
 },
@@ -814,7 +814,7 @@
     "category": "Government Intervention",
     "type": "Essay",
     "questionNumber": "2",
-    "question": "(a) A variety of reasons have been advanced for government intervention in the economy. In this context, what is government intervention?\n(b) List and explain FIVE reasons why government intervenes in Nigerian economy.",
+    "question": "(a) A variety of reasons have been advanced for government intervention in the economy. In this context, what is government intervention?\n(b) List and explain FIVE reasons why government intervenes in Nigerian economy. [15 marks]",
     "options": [],
     "modelAnswer": "(a) Government Intervention:\nGovernment intervention refers to the actions taken by the government to influence or regulate economic activities, including markets, prices, production, and distribution of goods and services. It involves policies, laws, regulations, and direct participation in the economy to achieve social and economic goals.\n\n(b) Five reasons why government intervenes in the Nigerian economy:\n1. Correcting Market Failures: Markets may fail to allocate resources efficiently due to externalities, public goods, or information asymmetry. Government intervenes to correct these failures by regulating pollution, providing public goods, and enforcing contracts.\n2. Redistribution of Income: Nigeria has high income inequality. Government intervenes through taxation (progressive taxes) and transfer payments (welfare, subsidies) to redistribute income and reduce poverty.\n3. Stabilizing the Economy: Government uses fiscal and monetary policies to stabilize economic fluctuations (inflation, recession, unemployment). For example, Nigeria uses monetary policy (CBN) to control inflation and fiscal policy to stimulate growth during recessions.\n4. Promoting Economic Growth and Development: Government invests in infrastructure (roads, power, education, healthcare) and provides incentives for investment to foster economic growth and development.\n5. Regulating Monopolies and Anti-Competitive Practices: Government regulates monopolies and cartels to prevent exploitation of consumers, promote competition, and protect consumer welfare. For example, the Federal Competition and Consumer Protection Commission (FCCPC) regulates unfair trade practices."
   },
@@ -824,7 +824,7 @@
     "category": "Money and Banking",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "(a) With examples, distinguish between fiat money and commodity money\n(b) List and explain FIVE functions of Development Banks",
+    "question": "(a) With examples, distinguish between fiat money and commodity money\n(b) List and explain FIVE functions of Development Banks [15 marks]",
     "options": [],
     "modelAnswer": "(a) Fiat Money vs Commodity Money:\nFiat money is currency declared by a government to be legal tender, but it has no intrinsic value — its value comes from government decree and public trust. Examples: Nigerian naira, US dollar, British pound.\n\nCommodity money is money whose value comes from the commodity from which it is made — it has intrinsic value and can be used for other purposes. Examples: gold, silver, salt, cattle, cowries, cocoa.\n\n(b) Five functions of Development Banks:\n1. Provide Long-Term Finance for Development Projects: Development banks provide long-term loans for infrastructure, industrialization, agriculture, and other developmental projects that commercial banks may consider too risky or long-term.\n2. Promote Industrialization: They support the establishment and growth of industries, especially in strategic sectors (manufacturing, energy, technology), by providing finance, technical assistance, and advisory services.\n3. Support Small and Medium Enterprises (SMEs): Development banks provide credit, training, and mentorship to SMEs, which are crucial for job creation and economic growth.\n4. Mobilize Savings and Capital: They mobilize savings from the public and international sources to channel into productive investments, promoting capital formation.\n5. Provide Technical Assistance: Development banks offer technical expertise, feasibility studies, project appraisal, and managerial support to ensure the success of financed projects."
   },
@@ -864,7 +864,7 @@
     "category": "Measurement and Application in Macroeconomics",
     "type": "Essay",
     "questionNumber": "7a",
-    "question": "(a) Explain any THREE determinants of aggregate expenditure.",
+    "question": "(a) Explain any THREE determinants of aggregate expenditure. [6 marks]",
     "options": [],
     "modelAnswer": "1. Disposable Income: Consumption is directly determined by disposable income. 2. Interest Rates: Investment is inversely related to interest rates. 3. Government Spending: Government expenditure directly adds to aggregate expenditure."
 },
@@ -874,7 +874,7 @@
     "category": "Applied Issues in Labour Economics",
     "type": "Essay",
     "questionNumber": "7b",
-    "question": "(b) Explain THREE reasons for wage differentials in most organizations",
+    "question": "(b) Explain THREE reasons for wage differentials in most organizations [3 marks]",
     "options": [],
     "modelAnswer": "1. Education and Skills: Workers with higher education and specialized skills command higher wages. 2. Experience and Seniority: More experienced workers earn higher wages. 3. Occupational and Industry Differences: Wages vary across occupations based on demand, risk, and unionization."
 },
@@ -884,7 +884,7 @@
     "category": "Applied Issues in Labour Economics",
     "type": "Essay",
     "questionNumber": "7c",
-    "question": "(c) List and explain any THREE causes of unemployment",
+    "question": "(c) List and explain any THREE causes of unemployment [6 marks]",
     "options": [],
     "modelAnswer": "1. Structural Unemployment: Caused by changes in economic structure making skills obsolete. 2. Cyclical Unemployment: Caused by recessions and falling aggregate demand. 3. Frictional Unemployment: Temporary unemployment during job search and transitions."
 },

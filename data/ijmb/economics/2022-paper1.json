@@ -1,0 +1,68 @@
+[
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "The Price System",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "Given the following demand and supply equations:\nQd = 500 − 2P\nQs = P − 40\n(a) Find the equilibrium price and quantity demanded and supplied.\n(b) From your answer in (a), draw the demand and supply curves and label them correctly.\n(c) From your equilibrium price, if the price is reduced by ₦30.00, what will be the new quantity supplied and demanded? Show your working and interpret your results.",
+  "options": [],
+  "modelAnswer": "(a) At equilibrium Qd = Qs:\n500 − 2P = P − 40\n540 = 3P\nP = ₦180.\nQ = 500 − 2(180) = 140 (check: Qs = 180 − 40 = 140).\nEquilibrium price = ₦180; equilibrium quantity = 140 units.\n\n(b) Plot price on the vertical axis and quantity on the horizontal axis.\nDemand curve (downward sloping): e.g. P = 0, Qd = 500; P = 100, Qd = 300; P = 250, Qd = 0.\nSupply curve (upward sloping): starts at P = 40 (Qs = 0); P = 100, Qs = 60; P = 200, Qs = 160.\nThe curves cross at E (Q = 140, P = ₦180). Label the axes, the curves D and S, and the equilibrium point E.\n\n(c) New price = 180 − 30 = ₦150.\nQd = 500 − 2(150) = 200 units.\nQs = 150 − 40 = 110 units.\nThere is excess demand (a shortage) of 200 − 110 = 90 units. At the lower price consumers want to buy more but producers are willing to supply less. If the price is free to move, the shortage pushes the price back up towards ₦180; if the lower price is fixed by government (a maximum price), shortages, queues, rationing and black markets may result."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Basic Economic Principles",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "(a) What is meant by division of labour in economics?\n(b) What are the advantages and disadvantages of division of labour?",
+  "options": [],
+  "modelAnswer": "(a) Division of labour is the breaking down of a production process into separate parts or stages, with each worker (or group) specialising in one part of the process, e.g. in a shirt factory, one person cuts, another sews, another attaches buttons.\n\n(b) Advantages:\n1. Increased output and productivity.\n2. Workers become more skilful through repetition.\n3. Saves time: no time is lost moving from one task to another.\n4. Encourages the use of machinery and invention.\n5. Workers can be placed according to their abilities.\n6. Lower cost per unit, so goods are cheaper.\n7. Shorter training periods.\n\nDisadvantages:\n1. Monotony and boredom from repeating the same task, reducing job satisfaction.\n2. Loss of craftsmanship and creativity.\n3. Interdependence: a breakdown or strike in one stage stops the whole process.\n4. Risk of unemployment if the worker's single skill becomes unnecessary (e.g. due to machines).\n5. Standardised products, with less variety.\n6. Workers have no sense of pride in the finished product.\n7. Limited by the size of the market."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Market Structure",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "Compare and contrast monopolistic competition and monopoly.",
+  "options": [],
+  "modelAnswer": "Similarities:\n1. Both firms face a downward-sloping demand curve, so they are price makers to some extent.\n2. For both, average revenue (AR) is greater than marginal revenue (MR).\n3. Both maximise profit where MC = MR.\n4. Both produce at less than the optimum (minimum average cost) output, so there is excess capacity.\n5. In both, price is higher than marginal cost.\n\nDifferences:\nMonopolistic competition | Monopoly\n1. Many sellers | A single seller\n2. Products are differentiated (close but not perfect substitutes, e.g. brands of soap) | No close substitutes\n3. Free entry and exit | Strong barriers to entry\n4. Demand curve is relatively elastic | Demand curve is relatively inelastic (it is the industry demand curve)\n5. Only normal profit in the long run, because new firms enter | Can earn abnormal (supernormal) profit in the long run\n6. Heavy use of advertising and branding (non-price competition) | Less need to advertise\n7. Little control over price | Considerable control over price; may practise price discrimination"
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Market Structure",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "(a) Define the concept of an oligopoly market.\n(b) Enumerate and explain the characteristics of oligopolistic industries.",
+  "options": [],
+  "modelAnswer": "(a) Oligopoly is a market structure in which a few large firms dominate the supply of a product, so that the actions of each firm (on price, output or advertising) affect the others. Examples: telecommunications (MTN, Airtel, Glo, 9mobile), cement and petroleum marketing in Nigeria. Duopoly is an oligopoly of two firms.\n\n(b) Characteristics:\n1. Few sellers, each with a large market share.\n2. Interdependence: each firm must consider rivals' likely reactions before changing price or output.\n3. Homogeneous (pure oligopoly, e.g. cement) or differentiated (e.g. cars) products.\n4. Barriers to entry: large capital requirements, economies of scale, patents, brand loyalty.\n5. Price rigidity: prices tend to be stable (kinked demand curve), because a price cut is matched by rivals while a price rise is not.\n6. Non-price competition: heavy advertising, branding, promotions and after-sales service.\n7. Possibility of collusion: firms may form cartels or agree on prices (e.g. OPEC), or follow a price leader.\n8. Indeterminate demand curve, because it depends on rivals' reactions."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Theory of the Firm",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Enumerate the measures that can be taken in promoting women entrepreneurship.",
+  "options": [],
+  "modelAnswer": "1. Easy access to finance: special loan schemes, grants and micro-credit for women at low interest, with fewer collateral demands.\n2. Education and skills training: entrepreneurship, vocational, technical and financial literacy programmes for women.\n3. Business development services: mentoring, advisory services and incubation centres.\n4. Removal of cultural and legal barriers: laws and enlightenment against discrimination in inheritance, land ownership and access to property.\n5. Access to land and other productive resources.\n6. Access to markets: trade fairs, cooperatives, government procurement quotas for women-owned businesses.\n7. Formation and support of women's cooperatives and associations.\n8. Provision of infrastructure (power, roads, ICT) and affordable childcare facilities.\n9. Tax incentives and simplified business registration.\n10. Access to information and technology (ICT training, e-commerce).\n11. Recognising and rewarding successful women entrepreneurs as role models."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "paper": "Paper I",
+  "category": "Theory of the Firm",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "Enumerate the importance of the theory of production.",
+  "options": [],
+  "modelAnswer": "The theory of production studies the relationship between inputs (factors of production) and output.\n\nImportance:\n1. Helps firms choose the least-cost combination of factors of production.\n2. Explains how output changes when one factor is varied (law of diminishing returns) and when all factors are varied (returns to scale).\n3. Forms the basis of cost theory: the behaviour of costs (MC, AC) follows from productivity.\n4. Helps firms decide the optimum size (scale) of plant and when to expand.\n5. Helps determine how many workers or units of capital to employ (input demand, marginal productivity).\n6. Guides decisions on technology choice (labour-intensive vs capital-intensive methods).\n7. Helps in planning and forecasting output and in maximising profit.\n8. Guides government in economic planning, resource allocation and policies to raise productivity.\n9. Explains how factor rewards (wages, rent, interest) are determined."
+ }
+]

@@ -150,16 +150,12 @@ const FAQ_ITEMS = [
     a: "Message us on WhatsApp: 09035801863. We fix issues quickly."
   },
   {
-    q: "Can I use the same account on multiple devices?",
-    a: "Yes. Just sign in with the same Gmail."
-  },
-  {
     q: "How do I sign out?",
     a: "Go to the sidebar → Settings → Sign Out."
   },
   {
     q: "Does my access expire?",
-    a: "Yes. Access lasts one year from the day you pay, which covers a full exam season. You can see the date in Settings. When it ends, you can pay again for another year."
+    a: "Yes. Access lasts 3 months from the day you pay. You can see the date in Settings. Renew any time before or after it ends."
   },
   {
     q: "What if I have a different question?",
@@ -1126,7 +1122,7 @@ async function getAvailableYears(subject) {
     // JUPEB papers: 2025-typea.json ... ; IJMB papers: 2016-paper1.json, 2016-paper2.json
     const variants = isIJMB
                 ? [{ suffix: '-paper1', paper: 'Paper I' }, { suffix: '-paper2', paper: 'Paper II' }, { suffix: '-paper3', paper: 'Paper III' }]
-        : ['A', 'B', 'C', 'D'].map(t => ({ suffix: `-type${t.toLowerCase()}`, paper: `Type ${t}` }));
+        : ['A', 'B', 'C', 'D', 'P', 'Q', 'R', 'S'].map(t => ({ suffix: `-type${t.toLowerCase()}`, paper: `Type ${t}` }));   // letters match api/papers.js
 
     for (const year of possibleYears) {
         let foundAny = false;
@@ -1245,21 +1241,50 @@ function withTimeout(promise, ms) {
           try { return await withTimeout(user.getIdToken(forceRefresh), navigator.onLine ? 20000 : 2000); }
           catch (e) { return ''; }
       };
-      const ask = (token) => withTimeout(fetch(url, { headers: token ? { Authorization: 'Bearer ' + token } : {} }), 30000);
+      // This device's pass (see auth.js, device passes)
+      const getSession = async (force) => {
+          if (typeof ensureDeviceSession !== 'function' || !navigator.onLine) {
+              return (typeof getDeviceSession === 'function' && getDeviceSession(user.email)) || '';
+          }
+          try { return await withTimeout(ensureDeviceSession(user, force), 20000); }
+          catch (e) { return ''; }
+      };
+      const ask = (token, session) => {
+          const headers = {};
+          if (token) headers.Authorization = 'Bearer ' + token;
+          if (session) headers['X-Session'] = session;
+          return withTimeout(fetch(url, { headers }), 30000);
+      };
+      // 409 = the device pass is missing, or is no longer active
+      const deviceProblem = async (res) => {
+          if (!res || res.status !== 409) return '';
+          try { return (await res.clone().json()).detail || ''; } catch (e) { return ''; }
+      };
 
       let response = null;
       let gotToken = false;
       try {
           let token = await getToken(false);
           gotToken = !!token;
-          response = await ask(token);
+          let session = await getSession(false);
+          response = await ask(token, session);
           if (response.status === 401 && navigator.onLine) {   // token missing or stale: get a fresh one, ask once more
               token = await getToken(true);
               gotToken = gotToken || !!token;
-              if (token) response = await ask(token);
+              if (token) response = await ask(token, session);
+          }
+          if (await deviceProblem(response) === 'session-missing' && navigator.onLine) {
+              session = await getSession(true);                // no pass on this device yet: get one, ask once more
+              if (session) response = await ask(token, session);
           }
       } catch (error) {
           response = null;                                     // offline, timed out, or the network dropped
+      }
+      if (await deviceProblem(response) === 'session-replaced') {
+          // Another device signed in with this Gmail: sign out here (no saved copy either)
+          if (typeof signedInElsewhere === 'function') signedInElsewhere();
+          errors[subject] = 'Your account was opened on another device.';
+          return { ...empty, failed: true };
       }
       // Keep what the server said, so the student (and you) can see why it failed
       let serverSaid = '';
@@ -2860,7 +2885,8 @@ function isQuizzable(q) {
 // Question numbers repeat within a paper (objective and theory both start at 1),
 // so the question text is part of it too.
 function questionId(q) {
-    const text = [q.year, q.paper || '', q.type || '', q.questionNumber, q.question || ''].join('|');
+    // paperId keeps the old label for papers renamed to their real option letter, so progress isn't lost
+    const text = [q.year, q.paperId || q.paper || '', q.type || '', q.questionNumber, q.question || ''].join('|');
     let h = 5381;
     for (let i = 0; i < text.length; i++) h = ((h * 33) ^ text.charCodeAt(i)) >>> 0;
     return h.toString(36);
@@ -3163,6 +3189,7 @@ function startQuickPractice() {
 function showDashboard() {
     const data = getDashboardData();
     renderDashboard(data);
+    if (typeof renderRenewBanner === 'function') renderRenewBanner();
 }
 
 function getDashboardData() {
@@ -4441,7 +4468,7 @@ function renderSettings() {
   const badges = document.getElementById("settings-badges");
   if (badges) {
     const exams = (typeof userExamList === "function") ? userExamList() : ["jupeb"];
-    // Each exam lasts a year from payment (auth.js sets window.accessUntilDates)
+    // Each exam lasts 3 months from payment (auth.js sets window.accessUntilDates)
     const until = window.accessUntilDates || {};
     const short = (iso) => (typeof formatAccessDate === "function" ? formatAccessDate(iso) : iso);
     badges.innerHTML = exams.map(x => {

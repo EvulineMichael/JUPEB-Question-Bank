@@ -1,0 +1,145 @@
+[
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "Section A. Calculate the gradient of the line joining the points (7, 50) and (−7, 8). [3 marks]",
+  "options": [],
+  "modelAnswer": "Gradient m = (y₂ − y₁)/(x₂ − x₁) = (8 − 50)/(−7 − 7) = (−42)/(−14) = 3."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "Calculate the mean of the distribution f(x) = e⁻³ˣ where 0 ≤ x ≤ ∞. [4 marks]",
+  "options": [],
+  "modelAnswer": "Mean = ∫x f(x) dx ÷ ∫f(x) dx (dividing by the total area so the distribution is properly normalised).\n\n∫₀^∞ e⁻³ˣ dx = [−e⁻³ˣ/3]₀^∞ = 1/3.\n∫₀^∞ x e⁻³ˣ dx (integration by parts) = [−x e⁻³ˣ/3]₀^∞ + (1/3)∫₀^∞ e⁻³ˣ dx = 0 + (1/3)(1/3) = 1/9.\n\nMean = (1/9) ÷ (1/3) = 1/3.\n\n(Note: as printed, f(x) = e⁻³ˣ has total area 1/3, so it is not a proper p.d.f.; the proper exponential p.d.f. is 3e⁻³ˣ, whose mean is 1/λ = 1/3. If the integral ∫x e⁻³ˣ dx is taken directly, it gives 1/9.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "Find the equation of the line through the mid-point of (2, 3), (−5, 1) and perpendicular to the line 2x + y = 700. [5 marks]",
+  "options": [],
+  "modelAnswer": "Mid-point = ((2 + (−5))/2, (3 + 1)/2) = (−3/2, 2).\nGradient of 2x + y = 700: y = −2x + 700, so m₁ = −2.\nPerpendicular gradient m₂ = −1/m₁ = 1/2.\n\nEquation: y − 2 = ½(x + 3/2)\n2y − 4 = x + 3/2\n4y − 8 = 2x + 3\n2x − 4y + 11 = 0."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "Find the equation of the circle whose end points of a diameter are (7, −3) and (−1, 2). [4 marks]",
+  "options": [],
+  "modelAnswer": "Using (x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0:\n(x − 7)(x + 1) + (y + 3)(y − 2) = 0\nx² − 6x − 7 + y² + y − 6 = 0\nx² + y² − 6x + y − 13 = 0.\n\n(Check: centre (3, −½), radius² = 9 + ¼ + 13 = 22.25, radius = 4.72 = half the diameter length √(64 + 25)/2 ✓.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Find the coordinates of the vertex and focus of the parabola x² = 16 − 4y. [4 marks]",
+  "options": [],
+  "modelAnswer": "x² = 16 − 4y = −4(y − 4).\nCompare with (x − h)² = −4a(y − k): h = 0, k = 4, 4a = 4 → a = 1; the parabola opens downwards.\n\nVertex = (0, 4).\nFocus = (h, k − a) = (0, 3).\n(Directrix: y = 5.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "Section B: Coordinate Geometry.\n(a) Obtain the equation of the conic whose parametric equations are given by x = 1 + 2 tan φ and y = −1 + 3 sec φ, and describe it completely. [8 marks]",
+  "options": [],
+  "modelAnswer": "tan φ = (x − 1)/2 and sec φ = (y + 1)/3.\nUsing sec²φ − tan²φ = 1:\n(y + 1)²/9 − (x − 1)²/4 = 1.\n\nDescription: a hyperbola.\nCentre: (1, −1).\nTransverse axis: vertical (parallel to the y-axis), a = 3; conjugate axis b = 2.\nVertices: (1, −1 ± 3) = (1, 2) and (1, −4).\nc² = a² + b² = 9 + 4 = 13, c = √13.\nFoci: (1, −1 + √13) and (1, −1 − √13).\nEccentricity e = c/a = √13/3 ≈ 1.20.\nAsymptotes: y + 1 = ±(3/2)(x − 1).\nLength of latus rectum = 2b²/a = 8/3."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) Sketch the curve r = (1 + sin θ) in polar form for 0 ≤ θ ≤ 360°. [8 marks]",
+  "options": [],
+  "modelAnswer": "Table of values:\nθ: 0°, 30°, 60°, 90°, 120°, 150°, 180°, 210°, 240°, 270°, 300°, 330°, 360°\nr: 1, 1.5, 1.87, 2, 1.87, 1.5, 1, 0.5, 0.13, 0, 0.13, 0.5, 1\n\nPlot each point at distance r from the pole along the direction θ and join with a smooth curve.\nThe curve is a cardioid (heart-shaped):\n- maximum r = 2 at θ = 90° (point (0, 2));\n- r = 1 at θ = 0° and 180° (points (1, 0) and (−1, 0));\n- r = 0 at θ = 270°, where there is a cusp at the pole;\n- it is symmetric about the line θ = 90° (the y-axis)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "6c",
+  "question": "(c) Show that r = 1/(1 + cos θ) is the polar form of a parabola. [4 marks]",
+  "options": [],
+  "modelAnswer": "r(1 + cos θ) = 1 → r + r cos θ = 1.\nWith x = r cos θ and r = √(x² + y²):\nr = 1 − x\nx² + y² = (1 − x)² = 1 − 2x + x²\ny² = 1 − 2x, i.e. y² = −2(x − ½).\nThis is a parabola (vertex (½, 0), opening to the left).\n(Also, comparing with the standard conic r = l/(1 + e cos θ), the eccentricity e = 1, which is a parabola.)"
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "7",
+  "question": "(a) Show that the equation 9x² + 25y² − 54x − 100y − 44 = 0 represents an ellipse. Find the coordinates of its centre. [8 marks]\n(b) Find the equation of a straight line parallel to the line x − 3y = 5 which passes through the mid-point of the line joining the points (3, −2) and (7, 8). [8 marks]\n(c) Find the value of 2x + y, if (2, 3) is the mid-point of (x, 3) and (−3, y). [4 marks]",
+  "options": [],
+  "modelAnswer": "(a) Complete the squares:\n9(x² − 6x) + 25(y² − 4y) = 44\n9(x − 3)² − 81 + 25(y − 2)² − 100 = 44\n9(x − 3)² + 25(y − 2)² = 225\n(x − 3)²/25 + (y − 2)²/9 = 1.\nThis is of the form (x − h)²/a² + (y − k)²/b² = 1 with a² = 25, b² = 9 (both positive, unequal), so it is an ellipse.\nCentre: (3, 2). (a = 5, b = 3; major axis horizontal; e = 4/5; foci (3 ± 4, 2).)\n\n(b) Mid-point of (3, −2) and (7, 8) = (5, 3).\nGradient of x − 3y = 5: y = x/3 − 5/3, so m = 1/3.\nLine: y − 3 = (1/3)(x − 5) → 3y − 9 = x − 5 → x − 3y + 4 = 0.\n\n(c) (x + (−3))/2 = 2 → x − 3 = 4 → x = 7.\n(3 + y)/2 = 3 → y = 3.\n2x + y = 14 + 3 = 17."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "8",
+  "question": "(a) Determine the condition for the line y = mx to be tangent to the parabola y² = 4a(x − 5). Write down the general equation of the tangent to the parabola. [8 marks]\n(b) Let A, B and C be the mid-points of the sides ST, RT and SR of the triangle RST respectively, whose coordinates are R(2, −7), S(4, −5), T(6, 3). Find the coordinates of the point of intersection P of the lines RA and SB. Show that TC passes through the point P. [8 marks]\n(c) Calculate the slope of the line parallel to the line joining the points (3, 7) and (−2, −5). [4 marks]",
+  "options": [],
+  "modelAnswer": "(a) Substitute y = mx: m²x² = 4a(x − 5) → m²x² − 4ax + 20a = 0.\nFor tangency the quadratic has equal roots: discriminant = 0:\n(−4a)² − 4(m²)(20a) = 0 → 16a² − 80am² = 0 → 16a(a − 5m²) = 0.\nSince a ≠ 0: a = 5m², i.e. m² = a/5 (m = ±√(a/5)).\nGeneral tangent: writing X = x − 5, the parabola is y² = 4aX, whose tangent of gradient m is y = mX + a/m. So the general tangent is y = m(x − 5) + a/m.\n\n(b) A = mid-point of ST = ((4 + 6)/2, (−5 + 3)/2) = (5, −1).\nB = mid-point of RT = ((2 + 6)/2, (−7 + 3)/2) = (4, −2).\nC = mid-point of SR = ((4 + 2)/2, (−5 − 7)/2) = (3, −6).\nLine RA: gradient (−1 + 7)/(5 − 2) = 2 → y + 7 = 2(x − 2) → y = 2x − 11.\nLine SB: S(4, −5), B(4, −2) → x = 4.\nIntersection P: x = 4, y = 8 − 11 = −3 → P(4, −3).\nLine TC: gradient (3 − (−6))/(6 − 3) = 3 → y − 3 = 3(x − 6) → y = 3x − 15.\nAt x = 4: y = 12 − 15 = −3, so P(4, −3) lies on TC. Shown.\n(P is the centroid: ((2 + 4 + 6)/3, (−7 − 5 + 3)/3) = (4, −3).)\n\n(c) Gradient of the line joining (3, 7) and (−2, −5) = (−5 − 7)/(−2 − 3) = (−12)/(−5) = 12/5.\nParallel lines have equal gradients, so the slope is 12/5."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Probability",
+  "type": "Essay",
+  "questionNumber": "9",
+  "question": "Section C: Statistics.\n(a) A biased coin has a probability of a head of 2/3. The coin is tossed six times. Calculate the probability that:\n(i) all six trials result in a tail; (ii) none of the six results in a tail; (iii) at least three heads appear in the six trials; (iv) not more than three tails appear; (v) the first two results are heads and the remaining four are tails; (vi) the heads and tails appear alternately. (You may not simplify the answer.) [14 marks]\n(b) Find the harmonic and geometric means of 3, 5 and 7. [6 marks]",
+  "options": [],
+  "modelAnswer": "(a) p = P(H) = 2/3, q = P(T) = 1/3, n = 6. P(X = k heads) = ⁶Cₖ (2/3)ᵏ (1/3)⁶⁻ᵏ.\n(i) All tails: (1/3)⁶ = 1/729.\n(ii) No tail (all heads): (2/3)⁶ = 64/729.\n(iii) At least three heads:\nP(3) = 20 × 8/729 = 160/729\nP(4) = 15 × 16/729 = 240/729\nP(5) = 6 × 32/729 = 192/729\nP(6) = 64/729\nTotal = 656/729 ≈ 0.900.\n(iv) Not more than three tails = at least three heads = 656/729.\n(v) HHTTTT in that order: (2/3)²(1/3)⁴ = 4/729.\n(vi) Alternately: HTHTHT or THTHTH: 2 × (2/3)³(1/3)³ = 2 × 8/729 = 16/729.\n\n(b) Harmonic mean = n / Σ(1/x) = 3 / (1/3 + 1/5 + 1/7) = 3 / (71/105) = 315/71 ≈ 4.44.\nGeometric mean = ∛(3 × 5 × 7) = ∛105 ≈ 4.72."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Probability",
+  "type": "Essay",
+  "questionNumber": "10",
+  "question": "(a) Two dice are tossed once. What is the probability that the: (i) sum is less than 7; (ii) same number appears; (iii) difference is 2; (iv) product is greater than 8; (v) first number is even? [12 marks]\n(b) If the diameters of ball bearings are normally distributed with mean 60.5 cm and standard deviation 2.5 cm, determine the probability that a ball bearing has a diameter between 58.5 cm and 63.5 cm. [8 marks]",
+  "options": [],
+  "modelAnswer": "(a) There are 6 × 6 = 36 equally likely outcomes.\n(i) Sum < 7: sums 2 (1 way), 3 (2), 4 (3), 5 (4), 6 (5) = 15 ways. P = 15/36 = 5/12.\n(ii) Same number (doubles): 6 ways. P = 6/36 = 1/6.\n(iii) Difference 2: (1,3), (3,1), (2,4), (4,2), (3,5), (5,3), (4,6), (6,4) = 8 ways. P = 8/36 = 2/9.\n(iv) Product > 8: 20 ways (e.g. (2,5), (2,6), (3,3)–(3,6), (4,3)–(4,6), (5,2)–(5,6), (6,2)–(6,6)). P = 20/36 = 5/9.\n(v) First number even (2, 4, 6): 3 × 6 = 18 ways. P = 18/36 = 1/2.\n\n(b) Z = (X − μ)/σ.\nZ₁ = (58.5 − 60.5)/2.5 = −0.8; Z₂ = (63.5 − 60.5)/2.5 = 1.2.\nP(58.5 < X < 63.5) = Φ(1.2) − Φ(−0.8) = 0.8849 − 0.2119 = 0.6730 (about 67.3%)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2024,
+  "paper": "Paper III",
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "11",
+  "question": "(a) If f(x) = mx² for 0 ≤ x ≤ 2 is a probability density function for a continuous random variable x, calculate: (i) the value of m; (ii) P(0 ≤ x ≤ 1); (iii) the mean; (iv) the variance of the distribution. [10 marks]\n(b) On average, two accidents occur every day on a busy highway, and it is known that the number of accidents per day follows the Poisson law. Find the probability that on a certain day: (i) there are 2 accidents; (ii) there is no accident; (iii) find the least value n such that the probability of n accidents on a particular day is < 0.1. [Take e⁻² ≈ 1/7] [10 marks]",
+  "options": [],
+  "modelAnswer": "(a)(i) ∫₀² mx² dx = 1 → m[x³/3]₀² = 8m/3 = 1 → m = 3/8.\n(ii) P(0 ≤ x ≤ 1) = ∫₀¹ (3/8)x² dx = (3/8)(1/3) = 1/8.\n(iii) Mean E(x) = ∫₀² x(3/8)x² dx = (3/8)[x⁴/4]₀² = (3/8)(4) = 3/2 = 1.5.\n(iv) E(x²) = ∫₀² x²(3/8)x² dx = (3/8)[x⁵/5]₀² = (3/8)(32/5) = 12/5 = 2.4.\nVariance = E(x²) − [E(x)]² = 2.4 − 2.25 = 0.15.\n\n(b) λ = 2, P(X = r) = e⁻² 2ʳ / r!, with e⁻² ≈ 1/7.\n(i) P(2) = (1/7)(4/2) = 2/7 ≈ 0.286.\n(ii) P(0) = 1/7 ≈ 0.143.\n(iii) P(0) = 1/7 = 0.143; P(1) = 2/7 = 0.286; P(2) = 2/7 = 0.286; P(3) = (1/7)(8/6) = 4/21 = 0.190; P(4) = (1/7)(16/24) = 2/21 = 0.095 < 0.1.\nThe least value is n = 4.\n(Using the exact e⁻² = 0.1353 gives P(2) = 0.271, P(0) = 0.135, and still n = 4.)"
+ }
+]

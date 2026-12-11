@@ -6,7 +6,7 @@
     "category": "Mole Concept",
     "type": "Essay",
     "questionNumber": "1",
-    "question": "Calculate the number of moles of copper formed when 20.50 g of Copper(II) oxide completely reacts with hydrogen gas.",
+    "question": "Calculate the number of moles of copper formed when 20.50 g of Copper(II) oxide completely reacts with hydrogen gas. [5 marks]",
     "options": [],
     "modelAnswer": "Equation: CuO(s) + H₂(g) → Cu(s) + H₂O(l)\n\nMolar mass of CuO = 63.5 + 16 = 79.5 g mol⁻¹.\nMoles of CuO = 20.50/79.5 = 0.258 mol.\n\nFrom the equation, 1 mol CuO gives 1 mol Cu.\nMoles of copper formed = 0.258 mol."
   },
@@ -39,7 +39,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "State the type of force between the structural units of each of the following:\na) diamond (b) neon (c) caesium chloride (d) iron (e) carbon(IV)oxide",
+    "question": "State the type of force between the structural units of each of the following:\na) diamond (b) neon (c) caesium chloride (d) iron (e) carbon(IV)oxide [5 marks]",
     "options": [],
     "modelAnswer": "(a) Diamond: strong covalent bonds between carbon atoms, in a giant three-dimensional covalent network.\n(b) Neon: weak van der Waals (London dispersion) forces between separate neon atoms.\n(c) Caesium chloride: ionic bonds, i.e., strong electrostatic attraction between Cs⁺ and Cl⁻ ions in a giant ionic lattice.\n(d) Iron: metallic bonding, i.e., attraction between positive iron ions and a sea of delocalised electrons.\n(e) Carbon(IV) oxide: weak van der Waals (London dispersion) forces between separate CO₂ molecules. (The atoms within each molecule are held by covalent bonds.)"
   },
@@ -50,7 +50,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "4",
-    "question": "When calcium reacted with a gas A, a compound B is formed. The compound B reacts with water to form a gas C which turns red litmus paper blue. (a) Identify A and B (b) Write the equation for the reaction of: (i) calcium with A; (ii) B with water.",
+    "question": "When calcium reacted with a gas A, a compound B is formed. The compound B reacts with water to form a gas C which turns red litmus paper blue. (a) Identify A and B (b) Write the equation for the reaction of: (i) calcium with A; (ii) B with water. [5 marks]",
     "options": [],
     "modelAnswer": "Gas C turns red litmus blue, so it is alkaline: C is ammonia (NH₃). Ammonia is formed when a nitride reacts with water, so B is calcium nitride and A is nitrogen.\n\n(a) A = nitrogen (N₂); B = calcium nitride (Ca₃N₂). (C = ammonia, NH₃.)\n\n(b)\n(i) Calcium with nitrogen, on heating: 3Ca(s) + N₂(g) → Ca₃N₂(s)\n(ii) Calcium nitride with water: Ca₃N₂(s) + 6H₂O(l) → 3Ca(OH)₂(aq) + 2NH₃(g)"
   },
@@ -83,7 +83,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "6",
-    "question": "In a Victor Meyer experiment, 0.52g of an organic liquid of molar mass 120g mol⁻¹ was vaporized at temperature of 298K and pressure of 1.013x10⁵Nm⁻². Calculate the volume (cm³) of the air displaced (Given that saturated vapor pressure of water at 298K=2.32 x10³ Nm⁻²).",
+    "question": "In a Victor Meyer experiment, 0.52g of an organic liquid of molar mass 120g mol⁻¹ was vaporized at temperature of 298K and pressure of 1.013x10⁵Nm⁻². Calculate the volume (cm³) of the air displaced (Given that saturated vapor pressure of water at 298K=2.32 x10³ Nm⁻²). [5 marks]",
     "options": [],
     "modelAnswer": "The vapour displaces an equal amount (in moles) of air, which is collected over water at 298 K. Because the air is saturated with water vapour, its own pressure is the atmospheric pressure minus the saturated vapour pressure of water.\n\nMoles of liquid: n = 0.52/120 = 4.333 × 10⁻³ mol.\n\nPressure of dry air: P = 1.013 × 10⁵ − 2.32 × 10³ = 9.898 × 10⁴ N m⁻².\n\nPV = nRT, so V = nRT/P\n= (4.333 × 10⁻³ × 8.314 × 298)/(9.898 × 10⁴)\n= 10.736/(9.898 × 10⁴)\n= 1.085 × 10⁻⁴ m³.\n\nSince 1 m³ = 10⁶ cm³:\nV = 1.085 × 10⁻⁴ × 10⁶ = 108.5 cm³ (about 108 cm³)."
   },
@@ -94,7 +94,7 @@
     "category": "Thermodynamics",
     "type": "Essay",
     "questionNumber": "7",
-    "question": "Predict the sign of Δs° for each of the following reactions:\na) CaCO₃(s) → CaCO(s) + CO₂(g)\nb) CS₂(l) → CS₂(g)\nc) 2Hg (l) + O₂(g) → 2HgO(s)\nd) 2Na₂O₂(g) + 2H₂O (l) → 4NaOH (aq) + O₂ (g)\ne) CO(g) + H₂O(g) → CO₂(g) + H₂(g)",
+    "question": "Predict the sign of Δs° for each of the following reactions:\na) CaCO₃(s) → CaCO(s) + CO₂(g)\nb) CS₂(l) → CS₂(g)\nc) 2Hg (l) + O₂(g) → 2HgO(s)\nd) 2Na₂O₂(g) + 2H₂O (l) → 4NaOH (aq) + O₂ (g)\ne) CO(g) + H₂O(g) → CO₂(g) + H₂(g) [5 marks]",
     "options": [],
     "modelAnswer": "Entropy increases (ΔS° positive) when the disorder increases, especially when the number of moles of gas increases. It decreases (ΔS° negative) when the number of moles of gas decreases.\n\n(a) Positive: a solid forms a solid plus a gas (0 → 1 mol of gas).\nMisprint note: the paper prints CaCO(s); the product is CaO(s): CaCO₃(s) → CaO(s) + CO₂(g).\n\n(b) Positive: a liquid changes to a gas.\n\n(c) Negative: 1 mol of gas and a liquid form a solid (1 → 0 mol of gas).\n\n(d) Positive: 0 → 1 mol of gas, as O₂ gas is produced from a solid and a liquid.\nMisprint note: the paper prints Na₂O₂(g); sodium peroxide is a solid, Na₂O₂(s). (As printed, with Na₂O₂ as a gas, moles of gas would fall from 2 to 1, giving a negative ΔS°.)\n\n(e) Approximately zero: 2 mol of gas → 2 mol of gas, so there is little change in disorder. (Using standard entropy values, ΔS° is in fact slightly negative, about −42 J K⁻¹ mol⁻¹.)"
   },
@@ -105,7 +105,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "8",
-    "question": "Given that a certain gas is sealed up in a container, a) what happens to the average speed of the gas particles as the temperature decreases? b) Why does the pressure of a fixed volume of the gas decrease with decrease in temperature? c) What happens to the pressure of an ideal gas, if at the same temperature, its volume is doubled?",
+    "question": "Given that a certain gas is sealed up in a container, a) what happens to the average speed of the gas particles as the temperature decreases? b) Why does the pressure of a fixed volume of the gas decrease with decrease in temperature? c) What happens to the pressure of an ideal gas, if at the same temperature, its volume is doubled? [5 marks]",
     "options": [],
     "modelAnswer": "(a) The average speed decreases. The average kinetic energy of gas particles is proportional to the absolute temperature, so as the temperature falls the particles move more slowly.\n\n(b) Pressure is caused by gas particles colliding with the walls of the container. At a lower temperature the particles move more slowly, so they hit the walls less often and with less force. The force per unit area on the walls, which is the pressure, therefore decreases. (Pressure law: P ∝ T at constant volume.)\n\n(c) The pressure is halved. By Boyle's law (PV = constant at constant temperature), P₁V₁ = P₂(2V₁), so P₂ = P₁/2. In the larger volume the particles hit the walls half as often."
   },
@@ -116,7 +116,7 @@
     "category": "Periodicity",
     "type": "Essay",
     "questionNumber": "9",
-    "question": "Consider the following elements in the second period of the periodic table:\nLi, Be, B, C, N, O, F and Ne.\na) Which of these elements has the highest melting point?\nb) Which is the most electronegative? c) Which of these elements can form cation?\nd) Which of these exist as mono-atomic molecule at room temperature?",
+    "question": "Consider the following elements in the second period of the periodic table:\nLi, Be, B, C, N, O, F and Ne.\na) Which of these elements has the highest melting point?\nb) Which is the most electronegative? c) Which of these elements can form cation?\nd) Which of these exist as mono-atomic molecule at room temperature? [5 marks]",
     "options": [],
     "modelAnswer": "(a) Carbon. Diamond and graphite have giant covalent structures, so a very large amount of energy is needed to break the many strong covalent bonds (melting/sublimation point above 3500°C).\n\n(b) Fluorine (electronegativity 4.0, the highest of all elements).\n\n(c) Lithium and beryllium, the metals: Li⁺ and Be²⁺. Lithium forms its cation most readily. (Be²⁺ is very small with a high charge density, so many beryllium compounds are partly covalent.)\n\n(d) Neon. It is a noble gas with a stable full outer shell (2,8), so it exists as single atoms."
   },
@@ -127,7 +127,7 @@
     "category": "Electrochemistry",
     "type": "Essay",
     "questionNumber": "10",
-    "question": "Calculate the oxidation number of:\na) chlorine in ClO₃⁻ b) chlorine in ClO⁻ c) chlorine in ClO₄⁻\nd) hydrogen in KH e) chromium in CrO₄²⁻.",
+    "question": "Calculate the oxidation number of:\na) chlorine in ClO₃⁻ b) chlorine in ClO⁻ c) chlorine in ClO₄⁻\nd) hydrogen in KH e) chromium in CrO₄²⁻. [5 marks]",
     "options": [],
     "modelAnswer": "Rules used: oxygen is −2 (except in peroxides and with fluorine), group 1 metals are +1, and the oxidation numbers in an ion add up to the charge on the ion.\n\n(a) ClO₃⁻: x + 3(−2) = −1 → x = +5.\n(b) ClO⁻: x + (−2) = −1 → x = +1.\n(c) ClO₄⁻: x + 4(−2) = −1 → x = +7.\n(d) KH (a metal hydride): K is +1, so +1 + x = 0 → x = −1.\n(e) CrO₄²⁻: x + 4(−2) = −2 → x = +6."
   },

@@ -1,0 +1,222 @@
+[
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Integration",
+    "type": "Essay",
+    "questionNumber": "1",
+    "question": "Section A. Evaluate ∫ from −π to π of 2x(tan²x − sec²x) dx. [4 marks]",
+    "options": [],
+    "modelAnswer": "Use the identity sec²x = 1 + tan²x, so tan²x − sec²x = −1.\nThe integral becomes ∫ from −π to π of 2x(−1) dx = ∫ from −π to π of −2x dx = [−x²] from −π to π = −π² − (−π²) = 0.\n(Check: −2x is an odd function and the limits are symmetric, so the integral is 0.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "2",
+    "question": "Find the sine of the angle between the vectors a = 3i − 2j + k and b = i + 2j − 3k. [4 marks]",
+    "options": [],
+    "modelAnswer": "a·b = 3(1) + (−2)(2) + 1(−3) = 3 − 4 − 3 = −4.\n|a| = √(9 + 4 + 1) = √14; |b| = √(1 + 4 + 9) = √14.\ncos θ = −4/(√14 × √14) = −4/14 = −2/7.\nsin θ = √(1 − cos²θ) = √(1 − 4/49) = √(45/49) = 3√5/7 ≈ 0.958."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "3",
+    "question": "Solve the equation dy/dx = e^(2x + y). [4 marks]",
+    "options": [],
+    "modelAnswer": "dy/dx = e^(2x)·e^y. Separate the variables:\ne^(−y) dy = e^(2x) dx.\nIntegrate: −e^(−y) = ½e^(2x) + C.\nSo e^(−y) = A − ½e^(2x) (A = −C), i.e. y = −ln(A − ½e^(2x))."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Differentiation",
+    "type": "Essay",
+    "questionNumber": "4",
+    "question": "Differentiate e^(sin x) cos 2x. [4 marks]",
+    "options": [],
+    "modelAnswer": "Product rule with u = e^(sin x), v = cos 2x:\ndu/dx = cos x·e^(sin x), dv/dx = −2 sin 2x.\nd/dx = cos x·e^(sin x)·cos 2x − 2 sin 2x·e^(sin x)\n= e^(sin x)(cos x cos 2x − 2 sin 2x)."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "5",
+    "question": "Find the value of x for which the vectors xi − 298j + k and xi − 25k are perpendicular. [4 marks]",
+    "options": [],
+    "modelAnswer": "Perpendicular vectors have a zero dot product. The second vector has no j component (0j).\n(x)(x) + (−298)(0) + (1)(−25) = 0\nx² − 25 = 0\nx = ±5."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Differentiation",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "Section B: Calculus.\n(a) A curve C has parametric equations x = e^(2u) − u and y = e^(3u) − 2u. Find dy/dx and d²y/dx². If the gradient of the normal to the curve at the point A is 2, find the value of u at A in the form u = ln c, where c is a constant. [12 marks]",
+    "options": [],
+    "modelAnswer": "dx/du = 2e^(2u) − 1, dy/du = 3e^(3u) − 2.\ndy/dx = (3e^(3u) − 2)/(2e^(2u) − 1).\n\nd²y/dx² = [d/du(dy/dx)] ÷ (dx/du).\nd/du(dy/dx) = [9e^(3u)(2e^(2u) − 1) − (3e^(3u) − 2)(4e^(2u))]/(2e^(2u) − 1)²\n= [18e^(5u) − 9e^(3u) − 12e^(5u) + 8e^(2u)]/(2e^(2u) − 1)²\n= (6e^(5u) − 9e^(3u) + 8e^(2u))/(2e^(2u) − 1)².\nSo d²y/dx² = (6e^(5u) − 9e^(3u) + 8e^(2u))/(2e^(2u) − 1)³.\n\nValue of u at A:\nNote: the question as printed does not give a neat answer. If the gradient of the TANGENT (the curve) at A is 2 (most likely what was intended, since it gives u = ln c exactly):\n(3e^(3u) − 2)/(2e^(2u) − 1) = 2 ⇒ 3e^(3u) − 2 = 4e^(2u) − 2 ⇒ e^(2u)(3e^u − 4) = 0.\nSince e^(2u) ≠ 0, e^u = 4/3, so u = ln(4/3).\n\nIf the normal gradient really is 2, the tangent gradient is −½:\n2(3e^(3u) − 2) = −(2e^(2u) − 1) ⇒ 6t³ + 2t² − 5 = 0 where t = e^u.\nThis cubic has no exact rational root; numerically t ≈ 0.842, so u = ln(0.842) ≈ −0.172."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Differentiation",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b) If x = tan(ln y), show that (1 + x²) d²y/dx² + (2x − 1) dy/dx = 0. [08 marks]",
+    "options": [],
+    "modelAnswer": "x = tan(ln y) ⇒ ln y = tan⁻¹x.\nDifferentiate: (1/y) dy/dx = 1/(1 + x²), so (1 + x²) dy/dx = y.\nDifferentiate again with respect to x:\n2x dy/dx + (1 + x²) d²y/dx² = dy/dx.\nRearranging: (1 + x²) d²y/dx² + (2x − 1) dy/dx = 0, as required."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Integration",
+    "type": "Essay",
+    "questionNumber": "7a",
+    "question": "(a) Given that Iₙ = ∫ cosⁿx dx, show that nIₙ = sin x cosⁿ⁻¹x + (n − 1)Iₙ₋₂, using integration by parts. Hence evaluate ∫ from 0 to π/2 of cos⁷x dx. [10 marks]",
+    "options": [],
+    "modelAnswer": "Write Iₙ = ∫ cosⁿ⁻¹x · cos x dx. Let u = cosⁿ⁻¹x, dv = cos x dx, so du = −(n − 1)cosⁿ⁻²x sin x dx and v = sin x.\nIₙ = sin x cosⁿ⁻¹x + (n − 1)∫ cosⁿ⁻²x sin²x dx\n= sin x cosⁿ⁻¹x + (n − 1)∫ cosⁿ⁻²x(1 − cos²x) dx\n= sin x cosⁿ⁻¹x + (n − 1)Iₙ₋₂ − (n − 1)Iₙ.\nSo Iₙ + (n − 1)Iₙ = nIₙ = sin x cosⁿ⁻¹x + (n − 1)Iₙ₋₂.\n\nFor the definite integral Jₙ = ∫ from 0 to π/2 of cosⁿx dx, the term [sin x cosⁿ⁻¹x] from 0 to π/2 = 0, so Jₙ = ((n − 1)/n)Jₙ₋₂.\nJ₁ = ∫ from 0 to π/2 of cos x dx = [sin x] = 1.\nJ₇ = (6/7)(4/5)(2/3)J₁ = 48/105 = 16/35."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Integration",
+    "type": "Essay",
+    "questionNumber": "7b",
+    "question": "(b) Evaluate ∫ from 0 to 1 of (x + 3)/[(x + 2)(x + 1)(x − 2)] dx. [10 marks]",
+    "options": [],
+    "modelAnswer": "Partial fractions: (x + 3)/[(x + 2)(x + 1)(x − 2)] = A/(x + 2) + B/(x + 1) + C/(x − 2).\nx = −2: A = 1/[(−1)(−4)] = 1/4.\nx = −1: B = 2/[(1)(−3)] = −2/3.\nx = 2: C = 5/[(4)(3)] = 5/12.\n\n∫ from 0 to 1 = [¼ln|x + 2| − ⅔ln|x + 1| + (5/12)ln|x − 2|] from 0 to 1\n= ¼(ln 3 − ln 2) − ⅔(ln 2 − ln 1) + (5/12)(ln 1 − ln 2)\n= ¼ln 3 − (3/12 + 8/12 + 5/12)ln 2\n= ¼ln 3 − (4/3)ln 2 ≈ 0.2747 − 0.9242 ≈ −0.650."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Applications of Differentiation",
+    "type": "Essay",
+    "questionNumber": "8a",
+    "question": "(a) 1000 m of fencing wire is to be used to make a rectangular enclosure. Find the maximum possible area and the corresponding dimensions. [12 marks]",
+    "options": [],
+    "modelAnswer": "Let the sides be x and y. Perimeter: 2x + 2y = 1000 ⇒ y = 500 − x.\nArea A = x(500 − x) = 500x − x².\ndA/dx = 500 − 2x = 0 ⇒ x = 250.\nd²A/dx² = −2 < 0, so this is a maximum.\ny = 500 − 250 = 250.\nDimensions: 250 m by 250 m (a square). Maximum area = 250 × 250 = 62 500 m²."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Differentiation",
+    "type": "Essay",
+    "questionNumber": "8b",
+    "question": "(b) Differentiate from first principle y = cosec x. [08 marks]",
+    "options": [],
+    "modelAnswer": "y = 1/sin x. y + δy = 1/sin(x + δx).\nδy = 1/sin(x + δx) − 1/sin x = [sin x − sin(x + δx)]/[sin x sin(x + δx)].\nUsing sin A − sin B = 2cos((A + B)/2) sin((A − B)/2):\nsin x − sin(x + δx) = −2cos(x + δx/2) sin(δx/2).\nδy/δx = −2cos(x + δx/2) sin(δx/2) / [δx sin x sin(x + δx)]\n= −cos(x + δx/2) · [sin(δx/2)/(δx/2)] / [sin x sin(x + δx)].\nAs δx → 0, sin(δx/2)/(δx/2) → 1, so\ndy/dx = −cos x/sin²x = −cosec x cot x."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "9a",
+    "question": "Section C: Differential Equations and Vectors.\n9. (a) Solve the equation (4x + 1) dy/dx + 8y = 6(4x + 1)⁻². [08 marks]",
+    "options": [],
+    "modelAnswer": "Divide by (4x + 1): dy/dx + [8/(4x + 1)]y = 6(4x + 1)⁻³.\nIntegrating factor = e^∫8/(4x+1) dx = e^(2 ln(4x + 1)) = (4x + 1)².\nd/dx[y(4x + 1)²] = 6(4x + 1)⁻¹.\ny(4x + 1)² = ∫ 6/(4x + 1) dx = (3/2)ln|4x + 1| + C.\ny = [(3/2)ln|4x + 1| + C]/(4x + 1)²."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "9b",
+    "question": "(b) Solve the equation y dy/dx = x e^(3y² − x²), y(0) = 0. [08 marks]",
+    "options": [],
+    "modelAnswer": "y dy/dx = x e^(3y²) e^(−x²). Separate: y e^(−3y²) dy = x e^(−x²) dx.\nIntegrate: −(1/6)e^(−3y²) = −½e^(−x²) + C.\ny(0) = 0: −1/6 = −½ + C ⇒ C = 1/3.\nMultiply by −6: e^(−3y²) = 3e^(−x²) − 2.\nSo y² = −(1/3) ln(3e^(−x²) − 2)."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "9c",
+    "question": "(c) Find the general solution of the equation dy/dx = x³ − 3yx³. [04 marks]",
+    "options": [],
+    "modelAnswer": "dy/dx = x³(1 − 3y). Separate: dy/(1 − 3y) = x³ dx.\n−(1/3) ln|1 − 3y| = x⁴/4 + C ⇒ ln|1 − 3y| = −3x⁴/4 − 3C.\n1 − 3y = A e^(−3x⁴/4).\ny = 1/3 + K e^(−3x⁴/4), where K is an arbitrary constant."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "10a",
+    "question": "10. (a) The position vectors of the vertices of triangle XYZ are 5i + 3j + 2k, 3i − 2j − 5k and 2i + 5j − 3k, respectively. Calculate the cosine of angle Y, hence the area of the triangle. [08 marks]",
+    "options": [],
+    "modelAnswer": "YX = X − Y = (5 − 3)i + (3 + 2)j + (2 + 5)k = 2i + 5j + 7k.\nYZ = Z − Y = (2 − 3)i + (5 + 2)j + (−3 + 5)k = −i + 7j + 2k.\nYX·YZ = −2 + 35 + 14 = 47.\n|YX| = √(4 + 25 + 49) = √78; |YZ| = √(1 + 49 + 4) = √54.\ncos Y = 47/√(78 × 54) = 47/√4212 ≈ 0.724.\n\nsin Y = √(1 − 47²/4212) = √(2003/4212).\nArea = ½|YX||YZ| sin Y = ½√4212 × √(2003/4212) = ½√2003 ≈ 22.38 square units.\n(Check with the cross product: YX × YZ = −39i − 11j + 19k, |YX × YZ| = √2003.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "10b",
+    "question": "(b) Given the vectors a = 3i + 4j + 5k, b = 2i − 3j + 4k and c = −4i − 3j − 2k, show that a·(b + c) = a·b + a·c. [08 marks]",
+    "options": [],
+    "modelAnswer": "b + c = (2 − 4)i + (−3 − 3)j + (4 − 2)k = −2i − 6j + 2k.\na·(b + c) = 3(−2) + 4(−6) + 5(2) = −6 − 24 + 10 = −20.\na·b = 6 − 12 + 20 = 14.\na·c = −12 − 12 − 10 = −34.\na·b + a·c = 14 − 34 = −20.\nHence a·(b + c) = a·b + a·c = −20."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "10c",
+    "question": "(c) Calculate the value of n for the vectors 3i − nj − 5k and ni − 2j − 7k to be perpendicular. [04 marks]",
+    "options": [],
+    "modelAnswer": "For perpendicular vectors the dot product is zero:\n3(n) + (−n)(−2) + (−5)(−7) = 0\n3n + 2n + 35 = 0\n5n = −35 ⇒ n = −7."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "11a",
+    "question": "11. (a) Solve the equation (x − y)dy = y dx, given that y(0) = 1. [08 marks]",
+    "options": [],
+    "modelAnswer": "Treat x as a function of y: dx/dy = (x − y)/y = x/y − 1.\nSo dx/dy − (1/y)x = −1 (linear in x).\nIntegrating factor = e^∫(−1/y)dy = 1/y.\nd/dy(x/y) = −1/y ⇒ x/y = −ln|y| + C.\ny(0) = 1 means x = 0 when y = 1: 0 = −ln 1 + C ⇒ C = 0.\nSolution: x = −y ln y."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "11b",
+    "question": "(b) Given the vectors a = 5i + 4j + 3k and b = 2i + 3j − 4k, calculate the vector projection of 2a + b on a − 2b. [08 marks]",
+    "options": [],
+    "modelAnswer": "2a + b = (10 + 2)i + (8 + 3)j + (6 − 4)k = 12i + 11j + 2k.\na − 2b = (5 − 4)i + (4 − 6)j + (3 + 8)k = i − 2j + 11k.\n(2a + b)·(a − 2b) = 12 − 22 + 22 = 12.\n|a − 2b|² = 1 + 4 + 121 = 126.\nVector projection = [12/126](i − 2j + 11k) = (2/21)(i − 2j + 11k) = (2/21)i − (4/21)j + (22/21)k.\n(Its length, the scalar projection, is 12/√126 ≈ 1.07.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2024,
+    "paper": "Paper II",
+    "category": "Integration",
+    "type": "Essay",
+    "questionNumber": "11c",
+    "question": "(c) The equation of the tangent to a curve at any point (x, y) is 3x² + 2x − 1, obtain the equation of the curve if it passes through the point (1, 1). [04 marks]",
+    "options": [],
+    "modelAnswer": "The gradient of the tangent is dy/dx = 3x² + 2x − 1.\ny = ∫(3x² + 2x − 1) dx = x³ + x² − x + C.\nAt (1, 1): 1 = 1 + 1 − 1 + C ⇒ C = 0.\nThe curve is y = x³ + x² − x."
+  }
+]

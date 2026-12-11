@@ -1,0 +1,122 @@
+[
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Theory of Income Distribution",
+  "type": "Essay",
+  "questionNumber": "1a",
+  "question": "(a) Discuss the marginal revenue productivity theory of income distribution, and derive the demand curve for any factor of production.",
+  "options": [],
+  "modelAnswer": "The marginal revenue productivity (MRP) theory states that, in a perfectly competitive market, the price (reward) of a factor of production is determined by, and equal to, its marginal revenue product.\n\nKey terms:\n- Marginal physical product (MPP): the extra output from employing one more unit of the factor, other factors fixed.\n- Marginal revenue product (MRP) = MPP × MR (in perfect competition MR = price, so MRP = MPP × P, also called the value of marginal product).\n\nThe rule: a profit-maximising firm employs a factor up to the point where MRP = the factor's price (e.g. wage = MRP of labour). If MRP > wage, hiring more workers adds to profit; if MRP < wage, the last worker costs more than he adds.\n\nAssumptions: perfect competition in factor and product markets; factors are homogeneous and perfectly mobile; the law of diminishing returns applies; firms maximise profit; full employment; perfect knowledge.\n\nDeriving the factor demand curve:\nBecause of diminishing returns, MPP falls as more units of the factor are employed, so MRP also falls. Example (P = ₦10):\nWorkers 1: MPP 10, MRP ₦100\nWorkers 2: MPP 8, MRP ₦80\nWorkers 3: MPP 6, MRP ₦60\nWorkers 4: MPP 4, MRP ₦40\nIf the wage is ₦80 the firm hires 2 workers; at ₦60, 3 workers; at ₦40, 4 workers.\n\nPlot MRP (and wage) on the vertical axis and number of workers on the horizontal axis. The downward-sloping portion of the MRP curve shows how many units are demanded at each price, so the MRP curve is the firm's demand curve for the factor. The market demand curve is the horizontal sum of all firms' MRP curves.\n\nCriticisms: perfect competition rarely exists; factors are not homogeneous or perfectly mobile; MPP of one factor is hard to isolate; it ignores trade unions, government wage laws and the supply side; it explains demand but not the full price of a factor."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Government Intervention",
+  "type": "Essay",
+  "questionNumber": "1b",
+  "question": "(b) With the use of good examples, briefly explain what is meant by government intervention.",
+  "options": [],
+  "modelAnswer": "Government intervention is the action taken by government to influence or regulate economic activities (the working of the price mechanism) in order to correct market failure, protect consumers and producers, and achieve social and economic goals.\n\nForms and examples:\n1. Price control: maximum (ceiling) prices to protect consumers, e.g. controlled prices of petrol; minimum (floor) prices to protect producers or workers, e.g. the national minimum wage and guaranteed prices for farm produce.\n2. Taxes and subsidies: taxes on harmful goods (excise duty on tobacco and alcohol); subsidies on fertiliser or (formerly) petrol.\n3. Direct provision of public goods and merit goods: roads, defence, street lights, public schools and hospitals.\n4. Regulation and legislation: environmental laws against pollution, food and drug control by NAFDAC, competition rules against monopolies, standards by SON.\n5. Nationalisation and state enterprises: government ownership of key industries (e.g. NNPC formerly).\n6. Rationing and quotas: import quotas and bans to protect local industries.\n7. Income redistribution: progressive taxation, welfare payments and social intervention programmes (e.g. N-Power, conditional cash transfers).\n\nReasons: to correct market failure (externalities, public goods, monopoly power, information gaps), to ensure equity, to stabilise prices and to protect local industry."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Basic Economic Principles",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "With the aid of adequate examples and diagrams, briefly explain the following:\n(a) Private costs and external costs;\n(b) Economies of scale and economies of scope;\n(c) Private goods and public goods;\n(d) Elastic supply and inelastic supply;\n(e) Perfectly elastic demand curve and kinked demand curve.",
+  "options": [],
+  "modelAnswer": "(a) Private costs are the costs borne directly by the producer or consumer who undertakes an activity, e.g. a factory's spending on raw materials, wages and fuel. External costs (negative externalities) are costs imposed on third parties who are not part of the transaction and are not compensated, e.g. pollution from the factory harming nearby residents' health. Social cost = private cost + external cost. Diagram: marginal social cost (MSC) curve lies above the marginal private cost (MPC) curve; the market overproduces (output where MPC = demand exceeds the socially optimal output where MSC = demand).\n\n(b) Economies of scale are the cost advantages (falling long-run average cost) a firm gets by increasing the scale of production of a product, e.g. bulk buying, specialisation, cheaper borrowing, technical economies. Diagram: the downward-sloping part of the U-shaped long-run average cost curve. Economies of scope are cost savings from producing a range of different products together rather than separately, using shared inputs, e.g. a bank selling loans, insurance and investments through the same branches, or a farm producing both crops and livestock.\n\n(c) Private goods are rival (one person's use reduces what is left for others) and excludable (non-payers can be prevented from using them), e.g. food, clothes, a car; they are provided through the market. Public goods are non-rival and non-excludable, e.g. national defence, street lighting, lighthouses; because of the free-rider problem the market will not supply them, so government provides them.\n\n(d) Supply is elastic when quantity supplied changes by a greater proportion than price (Es > 1), e.g. manufactured goods where output can be increased quickly; the supply curve is relatively flat. Supply is inelastic when quantity supplied changes by a smaller proportion than price (Es < 1), e.g. agricultural produce in the short run, or land; the supply curve is steep.\n\n(e) A perfectly elastic demand curve is horizontal: at the ruling price the firm can sell any quantity, but at a slightly higher price demand falls to zero (Ed = ∞). It is the demand curve facing a firm in perfect competition. A kinked demand curve applies to oligopoly: it has a kink at the current price. Above the price, demand is elastic (rivals will not follow a price rise, so the firm loses many customers); below it, demand is inelastic (rivals match price cuts, so the firm gains little). It explains why prices in oligopoly tend to be rigid (sticky). The MR curve has a vertical gap below the kink."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "National Income Accounting",
+  "type": "Essay",
+  "questionNumber": "3a",
+  "question": "(a) Briefly explain the term national income.",
+  "options": [],
+  "modelAnswer": "National income is the total money value of all final goods and services produced by the residents (citizens and resources) of a country in a given period, usually one year, after allowing for depreciation and including net income from abroad. Strictly it is Net National Product at factor cost: NNP = GNP − depreciation, and national income = NNP at market prices − indirect taxes + subsidies."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "National Income Accounting",
+  "type": "Essay",
+  "questionNumber": "3b",
+  "question": "(b) List and explain the THREE major ways of measuring national income.",
+  "options": [],
+  "modelAnswer": "1. Output (product, value-added) method: adds up the market value of all final goods and services produced by every sector (agriculture, industry, services) in the year. To avoid double counting, only final goods or the value added at each stage of production are counted. Then add net income from abroad.\n\n2. Income method: adds up all incomes earned by the factors of production for producing the year's output: wages and salaries (labour), rent (land), interest (capital) and profits (entrepreneurs), including undistributed profits. Transfer payments (pensions, gifts, unemployment benefits) are excluded because they are not payments for production.\n\n3. Expenditure method: adds up total spending on final goods and services: consumption (C) + investment (I) + government spending (G) + net exports (X − M). Adjust from market prices to factor cost by subtracting indirect taxes and adding subsidies.\n\nIn theory all three methods give the same figure: national output = national income = national expenditure."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "National Income Accounting",
+  "type": "Essay",
+  "questionNumber": "3c",
+  "question": "(c) Identify any SIX problems arising from national income measurement.",
+  "options": [],
+  "modelAnswer": "1. Inadequate and unreliable statistical data, especially in developing countries.\n2. Double counting: the risk of counting intermediate goods more than once.\n3. Large subsistence and non-monetised sector: farm produce consumed by farmers themselves is hard to value.\n4. The informal sector and illegal activities (hidden economy) are not recorded.\n5. Illiteracy: many producers keep no records of output or income.\n6. Difficulty in valuing government services, which are not sold at market prices.\n7. Treatment of depreciation: estimating it accurately is difficult.\n8. Changes in prices (inflation) distort comparisons over time; real values must be calculated.\n9. Treatment of transfer payments and of income of foreigners and citizens abroad.\n10. Unpaid services, such as housework, are excluded.\n11. Inadequate trained personnel and funding for statistics agencies."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Theory of National Income Determination",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "Discuss the following economic concepts and their effects on the economy of any nation:\n(a) Aggregate demand;\n(b) Aggregate supply;\n(c) Multiplier effect;\n(d) Consumption expenditure;\n(e) Indirect taxation.",
+  "options": [],
+  "modelAnswer": "(a) Aggregate demand (AD) is the total planned spending on goods and services in an economy at a given price level: AD = C + I + G + (X − M). Effects: rising AD increases output, income and employment (in a recession) but causes demand-pull inflation if the economy is near full employment; falling AD causes recession and unemployment.\n\n(b) Aggregate supply (AS) is the total quantity of goods and services firms are willing and able to produce at each price level. Effects: an increase in AS (from better technology, more investment, lower costs) raises output and employment and lowers prices; a fall in AS (e.g. higher fuel costs, insecurity) causes cost-push inflation and lower output (stagflation).\n\n(c) The multiplier effect: an initial change in an injection (investment, government spending or exports) causes a larger final change in national income, because each person's spending becomes another person's income. Multiplier k = 1/(1 − MPC) = 1/MPS. E.g. if MPC = 0.8, k = 5, so a ₦10bn rise in investment raises national income by ₦50bn. Effects: it makes government spending powerful for fighting recession, but it also magnifies downturns.\n\n(d) Consumption expenditure is the spending by households on goods and services; it depends mainly on disposable income (consumption function C = a + bY), plus wealth, interest rates, prices and expectations. It is the largest part of AD. Effects: high consumption stimulates production and employment; but very high consumption means low savings, which can limit investment and growth.\n\n(e) Indirect taxation is tax on goods and services, collected from producers or sellers but passed on to consumers through higher prices, e.g. VAT, excise duties and import duties. Effects: raises government revenue; increases prices and can cause inflation; reduces consumption of taxed goods (useful for discouraging harmful goods); is regressive because the poor pay a larger share of their income; protects local industries (import duties)."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Growth and Development",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Since the beginning of the present administration of the Nigerian government, there has been a policy shift from the oil sector to the agricultural sector. The aim is to achieve national food security. As a student of Economics,\n(a) Discuss the contributions of the agricultural sector to Nigerian economic development.\n(b) Briefly highlight some of the problems facing the agricultural sector in the country and how these problems can be solved.",
+  "options": [],
+  "modelAnswer": "(a) Contributions of agriculture:\n1. Provision of food for the growing population, ensuring food security.\n2. Employment: it employs a large share of Nigeria's labour force, especially in rural areas.\n3. Raw materials for industries: cotton for textiles, cocoa for beverages, palm oil, groundnuts, rubber, hides and skins.\n4. Foreign exchange earnings from exports of cocoa, sesame, cashew, rubber, ginger (agriculture was the main foreign exchange earner before oil).\n5. Contribution to GDP (a large share of national output).\n6. Government revenue through taxes and export duties.\n7. Market for industrial products: farmers buy fertilisers, tools and consumer goods.\n8. Capital formation: savings from agriculture can finance investment.\n9. Reduction of rural–urban migration by providing rural incomes.\n10. Diversification of the economy away from dependence on oil.\n\n(b) Problems and solutions:\n1. Inadequate finance and credit → provide cheap loans through the Bank of Agriculture and schemes such as the Anchor Borrowers' Programme; encourage cooperatives.\n2. Use of crude tools and traditional methods → mechanisation, tractor hire services, modern inputs.\n3. Land tenure system and fragmented holdings → land reform and easier access to land.\n4. Poor infrastructure (roads, storage, electricity) → build rural roads, storage and processing facilities.\n5. Pests, diseases and poor seeds → supply improved seeds, fertilisers and pesticides; research institutes.\n6. Insecurity and farmer–herder conflicts → better security, ranching policies.\n7. Inadequate extension services and illiteracy → train and employ more extension workers.\n8. Dependence on rainfall → irrigation schemes and river basin development.\n9. Price fluctuations and poor marketing → guaranteed minimum prices, commodity exchanges, storage to reduce post-harvest losses.\n10. Migration of youths to cities → make farming attractive through incentives and youth agricultural programmes."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Population",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "(a) Briefly explain the following concepts:\n(i) Optimum population;\n(ii) Population explosion;\n(iii) Terms of trade;\n(iv) Managed floating exchange rate;\n(v) Balance of payments.",
+  "options": [],
+  "modelAnswer": "(i) Optimum population: the size of population which, combined with the country's available resources (land, capital, technology), gives the maximum output (income) per head. Below it the country is underpopulated; above it, overpopulated.\n\n(ii) Population explosion: a very rapid and sudden increase in population, usually because the death rate falls sharply (better health care) while the birth rate remains high.\n\n(iii) Terms of trade: the rate at which a country's exports exchange for its imports, measured as (index of export prices ÷ index of import prices) × 100. An improvement means a unit of exports buys more imports.\n\n(iv) Managed floating exchange rate: a system in which the exchange rate is largely determined by demand and supply in the foreign exchange market, but the central bank intervenes from time to time (buying or selling currency) to prevent excessive fluctuations or to guide the rate (a 'dirty float').\n\n(v) Balance of payments: a systematic record of all economic transactions between the residents of a country and the rest of the world over a period, usually a year. It has the current account (visible and invisible trade, income, transfers), the capital and financial account, and the official reserves account."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Population",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) Explain any FIVE consequences of overpopulation.",
+  "options": [],
+  "modelAnswer": "1. Unemployment and underemployment: the labour force grows faster than jobs.\n2. Food shortage and malnutrition: food production cannot keep pace with demand.\n3. Pressure on social amenities: overcrowded schools, hospitals, housing and transport; slums develop.\n4. Low per capita income and poverty: national income is shared among too many people.\n5. Low savings and investment, because most income is spent on consumption.\n6. High dependency ratio: many children depend on a few working adults.\n7. Environmental degradation: deforestation, pollution, overgrazing and soil erosion.\n8. Increase in crime and social vices, such as armed robbery and prostitution, due to idleness and poverty.\n9. Rural–urban migration and congestion of cities.\n10. Balance of payments problems from increased food and goods imports."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "Stabilization Policies in Developing Countries",
+  "type": "Essay",
+  "questionNumber": "7a",
+  "question": "Recently, the rates of inflation and unemployment in Nigeria have consistently been on an upward trend. This has generated a serious concern for both the public and the private sectors. To address this, many economists have suggested alternating the use of monetary and fiscal policies, which is necessary to stabilize the economy.\n(a) What do you understand by monetary and fiscal policies, and how can they be used to stabilize the economy?",
+  "options": [],
+  "modelAnswer": "Monetary policy: the use of measures by the Central Bank (CBN) to regulate the supply of money, the cost of credit (interest rates) and the availability of credit, to achieve price stability, full employment and growth.\nTools: Monetary Policy Rate (MPR), open market operations, cash reserve ratio, liquidity ratio, moral suasion, selective credit controls.\n\nFiscal policy: the use of government revenue (taxation) and expenditure (and borrowing) to influence the level of economic activity.\nTools: tax rates, government spending, budget deficit or surplus, public borrowing.\n\nUsing them to stabilise the economy:\nTo fight inflation (contractionary policy):\n- Monetary: raise the MPR and interest rates, sell government securities (OMO), raise reserve requirements → less credit and spending.\n- Fiscal: cut government spending, raise taxes, run a budget surplus → lower aggregate demand.\n\nTo fight unemployment/recession (expansionary policy):\n- Monetary: lower interest rates, buy securities, reduce reserve ratios → more lending and investment.\n- Fiscal: increase government spending on infrastructure and job programmes, cut taxes, run a deficit → higher aggregate demand, output and jobs.\n\nBecause tackling one problem can worsen the other (the Phillips curve trade-off), the two policies must be coordinated and used alternately, e.g. tight monetary policy to curb inflation alongside targeted fiscal spending to create jobs; supply-side measures (power, roads, agriculture) help reduce both."
+ },
+ {
+  "subject": "Economics",
+  "year": 2022,
+  "category": "International Economic Institutions",
+  "type": "Essay",
+  "questionNumber": "7b",
+  "question": "(b) Distinguish between Foreign Direct Investment and Foreign Portfolio Investment in the light of increasing globalization.",
+  "options": [],
+  "modelAnswer": "Foreign Direct Investment (FDI) | Foreign Portfolio Investment (FPI)\n1. Investment by foreigners in physical productive assets (factories, plants, mines, businesses) in another country | Investment by foreigners in financial assets (shares, bonds, treasury bills) of another country\n2. The investor gains a lasting interest and significant control or management of the enterprise (usually 10% or more ownership) | The investor has no control over management; a passive investor\n3. Long-term in nature | Usually short-term\n4. Stable; difficult to withdraw quickly | Volatile ('hot money'); can be withdrawn quickly, causing sharp exchange-rate and stock-market swings\n5. Brings technology, managerial skills, jobs and infrastructure | Mainly brings capital/liquidity to financial markets\n6. Example: a multinational building a car assembly plant in Nigeria | Example: a foreign fund buying Nigerian bank shares or FGN bonds\n\nWith increasing globalisation, capital moves more freely across borders: FDI supports long-term growth and industrialisation, while FPI deepens capital markets but makes developing economies more exposed to sudden capital flight."
+ }
+]

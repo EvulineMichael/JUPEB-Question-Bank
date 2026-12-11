@@ -1,0 +1,68 @@
+[
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "Theory of Consumer Behavior",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "(a) What is an indifference curve?\n(b) How can you relate it to an indifference map?",
+  "options": [],
+  "modelAnswer": "(a) An indifference curve is a curve showing the different combinations of two goods that give a consumer the same level of satisfaction (utility), so the consumer is indifferent between them.\nFeatures: it slopes downward from left to right (to have more of one good, the consumer must give up some of the other); it is convex to the origin (diminishing marginal rate of substitution); two indifference curves never intersect; a higher curve represents a higher level of satisfaction.\nThe slope of the curve is the marginal rate of substitution (MRS) of X for Y.\n\n(b) An indifference map is a set (family) of indifference curves for the same consumer, drawn on one diagram, each representing a different level of satisfaction (IC₁, IC₂, IC₃ …). Curves further from the origin show higher satisfaction because they contain more of both goods. The single indifference curve is one member of the map. Combined with the budget (price) line, the map shows the consumer's equilibrium: the point where the budget line is tangent to the highest attainable indifference curve (MRS = Px/Py)."
+ },
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "Theory of the Firm",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "Distinguish between the law of diminishing returns and the law of returns to scale.",
+  "options": [],
+  "modelAnswer": "Law of diminishing returns (law of variable proportions) | Law of returns to scale\n1. Applies to the short run | Applies to the long run\n2. At least one factor is fixed (e.g. land, capital); only one factor (e.g. labour) is varied | All factors are varied in the same proportion (the scale of the firm changes)\n3. States that as more units of a variable factor are added to fixed factors, the marginal product eventually falls | Describes what happens to output when all inputs are increased by the same proportion\n4. Concerned with changing factor proportions | Factor proportions stay the same\n5. Has three stages: increasing, diminishing and negative returns to the variable factor | Has three possibilities: increasing returns to scale (output rises by a greater proportion), constant returns (same proportion) and decreasing returns (smaller proportion)\n6. Explains the shape of short-run cost curves (rising MC) | Explains the shape of the long-run average cost curve (economies and diseconomies of scale)"
+ },
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "Theory of National Income Determination",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "In a closed economy, net investment expenditure is at the rate of ₦1000m. APC = MPC = 0.8 of disposable income. There is no government activity.\n(a) Calculate the equilibrium level of national income.\n(b) What would be the effect of increasing the rate of investment by 50%?\n(c) An income tax of ₦500m per annum was introduced and this is accompanied by government expenditure of ₦500m per annum. What is the new equilibrium level of national income, assuming that APS, MPS and the level of investment remain unchanged?",
+  "options": [],
+  "modelAnswer": "Since APC = MPC = 0.8, there is no autonomous consumption: C = 0.8Yd. MPS = 0.2.\n\n(a) Equilibrium: Y = C + I\nY = 0.8Y + 1000\n0.2Y = 1000\nY = ₦5000m.\n(Multiplier k = 1/(1 − MPC) = 1/0.2 = 5; Y = 5 × 1000.)\n\n(b) Investment rises by 50%: I = 1000 × 1.5 = ₦1500m.\nY = 0.8Y + 1500 → 0.2Y = 1500 → Y = ₦7500m.\nNational income rises by ₦2500m (ΔY = k × ΔI = 5 × 500).\n\n(c) With tax T = 500 and government spending G = 500 (investment back at ₦1000m):\nYd = Y − T, C = 0.8(Y − 500).\nY = 0.8(Y − 500) + 1000 + 500\nY = 0.8Y − 400 + 1500\n0.2Y = 1100\nY = ₦5500m.\nNational income rises by ₦500m from ₦5000m, exactly equal to the increase in G: the balanced budget multiplier is 1."
+ },
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "The Price System",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "(a) Market survey shows that the quantity of commodity X and the price of commodity Y for the month of April 2022 were 90 units and ₦120 respectively. This is different from the May survey of 301 units and ₦180 respectively. Determine the cross elasticity of demand of commodity X and their relationship.\n(b) Define the concept of price elasticity of demand.",
+  "options": [],
+  "modelAnswer": "(a) Cross elasticity of demand = (% change in quantity demanded of X) ÷ (% change in price of Y).\nChange in Qx = 301 − 90 = 211; % change = 211/90 × 100 = 234.4%.\nChange in Py = 180 − 120 = 60; % change = 60/120 × 100 = 50%.\nExy = 234.4/50 = 4.69 (≈ 4.7).\n\nThe cross elasticity is positive: when the price of Y rose, the demand for X increased. So X and Y are substitutes (competitive demand). Its high value shows they are close substitutes.\n\n(b) Price elasticity of demand is the degree of responsiveness of the quantity demanded of a commodity to a change in its own price. It is measured as:\nPED = % change in quantity demanded ÷ % change in price.\nDemand is elastic if PED > 1, inelastic if PED < 1, and unitary if PED = 1."
+ },
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "Theory of Consumer Behavior",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "(a) What is scale of preference?\n(b) Discuss how consumers and producers maximize utility.",
+  "options": [],
+  "modelAnswer": "(a) A scale of preference is a list of a person's (or firm's or government's) wants arranged in order of importance or priority, from the most pressing to the least. Because resources are limited, the individual satisfies the wants at the top first; the wants left unsatisfied are the opportunity cost.\n\n(b) Consumers maximise utility (satisfaction):\n1. By following their scale of preference, spending first on the most important wants.\n2. By the equi-marginal principle: the consumer is in equilibrium when the marginal utility per naira is the same for all goods, MUx/Px = MUy/Py = …, and all income is spent.\n3. With one good: buying up to the point where MU = price (law of diminishing marginal utility).\n4. In indifference-curve analysis: at the point where the budget line is tangent to the highest indifference curve (MRS = Px/Py).\n\nProducers maximise their objective (profit):\n1. They produce the output where marginal cost = marginal revenue (MC = MR), with MC rising.\n2. They combine factors so that the marginal product per naira is equal for all factors (MPa/Pa = MPb/Pb), producing at least cost.\n3. They employ each factor up to where its marginal revenue product equals its price.\n4. They use their own scale of preference for what to produce, choosing the most profitable lines."
+ },
+ {
+  "subject": "Economics",
+  "year": 2024,
+  "paper": "Paper I",
+  "category": "Tools and Methods of Economic Analysis",
+  "type": "Essay",
+  "questionNumber": "6",
+  "question": "Compute the mean, variance, standard deviation and the range of the following observations: 9, 12, 8, 10, 16.",
+  "options": [],
+  "modelAnswer": "n = 5, Σx = 9 + 12 + 8 + 10 + 16 = 55.\n\nMean x̄ = 55/5 = 11.\n\nDeviations (x − 11): −2, 1, −3, −1, 5.\nSquares: 4, 1, 9, 1, 25. Σ(x − x̄)² = 40.\n\nVariance = Σ(x − x̄)²/n = 40/5 = 8.\nStandard deviation = √8 = 2.83.\n(If the sample formula with n − 1 is used: variance = 40/4 = 10, standard deviation = 3.16.)\n\nRange = highest − lowest = 16 − 8 = 8."
+ }
+]

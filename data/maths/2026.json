@@ -1,0 +1,222 @@
+[
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Matrices",
+    "type": "Essay",
+    "questionNumber": "1a",
+    "question": "(a) Given that C = (2k  −2; 3  k), where k is a real number, find the determinant of C, hence find C⁻¹, leaving your answer in terms of k. [5 Marks]",
+    "options": [],
+    "modelAnswer": "det C = (2k)(k) − (−2)(3) = 2k² + 6.\nSince 2k² + 6 > 0 for every real k, C always has an inverse.\nC⁻¹ = (1/det C) × adj C = 1/(2k² + 6) × (k  2; −3  2k)\ni.e. C⁻¹ = ( k/(2k²+6)   2/(2k²+6) ; −3/(2k²+6)   2k/(2k²+6) )."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Matrices",
+    "type": "Essay",
+    "questionNumber": "1b",
+    "question": "(b) Given the matrix A = (6  −2; −4  1) and I is the 2×2 identity matrix, prove that A² = 7A + 2I. [5 Marks]",
+    "options": [],
+    "modelAnswer": "A² = (6  −2; −4  1)(6  −2; −4  1)\nRow 1: 6(6) + (−2)(−4) = 44;  6(−2) + (−2)(1) = −14\nRow 2: (−4)(6) + 1(−4) = −28;  (−4)(−2) + 1(1) = 9\nA² = (44  −14; −28  9)\n7A + 2I = (42  −14; −28  7) + (2  0; 0  2) = (44  −14; −28  9)\nThe two matrices are equal, so A² = 7A + 2I. (This is the Cayley–Hamilton result: trace A = 7, det A = 6 − 8 = −2, so A² − 7A − 2I = 0.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Polynomials",
+    "type": "Essay",
+    "questionNumber": "1c",
+    "question": "(c) The cubic polynomial f(x) is defined by f(x) = 4x³ − 7x − 3. Use the theory of quadratic equations to obtain the minimum value of the quotient q(x) when f(x) is divided by (x − 2). [5 Marks]",
+    "options": [],
+    "modelAnswer": "Divide 4x³ + 0x² − 7x − 3 by (x − 2) (synthetic division with 2):\nCoefficients 4, 0, −7, −3 → bring down 4; 4×2 = 8 → 8; 8×2 = 16 → 9; 9×2 = 18 → 15.\nSo q(x) = 4x² + 8x + 9 and the remainder is 15 (check: f(2) = 32 − 14 − 3 = 15).\nq(x) is a quadratic with a = 4 > 0, so it has a minimum at x = −b/2a = −8/8 = −1.\nCompleting the square: q(x) = 4(x + 1)² + 5.\nMinimum value of q(x) = 5 (when x = −1)."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Sequences and Series",
+    "type": "Essay",
+    "questionNumber": "2a",
+    "question": "(a) The sum of the first ten terms of an arithmetic progression is 400 and the sum of the next ten terms is 1000. What is the first term and the common difference? [5 Marks]",
+    "options": [],
+    "modelAnswer": "S₁₀ = (10/2)(2a + 9d) = 400 → 2a + 9d = 80 ...(i)\nThe first twenty terms add up to 400 + 1000 = 1400:\nS₂₀ = (20/2)(2a + 19d) = 1400 → 2a + 19d = 140 ...(ii)\n(ii) − (i): 10d = 60 → d = 6\nFrom (i): 2a + 54 = 80 → a = 13\nFirst term = 13, common difference = 6."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Binomial Theorem",
+    "type": "Essay",
+    "questionNumber": "2b",
+    "question": "(b) Find the term independent of x in the expansion of (2x² + 1/x)⁹. [5 Marks]",
+    "options": [],
+    "modelAnswer": "General term: T(r+1) = ⁹Cᵣ (2x²)⁹⁻ʳ (1/x)ʳ = ⁹Cᵣ · 2⁹⁻ʳ · x^(18 − 2r − r) = ⁹Cᵣ · 2⁹⁻ʳ · x^(18 − 3r)\nIndependent of x: 18 − 3r = 0 → r = 6 (the 7th term).\nTerm = ⁹C₆ × 2³ = 84 × 8 = 672."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Trigonometry",
+    "type": "Essay",
+    "questionNumber": "2c",
+    "question": "(c) Solve the equation 4sin²x + 8cos x − 7 = 0 for 0° ≤ x ≤ 360°. [5 Marks]",
+    "options": [],
+    "modelAnswer": "Use sin²x = 1 − cos²x:\n4(1 − cos²x) + 8cos x − 7 = 0 → −4cos²x + 8cos x − 3 = 0 → 4cos²x − 8cos x + 3 = 0\n(2cos x − 1)(2cos x − 3) = 0\ncos x = 1/2 or cos x = 3/2 (impossible, since −1 ≤ cos x ≤ 1)\ncos x = 1/2 → x = 60° or x = 360° − 60° = 300°.\nx = 60°, 300°."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Limits and Continuity",
+    "type": "Essay",
+    "questionNumber": "3a",
+    "question": "(a) Evaluate the following:\ni. lim(x→0) x(1 + x)/(1 − x²) [3 Marks]\nii. lim(x→∞) (2x² + 1)/((2 − x)(2 + x)) [2 Marks]",
+    "options": [],
+    "modelAnswer": "(i) 1 − x² = (1 − x)(1 + x), so x(1 + x)/(1 − x²) = x/(1 − x) for x ≠ −1.\nlim(x→0) x/(1 − x) = 0/1 = 0.\n(ii) (2 − x)(2 + x) = 4 − x². Divide top and bottom by x²:\n(2 + 1/x²)/(4/x² − 1) → (2 + 0)/(0 − 1) = −2 as x → ∞.\nLimit = −2."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Integration",
+    "type": "Essay",
+    "questionNumber": "3b",
+    "question": "(b) If ∫₋₁ᵐ (6x − 5) dx = 4, find the positive value of m. [5 Marks]",
+    "options": [],
+    "modelAnswer": "∫(6x − 5)dx = 3x² − 5x\n[3x² − 5x] from −1 to m = (3m² − 5m) − (3 + 5) = 3m² − 5m − 8\n3m² − 5m − 8 = 4 → 3m² − 5m − 12 = 0 → (3m + 4)(m − 3) = 0\nm = 3 or m = −4/3. The positive value is m = 3."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "First Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "3c",
+    "question": "(c) Solve dy/dx + (1/x)y = sin x. [5 Marks]",
+    "options": [],
+    "modelAnswer": "This is linear: dy/dx + P(x)y = Q(x) with P = 1/x, Q = sin x.\nIntegrating factor = e^(∫1/x dx) = e^(ln x) = x.\nMultiply through: x dy/dx + y = x sin x → d(xy)/dx = x sin x\nIntegrate by parts: ∫x sin x dx = −x cos x + ∫cos x dx = −x cos x + sin x + C\nxy = −x cos x + sin x + C\ny = −cos x + (sin x)/x + C/x."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Partial Fractions",
+    "type": "Essay",
+    "questionNumber": "4a",
+    "question": "(a) Evaluate ∫ (3x + 1)/((x + 1)²(x − 2)) dx. [4 Marks]",
+    "options": [],
+    "modelAnswer": "Let (3x + 1)/((x + 1)²(x − 2)) = A/(x + 1) + B/(x + 1)² + C/(x − 2)\n3x + 1 = A(x + 1)(x − 2) + B(x − 2) + C(x + 1)²\nx = 2: 7 = 9C → C = 7/9\nx = −1: −2 = −3B → B = 2/3\nx² coefficients: 0 = A + C → A = −7/9\n∫ = −(7/9)ln|x + 1| − (2/3)·1/(x + 1) + (7/9)ln|x − 2| + K\n= (7/9)ln|(x − 2)/(x + 1)| − 2/(3(x + 1)) + K."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Maclaurin and Taylor Series",
+    "type": "Essay",
+    "questionNumber": "4b",
+    "question": "(b) Expand sin 2x as a series as far as the 7th term. [7 Marks]",
+    "options": [],
+    "modelAnswer": "sin θ = θ − θ³/3! + θ⁵/5! − θ⁷/7! + θ⁹/9! − θ¹¹/11! + θ¹³/13! − ...\nPut θ = 2x:\n1st: 2x\n2nd: −(2x)³/6 = −4x³/3\n3rd: (2x)⁵/120 = 4x⁵/15\n4th: −(2x)⁷/5040 = −8x⁷/315\n5th: (2x)⁹/362880 = 4x⁹/2835\n6th: −(2x)¹¹/39916800 = −8x¹¹/155925\n7th: (2x)¹³/6227020800 = 8x¹³/6081075\nsin 2x = 2x − 4x³/3 + 4x⁵/15 − 8x⁷/315 + 4x⁹/2835 − 8x¹¹/155925 + 8x¹³/6081075 − ...\n(Note: if the examiner counts terms including the zero even-power terms, the first 7 terms are 2x − 4x³/3 + 4x⁵/15 − 8x⁷/315.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Second Order Differential Equations",
+    "type": "Essay",
+    "questionNumber": "4c",
+    "question": "(c) Solve y'' + 2y' + 4y = 0, y = y(t). [4 Marks]",
+    "options": [],
+    "modelAnswer": "Auxiliary equation: m² + 2m + 4 = 0\nm = [−2 ± √(4 − 16)]/2 = (−2 ± √−12)/2 = −1 ± i√3\nComplex roots α ± iβ with α = −1, β = √3, so\ny(t) = e^(−t)[A cos(√3 t) + B sin(√3 t)], where A and B are arbitrary constants."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Combinatorics",
+    "type": "Essay",
+    "questionNumber": "5a",
+    "question": "(a) Simplify ᵖ⁺¹C₄ − ᵖ⁻¹C₄. [5 Marks]",
+    "options": [],
+    "modelAnswer": "ⁿC₄ = n(n − 1)(n − 2)(n − 3)/24\nᵖ⁺¹C₄ = (p + 1)p(p − 1)(p − 2)/24\nᵖ⁻¹C₄ = (p − 1)(p − 2)(p − 3)(p − 4)/24\nDifference = (p − 1)(p − 2)[(p + 1)p − (p − 3)(p − 4)]/24\n= (p − 1)(p − 2)[p² + p − p² + 7p − 12]/24\n= (p − 1)(p − 2)(8p − 12)/24\n= (p − 1)(p − 2)(2p − 3)/6."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Measures of Dispersion",
+    "type": "Essay",
+    "questionNumber": "5b",
+    "question": "(b) The deviations of some numbers from 85 are −6, −4, −2, 1, 2, 3, 4, 5 and 8. Find, correct to 2 decimal places, the:\n(i) mean [4 Marks]\n(ii) variance. [6 Marks]",
+    "options": [],
+    "modelAnswer": "Assumed mean A = 85, n = 9.\nΣd = −6 − 4 − 2 + 1 + 2 + 3 + 4 + 5 + 8 = 11\n(i) Mean = A + Σd/n = 85 + 11/9 = 85 + 1.222 = 86.22\n(ii) Σd² = 36 + 16 + 4 + 1 + 4 + 9 + 16 + 25 + 64 = 175\nVariance = Σd²/n − (Σd/n)² = 175/9 − (11/9)² = 19.444 − 1.494 = 17.95\n(Deviations from an assumed mean do not change the variance.)"
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Correlation and Regression",
+    "type": "Essay",
+    "questionNumber": "6a",
+    "question": "(a)(i) Use Spearman's rank correlation coefficient to calculate the relationship between the scores of 5 students in Mathematics and Physics tests. [5 Marks]\nMaths (x): 2, 3, 6, 4, 7\nPhysics (y): 9, 6, 8, 2, 5\n(ii) Give an interpretation of your result. [1 Mark]",
+    "options": [],
+    "modelAnswer": "(i) Rank each set (1 = lowest):\nx: 2, 3, 6, 4, 7 → ranks 1, 2, 4, 3, 5\ny: 9, 6, 8, 2, 5 → ranks 5, 3, 4, 1, 2\nd = Rx − Ry: −4, −1, 0, 2, 3\nd²: 16, 1, 0, 4, 9 → Σd² = 30\nρ = 1 − 6Σd²/(n(n² − 1)) = 1 − 180/(5 × 24) = 1 − 1.5 = −0.5\n(ii) ρ = −0.5 is a moderate negative correlation: students who rank higher in Mathematics tend to rank lower in Physics, but the relationship is not strong."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Probability",
+    "type": "Essay",
+    "questionNumber": "6b",
+    "question": "(b) Plastic clothes pegs are made in various colours. The number of white pegs may be modelled by a binomial distribution with p = 0.2. The contents of packets of 50 pegs of mixed colours may be considered random samples. Determine the probability that a packet contains:\n(i) less than or equal to 15 white pegs; [3 Marks]\n(ii) exactly 7 white pegs. [3 Marks]",
+    "options": [],
+    "modelAnswer": "X ~ B(50, 0.2): mean np = 10, variance npq = 8.\n(i) P(X ≤ 15) = Σ (k = 0 to 15) ⁵⁰Cₖ(0.2)ᵏ(0.8)⁵⁰⁻ᵏ ≈ 0.969 (from binomial tables).\n(Using the normal approximation with continuity correction: z = (15.5 − 10)/√8 = 1.94, P ≈ 0.974.)\n(ii) P(X = 7) = ⁵⁰C₇(0.2)⁷(0.8)⁴³ = 99 884 400 × 1.28 × 10⁻⁵ × 6.80 × 10⁻⁵ ≈ 0.0870."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Probability",
+    "type": "Essay",
+    "questionNumber": "6c",
+    "question": "(c) Samsung and Johnson regularly play each other at darts. The probability that Johnson wins any game is 0.3, and the outcome of each game is independent of every other game. Find the probability that, in a match of 15 games, Samsung wins exactly 8 games. [3 Marks]",
+    "options": [],
+    "modelAnswer": "P(Samsung wins a game) = 1 − 0.3 = 0.7. Let X = number of games Samsung wins, X ~ B(15, 0.7).\nP(X = 8) = ¹⁵C₈(0.7)⁸(0.3)⁷ = 6435 × 0.057648 × 0.0002187 ≈ 0.0811."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Essay",
+    "questionNumber": "6c-mech",
+    "question": "(MAT 004) A particle moves towards a centre of attraction, starting from rest at a distance α from the centre. If its velocity at any distance r from the centre varies as √((α² − r²)/r²), show that its acceleration is −k²α²/r³, where k is the constant of proportionality. [5 Marks]\n(The part before this one, about a car's speed rising from 5 m/s to 9 m/s, was not readable on the paper.)",
+    "options": [],
+    "modelAnswer": "v = k√((α² − r²)/r²), so v² = k²(α² − r²)/r² = k²(α²/r² − 1).\nAcceleration a = dv/dt = (dv/dr)(dr/dt) = v dv/dr = (1/2) d(v²)/dr.\nd(v²)/dr = k² × α² × (−2/r³) = −2k²α²/r³\na = (1/2)(−2k²α²/r³) = −k²α²/r³.\nThe negative sign shows the acceleration is directed towards the centre (r decreasing). Hence shown."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Equilibrium of Rigid Bodies",
+    "type": "Essay",
+    "questionNumber": "7a",
+    "question": "(a) Define the term moment of a force. [2 Marks]",
+    "options": [],
+    "modelAnswer": "The moment of a force about a point is the turning effect of the force about that point. It equals the force multiplied by the perpendicular distance from the point to the line of action of the force (M = F × d), measured in newton-metres (Nm)."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Equilibrium of Rigid Bodies",
+    "type": "Essay",
+    "questionNumber": "7b",
+    "question": "(b) A uniform rod AB of mass 10 kg is hinged on a wall at end A. Find:\n(i) the force that must be applied perpendicular to the rod at end B to keep the rod horizontal; [5 Marks]\n(ii) the force that must be applied perpendicular to the rod at end B to keep the rod at an angle of 60° to the downward vertical through A. [4 Marks]",
+    "options": [],
+    "modelAnswer": "Let the rod have length 2a. Its weight W = 10g = 98 N (g = 9.8 m/s²) acts at the midpoint, a from A.\n(i) Rod horizontal; F at B is perpendicular to the rod (vertical). Moments about A (the hinge force has no moment about A):\nF × 2a = 98 × a → F = 49 N.\n(ii) The rod makes 60° with the downward vertical. The perpendicular distance from A to the line of action of the weight = a sin 60°. F at B is perpendicular to the rod, so its moment arm is 2a.\nF × 2a = 98 × a sin 60° → F = 49 sin 60° = 49 × 0.866 ≈ 42.4 N."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Vectors",
+    "type": "Essay",
+    "questionNumber": "7c",
+    "question": "(c) Find the vector equation of the line joining the points with position vectors 5i − 2j + 3k and 2i − 7j + 4k. [4 Marks]",
+    "options": [],
+    "modelAnswer": "a = 5i − 2j + 3k, b = 2i − 7j + 4k\nDirection: b − a = (2 − 5)i + (−7 + 2)j + (4 − 3)k = −3i − 5j + k\nr = a + λ(b − a)\nr = (5i − 2j + 3k) + λ(−3i − 5j + k), λ a real parameter\n(equivalently r = (5 − 3λ)i + (−2 − 5λ)j + (3 + λ)k)."
+  },
+  {
+    "subject": "Mathematics",
+    "year": 2026,
+    "category": "Kinematics",
+    "type": "Essay",
+    "questionNumber": "8",
+    "question": "A body moves in a straight line so that the distance s metres travelled after t seconds is given by s = t³ − 2t² + t.\n(a) Find the speed of the body at time t = 2 s. [4 Marks]\n(b) Find the times at which the body is at rest. [5 Marks]\n(c) What is the acceleration of the body at these times? [6 Marks]",
+    "options": [],
+    "modelAnswer": "(a) v = ds/dt = 3t² − 4t + 1\nAt t = 2: v = 12 − 8 + 1 = 5 m/s\n(b) At rest, v = 0: 3t² − 4t + 1 = 0 → (3t − 1)(t − 1) = 0 → t = 1/3 s or t = 1 s\n(c) a = dv/dt = 6t − 4\nAt t = 1/3 s: a = 2 − 4 = −2 m/s² (retardation of 2 m/s²)\nAt t = 1 s: a = 6 − 4 = 2 m/s²"
+  }
+]

@@ -6,7 +6,7 @@
     "category": "Electrochemistry",
     "type": "Essay",
     "questionNumber": "1",
-    "question": "Identify the following reactions as precipitation, neutralisation, redox, addition, or decomposition:\n(a) H₂SO₄(aq) + CuO(s) → CuSO₄(aq) + H₂O(l)\n(b) Mg(s) + I₂(g) → MgI₂(s)\n(c) BaCl₂(aq) + K₂SO₄(aq) → BaSO₄(s) + 2KCl(aq)\n(d) PbO₂(aq) + SO₂(g) → PbSO₄(s)\n(e) Pb(NO₃)₂(aq) + 2KI(aq) → 2KNO₃(aq) + PbI₂(s)",
+    "question": "Identify the following reactions as precipitation, neutralisation, redox, addition, or decomposition:\n(a) H₂SO₄(aq) + CuO(s) → CuSO₄(aq) + H₂O(l)\n(b) Mg(s) + I₂(g) → MgI₂(s)\n(c) BaCl₂(aq) + K₂SO₄(aq) → BaSO₄(s) + 2KCl(aq)\n(d) PbO₂(aq) + SO₂(g) → PbSO₄(s)\n(e) Pb(NO₃)₂(aq) + 2KI(aq) → 2KNO₃(aq) + PbI₂(s) [5 marks]",
     "options": [],
     "modelAnswer": "(a) Neutralisation: an acid (H₂SO₄) reacts with a basic oxide (CuO) to form a salt and water.\n\n(b) Redox: magnesium is oxidised (0 → +2) and iodine is reduced (0 → −1). Two elements join to form one compound, so it is also a combination (addition) reaction.\n\n(c) Precipitation: insoluble white barium sulphate (BaSO₄) forms from two solutions.\n\n(d) Redox: lead is reduced (+4 in PbO₂ → +2 in PbSO₄) and sulphur is oxidised (+4 in SO₂ → +6 in PbSO₄). It is also a combination (addition) reaction.\nNote: the paper prints PbO₂(aq); lead(IV) oxide is an insoluble solid, PbO₂(s).\n\n(e) Precipitation: insoluble yellow lead(II) iodide (PbI₂) forms from two solutions.\n\nNone of the five reactions is a decomposition."
   },
@@ -17,7 +17,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "2",
-    "question": "List five uses of compounds of group 2 elements of the periodic table.",
+    "question": "List five uses of compounds of group 2 elements of the periodic table. [5 marks]",
     "options": [],
     "modelAnswer": "Any five:\n1. Calcium trioxocarbonate(IV) (limestone, CaCO₃) is used in making cement, glass and quicklime, and in the extraction of iron.\n2. Calcium oxide (quicklime, CaO) is used in making cement, as a drying agent, and to make slaked lime.\n3. Calcium hydroxide (slaked lime, Ca(OH)₂) is used to neutralise acidic soils, in whitewash and mortar, and in water treatment.\n4. Calcium sulphate (CaSO₄·½H₂O, plaster of Paris) is used for setting broken bones and making casts and moulds.\n5. Magnesium hydroxide (milk of magnesia, Mg(OH)₂) is used as an antacid to relieve indigestion.\n6. Magnesium sulphate (Epsom salt, MgSO₄·7H₂O) is used as a laxative.\n7. Barium sulphate (BaSO₄) is used as a 'barium meal' for X-ray imaging of the digestive tract.\n8. Anhydrous calcium chloride (CaCl₂) is used as a drying agent.\n9. Magnesium oxide (MgO) is used as a refractory lining in furnaces."
   },
@@ -28,7 +28,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": "3",
-    "question": "Classify each of the following statements as True or False:\n(a) A reaction occurring in a beaker is an example of an open system;\n(b) Non-metals are reducing agents;\n(c) A chemical equilibrium equation does not give information about the mechanism of a reaction;\n(d) The order of the strength of σ bond is p-p > s-p > s-s;\n(e) Electron affinity is directly proportional to the tendency of anion formation.",
+    "question": "Classify each of the following statements as True or False:\n(a) A reaction occurring in a beaker is an example of an open system;\n(b) Non-metals are reducing agents;\n(c) A chemical equilibrium equation does not give information about the mechanism of a reaction;\n(d) The order of the strength of σ bond is p-p > s-p > s-s;\n(e) Electron affinity is directly proportional to the tendency of anion formation. [5 marks]",
     "options": [],
     "modelAnswer": "(a) True. An open beaker can exchange both matter (e.g., escaping gases) and energy (heat) with its surroundings, so it is an open system.\n\n(b) False. Non-metals generally gain electrons, so they act as oxidising agents. (A few, such as carbon and hydrogen, can act as reducing agents.)\n\n(c) True. An equilibrium equation shows only the overall reactants and products and their proportions. It says nothing about the steps (mechanism) by which the reaction takes place.\n\n(d) True. The strength of a σ bond depends on the extent of orbital overlap. p orbitals are directional and overlap more effectively end-on than s orbitals, so the order of strength is p–p > s–p > s–s. (This is a general rule and has exceptions.)\n\n(e) True. The more energy an atom releases when it gains an electron (the higher its electron affinity), the greater its tendency to form a negative ion (anion)."
   },
@@ -39,7 +39,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "4",
-    "question": "Using an appropriate equation(s), explain why an aqueous solution of AlCl₃ is acidic to litmus paper.",
+    "question": "Using an appropriate equation(s), explain why an aqueous solution of AlCl₃ is acidic to litmus paper. [5 marks]",
     "options": [],
     "modelAnswer": "In water, Al³⁺ exists as the hydrated ion [Al(H₂O)₆]³⁺. The Al³⁺ ion is small and highly charged, so its charge density is very high. It strongly attracts electrons from the O–H bonds of the water molecules attached to it, weakening them, so a water ligand releases a proton (H⁺) to the solvent. This is hydrolysis:\n[Al(H₂O)₆]³⁺(aq) + H₂O(l) ⇌ [Al(H₂O)₅(OH)]²⁺(aq) + H₃O⁺(aq)\nOverall, the hydrolysis can be written as:\nAlCl₃(aq) + 3H₂O(l) ⇌ Al(OH)₃(s) + 3HCl(aq)\n\nThe H₃O⁺ (H⁺) ions produced make the solution acidic, so it turns blue litmus paper red."
   },
@@ -50,7 +50,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "5",
-    "question": "A 1.00 dm³ vessel contains oxygen gas at 25°C and a pressure of 4.05 x 10⁵ Pascals. Calculate the number of molecules of oxygen present in the vessel.",
+    "question": "A 1.00 dm³ vessel contains oxygen gas at 25°C and a pressure of 4.05 x 10⁵ Pascals. Calculate the number of molecules of oxygen present in the vessel. [5 marks]",
     "options": [],
     "modelAnswer": "V = 1.00 dm³ = 1.00 × 10⁻³ m³; T = 25 + 273 = 298 K; P = 4.05 × 10⁵ Pa.\n\nPV = nRT, so n = PV/RT\n= (4.05 × 10⁵ × 1.00 × 10⁻³)/(8.314 × 298)\n= 405/2477.6\n= 0.163 mol.\n\nNumber of molecules = n × Nₐ = 0.163 × 6.023 × 10²³ = 9.85 × 10²² molecules."
   },
@@ -61,7 +61,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": "6",
-    "question": "Give the shapes of the following species:\n(a) NH₃ (B) NH₄⁺ (c) BCl₃ (d) CO₂ (e) H₂O",
+    "question": "Give the shapes of the following species:\n(a) NH₃ (B) NH₄⁺ (c) BCl₃ (d) CO₂ (e) H₂O [5 marks]",
     "options": [],
     "modelAnswer": "(a) NH₃: trigonal pyramidal (3 bond pairs + 1 lone pair on N; bond angle about 107°).\n(b) NH₄⁺: tetrahedral (4 bond pairs, no lone pair; 109.5°).\n(c) BCl₃: trigonal planar (3 bond pairs, no lone pair on B; 120°).\n(d) CO₂: linear (two C=O double bonds, no lone pair on C; 180°).\n(e) H₂O: bent (V-shaped) (2 bond pairs + 2 lone pairs on O; about 104.5°)."
   },
@@ -94,7 +94,7 @@
     "category": "Kinetic Molecular Theory of Gases",
     "type": "Essay",
     "questionNumber": "8",
-    "question": "In a Victor Meyer experiment, 0.52g of an organic liquid of a molar mass 120g mol⁻¹ was vapourised at a temperature of 298K and pressure of 1.013 x10⁵ Nm⁻². What is the volume (cm³) of the air displaced? Given that the saturated vapour pressure of water at 298K is 2.32x10³ N m⁻².",
+    "question": "In a Victor Meyer experiment, 0.52g of an organic liquid of a molar mass 120g mol⁻¹ was vapourised at a temperature of 298K and pressure of 1.013 x10⁵ Nm⁻². What is the volume (cm³) of the air displaced? Given that the saturated vapour pressure of water at 298K is 2.32x10³ N m⁻². [5 marks]",
     "options": [],
     "modelAnswer": "The vapour displaces an equal amount (in moles) of air, which is collected over water at 298 K. Because the air is saturated with water vapour, its own pressure is the atmospheric pressure minus the saturated vapour pressure of water.\n\nMoles of liquid: n = 0.52/120 = 4.333 × 10⁻³ mol.\n\nPressure of dry air: P = 1.013 × 10⁵ − 2.32 × 10³ = 9.898 × 10⁴ N m⁻².\n\nPV = nRT, so V = nRT/P\n= (4.333 × 10⁻³ × 8.314 × 298)/(9.898 × 10⁴)\n= 10.736/(9.898 × 10⁴)\n= 1.085 × 10⁻⁴ m³.\n\nSince 1 m³ = 10⁶ cm³:\nV = 1.085 × 10⁻⁴ × 10⁶ = 108.5 cm³ (about 108 cm³)."
   },
@@ -105,7 +105,7 @@
     "category": "s-block elements",
     "type": "Essay",
     "questionNumber": "9",
-    "question": "When calcium was burnt in gas A, compound B was formed. The compound, B reacted with water to form gas C which turned red litmus paper to blue.\n(a) Identify A and B.\n(b) Write the equation for the reaction of: (i) calcium with A; (ii) B with water.",
+    "question": "When calcium was burnt in gas A, compound B was formed. The compound, B reacted with water to form gas C which turned red litmus paper to blue.\n(a) Identify A and B.\n(b) Write the equation for the reaction of: (i) calcium with A; (ii) B with water. [5 marks]",
     "options": [],
     "modelAnswer": "Gas C turns red litmus blue, so it is alkaline: C is ammonia (NH₃). Ammonia is formed when a nitride reacts with water, so B is calcium nitride and A is nitrogen.\n\n(a) A = nitrogen (N₂); B = calcium nitride (Ca₃N₂). (C = ammonia, NH₃.)\n\n(b)\n(i) Calcium burning in nitrogen: 3Ca(s) + N₂(g) → Ca₃N₂(s)\n(ii) Calcium nitride with water: Ca₃N₂(s) + 6H₂O(l) → 3Ca(OH)₂(aq) + 2NH₃(g)"
   },

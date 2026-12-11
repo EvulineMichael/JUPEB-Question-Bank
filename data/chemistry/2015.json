@@ -579,7 +579,7 @@
     "category": "Alkanes, Alkenes, Alkynes",
     "type": "Essay",
     "questionNumber": "2a",
-    "question": "Crude oil is the principal source of hydrocarbons. The following are examples of such hydrocarbons: ethane, propene, cyclohexene.\n\n(a) Give the structural formulae of the organic products in the following reactions.\n(i) The reaction of ethane with bromine in the presence of U.V. light.\n(ii) The reaction of HBr with butene.\n(iii) The reaction of cyclohexene with hydrogen bromide.\n\n(b) Write equations for the following reactions.\n(i) The complete combustion of propane.\n(ii) The action of steam on propane in the presence of a catalyst.\n(iii) The reaction of cyclohexene with hydrogen in the presence of a catalyst.",
+    "question": "Crude oil is the principal source of hydrocarbons. The following are examples of such hydrocarbons: ethane, propene, cyclohexene.\n\n(a) Give the structural formulae of the organic products in the following reactions.\n(i) The reaction of ethane with bromine in the presence of U.V. light.\n(ii) The reaction of HBr with butene.\n(iii) The reaction of cyclohexene with hydrogen bromide.\n\n(b) Write equations for the following reactions.\n(i) The complete combustion of propane.\n(ii) The action of steam on propane in the presence of a catalyst.\n(iii) The reaction of cyclohexene with hydrogen in the presence of a catalyst. [5 marks]",
     "image": {
         "src": "/images/questions/chemistry/2015/chem-2015-essay-2a.svg",
         "alt": "Structural formulas for ethane (CH₃CH₃), propene (CH₃CH=CH₂), and cyclohexene (C₆H₁₀)"
@@ -593,7 +593,7 @@
     "category": "Alcohols",
     "type": "Essay",
     "questionNumber": "2c",
-    "question": "(c) Write a structural formula for each of the following and indicate whether it is primary, secondary or tertiary.\n(i) 3-pentanol\n(ii) 2,2-dimethyl-1-propanol\n(iii) 1-methyl cyclopentanol\n(iv) 2-methyl-2-propanol",
+    "question": "(c) Write a structural formula for each of the following and indicate whether it is primary, secondary or tertiary.\n(i) 3-pentanol\n(ii) 2,2-dimethyl-1-propanol\n(iii) 1-methyl cyclopentanol\n(iv) 2-methyl-2-propanol [4 marks]",
     "modelAnswer": "(i) 3-pentanol: CH₃CH₂CHOHCH₂CH₃ — Secondary alcohol\n(ii) 2,2-dimethyl-1-propanol: (CH₃)₃CCH₂OH — Primary alcohol\n(iii) 1-methyl cyclopentanol: Five-membered ring with OH and CH₃ on same carbon — Tertiary alcohol\n(iv) 2-methyl-2-propanol: (CH₃)₃COH — Tertiary alcohol",
     "options": []
   },
@@ -603,7 +603,7 @@
     "category": "Measurement",
     "type": "Essay",
     "questionNumber": 3,
-    "question": "(a) Explain the following terms:\n(i) Precision\n(ii) Accuracy\n\n(b) The concentration of Nickel in Nigerian coin was determined with visible spectrophotometer, and the following results (%) were obtained: 3.65, 4.11, 3.59, 7.51, 3.95, 3.87, 4.06, 1.48, 3.60, 3.76 and 3.99. If the true concentration (%) of nickel in coin as determined by atomic absorption and inductively coupled plasma atomic emission spectrophotometer was 3.92. Use the above data to determine:\n(i) Absolute error\n(ii) Percentage relative error\n(iii) Average error",
+    "question": "(a) Explain the following terms:\n(i) Precision\n(ii) Accuracy\n\n(b) The concentration of Nickel in Nigerian coin was determined with visible spectrophotometer, and the following results (%) were obtained: 3.65, 4.11, 3.59, 7.51, 3.95, 3.87, 4.06, 1.48, 3.60, 3.76 and 3.99. If the true concentration (%) of nickel in coin as determined by atomic absorption and inductively coupled plasma atomic emission spectrophotometer was 3.92. Use the above data to determine:\n(i) Absolute error\n(ii) Percentage relative error\n(iii) Average error [10 marks]",
     "modelAnswer": "(a) Precision: Closeness of repeated measurements to each other (reproducibility).\nAccuracy: Closeness of a measurement to the true value.\n\n(b) Mean = (3.65+4.11+3.59+7.51+3.95+3.87+4.06+1.48+3.60+3.76+3.99)/11 = 43.57/11 = 3.96.\n\n(i) Absolute error = |3.96 - 3.92| = 0.04.\n\n(ii) Percentage relative error = (0.04/3.92) × 100 = 1.02%.\n\n(iii) Average error = (0.31+0.15+0.37+3.55+0.01+0.09+0.10+2.48+0.36+0.20+0.03)/11 = 0.70.",
     "options": []
   },
@@ -613,7 +613,7 @@
     "category": "Chemical Bonding",
     "type": "Essay",
     "questionNumber": 4,
-    "question": "(a) Name the strongest type of intermolecular force between hydrogen fluoride molecules and draw a diagram to illustrate how two molecules of HF are attracted to each other. In your diagram show all lone pairs of electrons and any partial charges. Explain the origin of these charges. Suggest why this strong intermolecular force is not present between HI molecules.\n\n(b) Crystals of sodium chloride and of diamond both have giant structures. Their melting points are 1074K and 3827K respectively. State the type of structure present in each case and explain why the melting point of diamond is so high.\n\n(c) Write a Lewis structure and identify the octet-rule exception for:\n(i) SClF5\n(ii) BFCl2",
+    "question": "(a) Name the strongest type of intermolecular force between hydrogen fluoride molecules and draw a diagram to illustrate how two molecules of HF are attracted to each other. In your diagram show all lone pairs of electrons and any partial charges. Explain the origin of these charges. Suggest why this strong intermolecular force is not present between HI molecules.\n\n(b) Crystals of sodium chloride and of diamond both have giant structures. Their melting points are 1074K and 3827K respectively. State the type of structure present in each case and explain why the melting point of diamond is so high.\n\n(c) Write a Lewis structure and identify the octet-rule exception for:\n(i) SClF5\n(ii) BFCl2 [10 marks]",
     "modelAnswer": "(a) Hydrogen bonding.\n\nDiagram: draw two H–F molecules side by side, H–F ··· H–F. On each fluorine show three lone pairs. Mark each H as δ+ and each F as δ−. Draw a dotted line from the δ+ hydrogen of one molecule to a lone pair on the δ− fluorine of the other; the F–H···F atoms lie roughly in a straight line.\n\nPartial charges arise because fluorine is the most electronegative element: it pulls the shared electron pair of the H–F bond towards itself, leaving the hydrogen nucleus almost bare (δ+) and the fluorine electron-rich (δ−).\n\nHI does not show strong hydrogen bonding because iodine is less electronegative and has larger size.\n\n(b) NaCl: Ionic giant structure.\nDiamond: Covalent network giant structure.\n\nDiamond's melting point is higher because covalent bonds extend throughout the crystal and are very strong.\n\n(c) (i) SClF₅: Sulfur has 12 electrons (expanded octet — uses d-orbitals).\n(ii) BFCl₂: Boron has 6 electrons (incomplete octet — electron deficient).",
     "options": []
   },
@@ -643,7 +643,7 @@
     "category": "p-block elements",
     "type": "Essay",
     "questionNumber": "6b",
-    "question": "(b) Compare the physical and chemical properties of the hydrides of Na, C, N and S.",
+    "question": "(b) Compare the physical and chemical properties of the hydrides of Na, C, N and S. [3 marks]",
     "modelAnswer": "NaH: Ionic solid, reacts violently with water (strong base).\nCH₄: Covalent gas, non-polar, does not react with water.\nNH₃: Covalent gas, polar, soluble in water (weak base).\nH₂S: Covalent gas, polar, soluble in water (weak acid).\n\nTrend: Ionic → covalent; reactivity with water decreases; basicity decreases.",
     "options": []
   },
@@ -653,7 +653,7 @@
     "category": "Chemistry of the Environment",
     "type": "Essay",
     "questionNumber": "6c",
-    "question": "(c) Explain using equation why rain falling in unpolluted air is acidic with a pH of about 5.6.\n\n(d) Acid rain has a pH value less than 5.6. Explain using equation how the burning of coal can contribute to acid rain formation.",
+    "question": "(c) Explain using equation why rain falling in unpolluted air is acidic with a pH of about 5.6.\n\n(d) Acid rain has a pH value less than 5.6. Explain using equation how the burning of coal can contribute to acid rain formation. [4 marks]",
     "modelAnswer": "(c) CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq); H₂CO₃ ⇌ H⁺ + HCO₃⁻ (carbonic acid formation)\n\n(d) S + O₂ → SO₂; 2SO₂ + O₂ → 2SO₃; SO₃ + H₂O → H₂SO₄ (sulfuric acid formation)",
     "options": []
   },
@@ -663,7 +663,7 @@
     "category": "Chemistry of the Environment",
     "type": "Essay",
     "questionNumber": "6e",
-    "question": "(e) What are the consequences of global warming on the environment?",
+    "question": "(e) What are the consequences of global warming on the environment? [2 marks]",
     "modelAnswer": "1. Rising sea levels (melting ice caps)\n2. Extreme weather events (hurricanes, droughts, floods)\n3. Loss of biodiversity\n4. Agricultural disruption\n5. Ocean acidification",
     "options": []
   },
@@ -673,7 +673,7 @@
     "category": "Carboxylic Acids and Derivatives",
     "type": "Essay",
     "questionNumber": 7,
-    "question": "An organic compound X contains 40% carbon, 53.3% oxygen and 6.7% hydrogen. The vapor density of X is 30. The organic compound reacted with sodium hydrogen trioxocarbonate (IV) and a colorless gas was given off which turned lime water milky. On boiling under reflux, the mixture of X and ethanol, a sweet smelling liquid Y was formed.\n\n(a) Determine the:\n(i) empirical formula of X\n(ii) molecular formula of X\n\n(b) What is the name of the colourless gas given off?\n\n(c) Give the formula of the functional group present in X.\n\n(d) Deduce the structure of the compound X.\n\n(e) Name the reaction which took place between X and ethanol, and write an equation for the reaction between X and ethanol.",
+    "question": "An organic compound X contains 40% carbon, 53.3% oxygen and 6.7% hydrogen. The vapor density of X is 30. The organic compound reacted with sodium hydrogen trioxocarbonate (IV) and a colorless gas was given off which turned lime water milky. On boiling under reflux, the mixture of X and ethanol, a sweet smelling liquid Y was formed.\n\n(a) Determine the:\n(i) empirical formula of X\n(ii) molecular formula of X\n\n(b) What is the name of the colourless gas given off?\n\n(c) Give the formula of the functional group present in X.\n\n(d) Deduce the structure of the compound X.\n\n(e) Name the reaction which took place between X and ethanol, and write an equation for the reaction between X and ethanol. [10 marks]",
     "modelAnswer": "(a) (i) C:H:O = 40/12 : 6.7/1 : 53.3/16 = 3.33 : 6.7 : 3.33 = 1:2:1.\nEmpirical formula = CH₂O.\n\n(ii) Molar mass = 2 × 30 = 60 g/mol.\nn = 60/30 = 2.\nMolecular formula = C₂H₄O₂.\n\n(b) Carbon dioxide (CO₂)\n\n(c) Carboxyl group (-COOH)\n\n(d) CH₃COOH (ethanoic acid)\n\n(e) Esterification (Fischer esterification).\nEquation: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
     "options": []
   },
@@ -683,7 +683,7 @@
     "category": "Electrochemistry",
     "type": "Essay",
     "questionNumber": 8,
-    "question": "(a) State three (3) major factors which affect the discharge of ions at the electrodes during electrolysis.\n\n(b) Explain why a tin-plated iron container corrodes faster than a galvanized iron container with reference to the electrochemical series.\n\n(c) 528g of a trivalent metal is deposited when a current of 1.56A is passed through a solution of its salt for 1 hour; calculate the relative atomic mass of the metal. Hence identify the metal. (1F = 96500C)\n\n(d) State any three (3) common applications of electrolysis.",
+    "question": "(a) State three (3) major factors which affect the discharge of ions at the electrodes during electrolysis.\n\n(b) Explain why a tin-plated iron container corrodes faster than a galvanized iron container with reference to the electrochemical series.\n\n(c) 528g of a trivalent metal is deposited when a current of 1.56A is passed through a solution of its salt for 1 hour; calculate the relative atomic mass of the metal. Hence identify the metal. (1F = 96500C)\n\n(d) State any three (3) common applications of electrolysis. [10 marks]",
     "modelAnswer": "(a) 1. Position of ions in electrochemical series (lower E° discharged first)\n2. Concentration of ions (higher concentration favored)\n3. Nature of electrode material\n\n(b) Tin is less reactive (more noble) than iron, so iron corrodes when coating is scratched.\nZinc is more reactive than iron, so zinc corrodes sacrificially, protecting iron.\n\n(c) Q = It = 1.56 × 3600 = 5616 C.\nMoles e⁻ = 5616/96500 = 0.0582 mol.\nFor M³⁺, moles M = 0.0582/3 = 0.0194 mol.\nAtomic mass = 0.528/0.0194 = 27.2 g/mol.\n(Note: the paper prints '528g'. That would give a relative atomic mass of about 27 000, which is impossible, so the mass deposited must be 0.528 g.)\nMetal is Aluminium (Al).\n\n(d) 1. Electroplating\n2. Extraction of metals (e.g., aluminium)\n3. Purification of metals (e.g., copper refining)",
     "options": []
   }

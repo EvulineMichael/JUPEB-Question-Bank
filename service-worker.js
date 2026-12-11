@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v42';
+const CACHE_VERSION = 'v48';
 const CACHE_NAME = `jupeb-qb-${CACHE_VERSION}`;
 
 // Everything the app needs to open, saved when the service worker installs, so a

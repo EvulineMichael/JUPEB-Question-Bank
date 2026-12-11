@@ -1,0 +1,134 @@
+[
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "1",
+  "question": "Section A. Express r cos(θ + π/6) = 1 in rectangular coordinates. [4 marks]",
+  "options": [],
+  "modelAnswer": "r cos(θ + π/6) = r[cos θ cos(π/6) − sin θ sin(π/6)] = r cos θ (√3/2) − r sin θ (1/2) = 1.\nWith x = r cos θ and y = r sin θ:\n(√3/2)x − (1/2)y = 1\n√3x − y = 2."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "2",
+  "question": "Find the eccentricity and foci of the hyperbola x²/36 − y²/16 = 1. [4 marks]",
+  "options": [],
+  "modelAnswer": "a² = 36, b² = 16 (a = 6, b = 4).\nc² = a² + b² = 52 → c = √52 = 2√13 ≈ 7.21.\nEccentricity e = c/a = 2√13/6 = √13/3 ≈ 1.20.\nFoci: (±c, 0) = (2√13, 0) and (−2√13, 0), i.e. about (±7.21, 0)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "3",
+  "question": "Find the equation of the circle whose centre is at (−2, −5) and radius 5. [4 marks]",
+  "options": [],
+  "modelAnswer": "(x + 2)² + (y + 5)² = 25\nx² + 4x + 4 + y² + 10y + 25 = 25\nx² + y² + 4x + 10y + 4 = 0."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "4",
+  "question": "Show that f(x) = 2e⁻²ˣ, 0 ≤ x < ∞, is a probability density function. [4 marks]",
+  "options": [],
+  "modelAnswer": "Conditions for a p.d.f.: f(x) ≥ 0 for all x in the range, and the total area ∫f(x) dx = 1.\n1. Since e⁻²ˣ > 0 for all x, f(x) = 2e⁻²ˣ > 0.\n2. ∫₀^∞ 2e⁻²ˣ dx = [−e⁻²ˣ]₀^∞ = 0 − (−1) = 1.\nBoth conditions hold, so f(x) is a p.d.f. (an exponential distribution with λ = 2)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "5",
+  "question": "Find the equation of the perpendicular bisector of the line joining the points (7, 3) and (−5, 7). [4 marks]",
+  "options": [],
+  "modelAnswer": "Mid-point = ((7 − 5)/2, (3 + 7)/2) = (1, 5).\nGradient of the line = (7 − 3)/(−5 − 7) = 4/(−12) = −1/3.\nPerpendicular gradient = 3.\nEquation: y − 5 = 3(x − 1) → y = 3x + 2, or 3x − y + 2 = 0."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "Section B: Coordinate Geometry.\n(a) Obtain the equation of the conic whose parametric equations are given by x = −2 + 3t² and y = −1 + 5t, and describe it completely. [10 marks]",
+  "options": [],
+  "modelAnswer": "From y = −1 + 5t: t = (y + 1)/5.\nx + 2 = 3t² = 3(y + 1)²/25\n(y + 1)² = (25/3)(x + 2).\n\nDescription: a parabola.\nVertex: (−2, −1).\nAxis of symmetry: the line y = −1 (horizontal); it opens to the right.\n4a = 25/3 → a = 25/12.\nFocus: (−2 + 25/12, −1) = (1/12, −1).\nDirectrix: x = −2 − 25/12 = −49/12.\nLength of latus rectum = 4a = 25/3. Eccentricity e = 1."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) Sketch the curve r = 5(1 − cos 2θ) in polar form for 0 ≤ θ ≤ 360°. [10 marks]",
+  "options": [],
+  "modelAnswer": "Since 1 − cos 2θ = 2 sin²θ, r = 10 sin²θ (r ≥ 0 always).\nTable:\nθ: 0°, 30°, 45°, 60°, 90°, 120°, 135°, 150°, 180°, 210°, 225°, 240°, 270°, 300°, 315°, 330°, 360°\nr: 0, 2.5, 5, 7.5, 10, 7.5, 5, 2.5, 0, 2.5, 5, 7.5, 10, 7.5, 5, 2.5, 0\n\nThe curve has two loops (a figure-of-eight shape) touching at the pole:\n- r = 0 at θ = 0°, 180°, 360° (the curve passes through the pole along the x-axis directions);\n- maximum r = 10 at θ = 90° (point (0, 10)) and θ = 270° (point (0, −10));\n- it is symmetric about both the x-axis and the y-axis, with the loops lying above and below the pole along the y-axis."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "7",
+  "question": "(a) Obtain the equation of the conic whose parametric equations are given by x = 3 + 5 sin θ and y = 2 + 3 cos θ, and describe it completely. [10 marks]\n(b) Find the equation of a straight line perpendicular to the line 2x + 3y = 3 which passes through the point of intersection of the lines 3x − 5y = −2 and 2x − 3y = −1. [10 marks]",
+  "options": [],
+  "modelAnswer": "(a) sin θ = (x − 3)/5, cos θ = (y − 2)/3.\nsin²θ + cos²θ = 1 → (x − 3)²/25 + (y − 2)²/9 = 1.\nDescription: an ellipse.\nCentre (3, 2); a = 5 (major axis horizontal, along y = 2); b = 3 (minor axis vertical, along x = 3).\nVertices: (8, 2) and (−2, 2); ends of minor axis: (3, 5) and (3, −1).\nc² = a² − b² = 16 → c = 4; foci (7, 2) and (−1, 2).\nEccentricity e = c/a = 4/5.\nLength of major axis = 10, minor axis = 6; latus rectum = 2b²/a = 18/5.\n\n(b) Solve 3x − 5y = −2 and 2x − 3y = −1:\n×2: 6x − 10y = −4; ×3: 6x − 9y = −3. Subtract: y = 1. Then 3x = −2 + 5 → x = 1. Point (1, 1).\nGradient of 2x + 3y = 3 is −2/3, so the perpendicular gradient is 3/2.\ny − 1 = (3/2)(x − 1) → 2y − 2 = 3x − 3 → 3x − 2y − 1 = 0."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Coordinate Geometry",
+  "type": "Essay",
+  "questionNumber": "8",
+  "question": "(a) Determine the condition for the line y = mx to be tangent to the hyperbola x²/a² − y²/b² = 1. Write down the general equation of the tangent to the hyperbola. [10 marks]\n(b) Let D be the mid-point of the side BC of a triangle A(−1, 5), B(3, −5), C(7, 3). Find the coordinates of the point G on AD which divides AD in the ratio 2 : 1. Show that the medians of the triangle are concurrent. [10 marks]",
+  "options": [],
+  "modelAnswer": "(a) Take the general line y = mx + c and substitute:\nx²/a² − (mx + c)²/b² = 1\nb²x² − a²(m²x² + 2mcx + c²) = a²b²\n(b² − a²m²)x² − 2a²mcx − a²(c² + b²) = 0.\nTangency (equal roots): discriminant = 0:\n4a⁴m²c² + 4a²(b² − a²m²)(c² + b²) = 0\nwhich simplifies to c² = a²m² − b².\nSo the condition is c² = a²m² − b², and the general tangent is y = mx ± √(a²m² − b²).\nFor the line y = mx itself (c = 0), the condition gives a²m² = b², i.e. m = ±b/a: these lines are the asymptotes, which touch the hyperbola only 'at infinity'. (The paper's 'y = mx' is best read as y = mx + c.)\n\n(b) D = mid-point of BC = ((3 + 7)/2, (−5 + 3)/2) = (5, −1).\nG divides AD in the ratio 2 : 1:\nG = ((1 × (−1) + 2 × 5)/3, (1 × 5 + 2 × (−1))/3) = (9/3, 3/3) = (3, 1).\n\nConcurrency of medians:\nMid-point E of CA = ((7 − 1)/2, (3 + 5)/2) = (3, 4). The point dividing BE in the ratio 2 : 1 = ((3 + 2 × 3)/3, (−5 + 2 × 4)/3) = (3, 1) = G.\nMid-point F of AB = ((−1 + 3)/2, (5 − 5)/2) = (1, 0). The point dividing CF in the ratio 2 : 1 = ((7 + 2 × 1)/3, (3 + 2 × 0)/3) = (3, 1) = G.\nAll three medians pass through G(3, 1), so they are concurrent. G is the centroid: ((−1 + 3 + 7)/3, (5 − 5 + 3)/3) = (3, 1)."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "9",
+  "question": "Section C: Statistics.\n(a) Show that f(x) = ½ sin x, 0 ≤ x ≤ π, represents a probability density function for a random variable x. Calculate: (i) P(x ≤ π/4); (ii) P(x ≥ π/4); and (iii) find c such that P(x ≤ c) = ½. [10 marks]\n(b) For a binomial distribution with 5 trials and p = 0.25, find the probability that: (i) all five trials are successful; (ii) only four trials are successful; (iii) at least three trials are successful; (iv) none of the trials is successful. [10 marks]",
+  "options": [],
+  "modelAnswer": "(a) For 0 ≤ x ≤ π, sin x ≥ 0, so f(x) ≥ 0.\n∫₀^π ½ sin x dx = ½[−cos x]₀^π = ½(1 + 1) = 1. So f(x) is a p.d.f.\n(i) P(x ≤ π/4) = ½[−cos x]₀^(π/4) = ½(1 − cos π/4) = ½(1 − 0.7071) = 0.1464.\n(ii) P(x ≥ π/4) = 1 − 0.1464 = 0.8536.\n(iii) ½(1 − cos c) = ½ → cos c = 0 → c = π/2.\n\n(b) n = 5, p = 0.25, q = 0.75. P(X = r) = ⁵Cᵣ pʳ q⁵⁻ʳ.\n(i) P(5) = (0.25)⁵ = 1/1024 ≈ 0.00098.\n(ii) P(4) = 5 × (0.25)⁴ × 0.75 = 15/1024 ≈ 0.0146.\n(iii) P(3) = 10 × (0.25)³ × (0.75)² = 90/1024; P(X ≥ 3) = (90 + 15 + 1)/1024 = 106/1024 ≈ 0.1035.\n(iv) P(0) = (0.75)⁵ = 243/1024 ≈ 0.2373."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Random Variables",
+  "type": "Essay",
+  "questionNumber": "10",
+  "question": "(a) A random variable has the distribution given by the probability function f(x) = kx², x = 1, 2, 3, 4. Calculate the value of k. For this value of k, find the mean and variance of the distribution. [10 marks]\n(b) If X ~ Po(3), find: (i) P(x ≥ 2); (ii) P(x = 2); (iii) P(x ≤ 2). [10 marks]",
+  "options": [],
+  "modelAnswer": "(a) Σf(x) = 1: k(1 + 4 + 9 + 16) = 30k = 1 → k = 1/30.\nMean E(X) = Σx f(x) = (1/30)(1 + 8 + 27 + 64) = 100/30 = 10/3 ≈ 3.33.\nE(X²) = Σx² f(x) = (1/30)(1 + 16 + 81 + 256) = 354/30 = 11.8.\nVariance = E(X²) − [E(X)]² = 11.8 − 100/9 = 31/45 ≈ 0.689.\n\n(b) λ = 3, P(X = r) = e⁻³ 3ʳ / r!.\nP(0) = e⁻³ = 0.0498; P(1) = 3e⁻³ = 0.1494; P(2) = (9/2)e⁻³ = 0.2240.\n(i) P(X ≥ 2) = 1 − P(0) − P(1) = 1 − 0.1991 = 0.8009.\n(ii) P(X = 2) = 0.2240.\n(iii) P(X ≤ 2) = 0.0498 + 0.1494 + 0.2240 = 0.4232."
+ },
+ {
+  "subject": "Mathematics",
+  "year": 2023,
+  "paper": "Paper III",
+  "category": "Measures of Dispersion",
+  "type": "Essay",
+  "questionNumber": "11",
+  "question": "Given the distribution below:\nMarks: 10–13, 14–17, 18–21, 22–25, 26–29, 30–33\nFrequency: 7, 9, 5, 3, 6, 10\nCalculate: (i) the median, (ii) the mode, (iii) the mean, and (iv) the standard deviation of the distribution. [20 marks]",
+  "options": [],
+  "modelAnswer": "Class | Boundaries | Mid-point x | f | fx | cf\n10–13 | 9.5–13.5 | 11.5 | 7 | 80.5 | 7\n14–17 | 13.5–17.5 | 15.5 | 9 | 139.5 | 16\n18–21 | 17.5–21.5 | 19.5 | 5 | 97.5 | 21\n22–25 | 21.5–25.5 | 23.5 | 3 | 70.5 | 24\n26–29 | 25.5–29.5 | 27.5 | 6 | 165.0 | 30\n30–33 | 29.5–33.5 | 31.5 | 10 | 315.0 | 40\nN = Σf = 40; Σfx = 868; class width c = 4.\n\n(i) Median: N/2 = 20th value, in the class 18–21 (cf before it = 16).\nMedian = L + [(N/2 − cf)/f] × c = 17.5 + [(20 − 16)/5] × 4 = 17.5 + 3.2 = 20.7.\n\n(ii) Mode: the modal class is 30–33 (highest frequency, 10). d₁ = 10 − 6 = 4 (difference from the class before); d₂ = 10 − 0 = 10 (no class after).\nMode = L + [d₁/(d₁ + d₂)] × c = 29.5 + (4/14) × 4 = 29.5 + 1.14 = 30.64.\n\n(iii) Mean = Σfx/N = 868/40 = 21.7.\n\n(iv) Σfx² = 7(11.5)² + 9(15.5)² + 5(19.5)² + 3(23.5)² + 6(27.5)² + 10(31.5)² = 21 106.\nVariance = Σfx²/N − x̄² = 21 106/40 − 21.7² = 527.65 − 470.89 = 56.76.\nStandard deviation = √56.76 ≈ 7.53."
+ }
+]

@@ -23,14 +23,25 @@ const firebaseConfig = {
 };
 
 // Initialize Firebase
-firebase.initializeApp(firebaseConfig);
-const auth = firebase.auth();
-const db = firebase.firestore();
+// admin.html and teacher.html set window.FIREBASE_APP_NAME before loading this
+// file, which gives them their OWN sign-in, separate from the student site.
+// Without it, signing in or out on the student site (in another tab, or while
+// testing a student account) also switched the admin page to that account, and
+// every admin action failed with "Missing or insufficient permissions".
+const FIREBASE_APP_NAME = window.FIREBASE_APP_NAME || null;
+const firebaseApp = FIREBASE_APP_NAME
+  ? firebase.initializeApp(firebaseConfig, FIREBASE_APP_NAME)
+  : firebase.initializeApp(firebaseConfig);
+const auth = firebaseApp.auth();
+const db = firebaseApp.firestore();
 
 // Keep a copy of the student's own Firestore data on the device, so the app can
 // open offline. This has to run before anything else uses Firestore.
-db.enablePersistence({ synchronizeTabs: true }).catch((err) => {
-  // 'failed-precondition': open in another tab that can't share; 'unimplemented':
-  // this browser can't do it. Either way the site still works online.
-  console.warn('Offline storage not available:', err.code);
-});
+// (Only the student site: admin and teacher pages always read live data.)
+if (!FIREBASE_APP_NAME) {
+  db.enablePersistence({ synchronizeTabs: true }).catch((err) => {
+    // 'failed-precondition': open in another tab that can't share; 'unimplemented':
+    // this browser can't do it. Either way the site still works online.
+    console.warn('Offline storage not available:', err.code);
+  });
+}

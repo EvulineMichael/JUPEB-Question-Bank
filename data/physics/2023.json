@@ -1,0 +1,202 @@
+[
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Elasticity",
+  "type": "Essay",
+  "questionNumber": "1ab",
+  "question": "(a) Mention the THREE types of modulus. [1½ marks]\n(b) Briefly explain the following: (i) Elasticity (ii) Plasticity (iii) Ductility (iv) Malleability. [4 marks]",
+  "options": [],
+  "modelAnswer": "(a) The three moduli of elasticity:\n1. Young's modulus (E) – tensile stress ÷ tensile strain (change in length).\n2. Bulk modulus (K) – volume stress ÷ volume strain (change in volume).\n3. Shear (rigidity) modulus (G) – shear stress ÷ shear strain (change in shape).\n\n(b)\n(i) Elasticity: the ability of a material to regain its original shape and size after the deforming force is removed (e.g. a rubber band, a steel spring within its elastic limit).\n(ii) Plasticity: the property of a material to undergo permanent deformation without breaking; it does not return to its original shape when the force is removed (e.g. clay, plasticine, a wire stretched beyond its yield point).\n(iii) Ductility: the ability of a material to be drawn out into thin wires without breaking (e.g. copper, gold).\n(iv) Malleability: the ability of a material to be hammered or rolled into thin sheets without breaking (e.g. gold, aluminium)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Kinematics",
+  "type": "Essay",
+  "questionNumber": "1c",
+  "question": "(c) A particle is moving along the x-axis such that its position is given by x = 4t² − 16t + 12.\n(i) Find the instantaneous velocity when t = 5 s.\n(ii) Find the instantaneous acceleration when t = 5 s.\n(iii) At what time is the particle stationary? [4½ marks]",
+  "options": [],
+  "modelAnswer": "(i) v = dx/dt = 8t − 16.\nAt t = 5 s: v = 8(5) − 16 = 24 m/s.\n\n(ii) a = dv/dt = 8 m/s² (constant), so at t = 5 s, a = 8 m/s².\n\n(iii) Stationary when v = 0: 8t − 16 = 0 → t = 2 s."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Hydrostatics",
+  "type": "Essay",
+  "questionNumber": "2ab",
+  "question": "(a) (i) State Archimedes' principle.\n(ii) List FOUR characteristics of pressure in a fluid. [3 marks]\n(b) Distinguish between a compressible fluid and an incompressible fluid. [2 marks]",
+  "options": [],
+  "modelAnswer": "(a)(i) Archimedes' principle: when a body is wholly or partially immersed in a fluid, it experiences an upthrust equal to the weight of the fluid displaced.\n\n(ii) Characteristics of pressure in a fluid:\n1. It increases with depth (P = hρg).\n2. It increases with the density of the fluid.\n3. At a given depth, it acts equally in all directions.\n4. It is the same at all points on the same horizontal level in a fluid at rest.\n5. It acts perpendicular (normal) to any surface in contact with the fluid.\n6. It does not depend on the shape or cross-sectional area of the container.\n7. Pressure applied to an enclosed fluid is transmitted equally throughout (Pascal's principle).\n\n(b) A compressible fluid is one whose density (volume) changes appreciably when the pressure on it changes, e.g. gases such as air. An incompressible fluid is one whose density remains practically constant when pressure changes, e.g. liquids such as water and oil."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Hydrostatics",
+  "type": "Essay",
+  "questionNumber": "2c",
+  "question": "(c) Two divers M and N are at a depth of 60 m and 80 m respectively below the water surface in a sea. The pressure on M is P₁ and the pressure on N is P₂. If the atmospheric pressure is equivalent to 20 m of water, find the value of P₂/P₁. [2 marks]",
+  "options": [],
+  "modelAnswer": "Total pressure = atmospheric pressure + water pressure; express both in metres of water.\n\nP₁ = 20 + 60 = 80 m of water.\nP₂ = 20 + 80 = 100 m of water.\n\nP₂/P₁ = 100/80 = 1.25 (= 5/4)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Work, Energy and Power",
+  "type": "Essay",
+  "questionNumber": "2d",
+  "question": "(d) Differentiate between conservative force and non-conservative force, giving one example each. [3 marks]",
+  "options": [],
+  "modelAnswer": "A conservative force is one for which the work done in moving a body between two points is independent of the path taken; the work done round any closed path is zero, and mechanical energy is conserved (it can be stored as potential energy). Examples: gravitational force, elastic (spring) force, electrostatic force.\n\nA non-conservative force is one for which the work done depends on the path taken; work done round a closed path is not zero, and mechanical energy is lost (usually as heat). Examples: friction, air resistance (drag), viscous force."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Wave Theory of Light",
+  "type": "Essay",
+  "questionNumber": "3ab",
+  "question": "(a) State Huygens' principle. [1 mark]\n(b) (i) Explain the term \"electromagnetic spectrum\". List any THREE of its components.\n(ii) In a Young's slit experiment, the separation between the first and the fifth bright fringes is 2.5 mm when the wavelength used is 4.5 × 10⁻⁷ m. The distance from the slits to the screen is 0.9 m. Calculate the separation of the two slits. [4 marks]",
+  "options": [],
+  "modelAnswer": "(a) Huygens' principle: every point on a wavefront acts as a source of secondary wavelets that spread out in all directions with the speed of the wave; the new wavefront at a later time is the surface tangent to (envelope of) all these secondary wavelets.\n\n(b)(i) The electromagnetic spectrum is the complete range of electromagnetic waves arranged in order of wavelength (or frequency). All travel at 3 × 10⁸ m/s in a vacuum and consist of oscillating electric and magnetic fields at right angles. Components (from longest wavelength): radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.\n\n(ii) From the 1st to the 5th bright fringe there are 4 fringe spacings:\n4y = 2.5 mm → y = 0.625 mm = 6.25 × 10⁻⁴ m.\n\nFringe spacing y = λD/d → d = λD/y\nd = (4.5 × 10⁻⁷ × 0.9)/(6.25 × 10⁻⁴) = 6.48 × 10⁻⁴ m ≈ 0.65 mm."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Heat and Energy",
+  "type": "Essay",
+  "questionNumber": "3cd",
+  "question": "(c) (i) Define internal energy.\n(ii) State the second law of thermodynamics. [2 marks]\n(d) (i) Using the first law of thermodynamics, write expressions for adiabatic and isochoric processes.\n(ii) State FOUR factors which affect heat loss by convection. [3 marks]",
+  "options": [],
+  "modelAnswer": "(c)(i) Internal energy is the total energy of all the molecules of a system: the sum of their random kinetic energies and their intermolecular potential energies. For an ideal gas it depends only on temperature.\n\n(ii) Second law of thermodynamics (Kelvin–Planck): it is impossible for a heat engine working in a cycle to absorb heat from a single reservoir and convert it completely into work. (Clausius form: heat cannot flow by itself from a colder body to a hotter body.)\n\n(d)(i) First law: ΔQ = ΔU + ΔW (heat supplied = increase in internal energy + work done by the system).\n- Adiabatic process (no heat exchange, ΔQ = 0): 0 = ΔU + ΔW, so ΔU = −ΔW (work done by the gas comes from its internal energy).\n- Isochoric process (constant volume, ΔW = PΔV = 0): ΔQ = ΔU (all heat supplied increases internal energy).\n\n(ii) Factors affecting heat loss by convection:\n1. Temperature difference between the body and the surrounding fluid.\n2. Exposed surface area of the body.\n3. Nature (density, viscosity) of the fluid.\n4. Speed of the fluid (forced convection, e.g. wind or a fan, increases heat loss).\n5. Shape and orientation of the surface."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Lenses and Optical Instruments",
+  "type": "Essay",
+  "questionNumber": "4a",
+  "question": "(a) State TWO similarities and TWO differences between the image formed by a converging mirror and a converging lens. [2 marks]",
+  "options": [],
+  "modelAnswer": "Similarities:\n1. Both can form real, inverted images (object beyond the focal point) and virtual, upright, magnified images (object inside the focal point).\n2. Both obey the same formula 1/f = 1/u + 1/v and magnification m = v/u.\n3. Both bring parallel rays to a real principal focus.\n\nDifferences:\n1. A converging mirror forms real images by reflection, on the same side as the object; a converging lens forms real images by refraction, on the opposite side.\n2. Virtual images in a mirror appear behind the mirror; virtual images from a lens appear on the same side as the object.\n3. A mirror image shows no chromatic aberration; a lens image can show chromatic aberration (colour fringes).\n4. For a mirror f = r/2; for a lens f depends on the refractive index and both radii of curvature."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Geometric Optics (Light)",
+  "type": "Essay",
+  "questionNumber": "4b",
+  "question": "(b) (i) Mention any TWO uses each of the plane mirror, concave mirror and convex mirror.\n(ii) Copy and complete the table below for the image formed by a concave mirror for different positions of the object: at infinity; at C; between C and F; at F; between F and P. (Position, size and nature of image.) [8 marks]",
+  "options": [],
+  "modelAnswer": "(i) Uses:\nPlane mirror: looking glasses (dressing mirrors); periscopes; kaleidoscopes; in optical instruments to turn light, e.g. in a sextant.\nConcave mirror: shaving and make-up mirrors; reflectors in torches, car headlamps and searchlights; dentists' mirrors; solar concentrators; reflecting telescopes.\nConvex mirror: driving (rear-view/wing) mirrors; security mirrors in shops and at road bends; street-light reflectors.\n\n(ii)\nObject at infinity → Image at F | highly diminished (point) | real, inverted\nObject at C → Image at C | same size | real, inverted\nObject between C and F → Image beyond C | magnified | real, inverted\nObject at F → Image at infinity | infinitely large (no clear image) | real, inverted (rays parallel)\nObject between F and P → Image behind the mirror | magnified | virtual, upright (erect)"
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Capacitors",
+  "type": "Essay",
+  "questionNumber": "5a",
+  "question": "(a) (i) Explain what is meant by relative permittivity.\n(ii) State TWO physically desirable properties in a material considered for the dielectric in a capacitor. [3 marks]",
+  "options": [],
+  "modelAnswer": "(i) Relative permittivity (dielectric constant), εᵣ, of a material is the ratio of the permittivity of the material to the permittivity of free space: εᵣ = ε/ε₀. Equivalently, it is the ratio of the capacitance of a capacitor with the material between its plates to its capacitance with a vacuum between the plates: εᵣ = C/C₀. It has no unit.\n\n(ii) Desirable properties of a dielectric:\n1. High relative permittivity (to give large capacitance).\n2. High dielectric strength (able to withstand a high electric field without breaking down).\n3. High resistivity (very good insulator, so little leakage current).\n4. Mechanically and thermally stable, and able to be made very thin."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Electromagnetic Induction",
+  "type": "Essay",
+  "questionNumber": "5b",
+  "question": "(b) A long magnet is removed from the centre of a coil of 30 turns. The speed of the magnet is controlled to maintain an induced e.m.f. of 80 μV across the coil. Removing the magnet in this way takes 3 minutes. Calculate the change of flux through the coil. [3 marks]",
+  "options": [],
+  "modelAnswer": "Faraday's law: E = N ΔΦ/Δt → ΔΦ = E Δt / N.\n\nE = 80 × 10⁻⁶ V, Δt = 3 min = 180 s, N = 30.\n\nΔΦ = (80 × 10⁻⁶ × 180)/30 = 4.8 × 10⁻⁴ Wb."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Electrostatics",
+  "type": "Essay",
+  "questionNumber": "5c",
+  "question": "(c) An electron enters the region of a uniform electric field (between two horizontal parallel plates) with initial horizontal velocity vᵢ = 3.00 × 10⁶ m/s and E = 200 N/C. The horizontal length of each plate is l = 0.100 m.\n(i) Find the acceleration of the electron while it is in the electric field.\n(ii) Assuming the electron enters the field at time t = 0, find the time at which it leaves the field. (charge of an electron = 1.60 × 10⁻¹⁹ C) [4 marks]",
+  "options": [],
+  "modelAnswer": "(i) The force on the electron is F = eE (vertical), so a = eE/m.\nUsing the electron mass m = 9.11 × 10⁻³¹ kg:\na = (1.60 × 10⁻¹⁹ × 200)/(9.11 × 10⁻³¹) = 3.51 × 10¹³ m/s², directed opposite to the field (towards the positive plate).\n\n(ii) The horizontal velocity is constant (no horizontal force):\nt = l/vᵢ = 0.100/(3.00 × 10⁶) = 3.33 × 10⁻⁸ s.\n\nNote: the paper gives the 'mass of electron' as 1.67 × 10⁻²⁷ kg, which is actually the proton mass. Using that value would give a = 1.92 × 10¹⁰ m/s²; the time in (ii) is unchanged."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Force on Conductor and Moving Charge",
+  "type": "Essay",
+  "questionNumber": "6a",
+  "question": "(a) How can the motion of a moving charged particle be used to distinguish between a magnetic field and an electric field? [2 marks]",
+  "options": [],
+  "modelAnswer": "1. An electric field exerts a force (F = qE) on a charge whether it is moving or at rest; a magnetic field exerts a force (F = qvB sin θ) only on a moving charge, and none if it moves parallel to the field.\n2. The electric force acts along the field lines (so the charge speeds up or slows down and follows a parabolic path across a uniform field); the magnetic force acts perpendicular to both the velocity and the field, so it changes only the direction, not the speed, and makes the particle move in a circle (or helix).\n3. An electric field can do work on the charge and change its kinetic energy; a magnetic field does no work on it."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Current Electricity",
+  "type": "Essay",
+  "questionNumber": "6b",
+  "question": "(b) Consider the circuit in Figure 2: between two junctions a and b there are three branches. Top branch: a 24.0 V cell and a 28.0 Ω resistor, current I₁ flowing from a to b. Middle branch: a 12.0 V cell and a 12.0 Ω resistor, current I₂ flowing from a to b. Bottom branch: a 16.0 Ω resistor carrying current I₃ from b back to a. (Both cells have their positive terminals towards b.) Calculate the current in each resistor. [5 marks]",
+  "options": [],
+  "modelAnswer": "Kirchhoff's junction rule at b: I₃ = I₁ + I₂ … (1)\n\nLoop rule (taking potential of b relative to a):\nTop branch: V_b − V_a = 24.0 − 28.0 I₁\nMiddle branch: V_b − V_a = 12.0 − 12.0 I₂\nBottom branch: V_b − V_a = 16.0 I₃\n\nSo: 28I₁ + 16I₃ = 24 … (2)\n12I₂ + 16I₃ = 12 … (3)\n\nSubstitute (1):\n(2): 44I₁ + 16I₂ = 24 → 11I₁ + 4I₂ = 6\n(3): 16I₁ + 28I₂ = 12 → 4I₁ + 7I₂ = 3\n\nSolving: from the second, I₁ = (3 − 7I₂)/4. Substitute: 11(3 − 7I₂)/4 + 4I₂ = 6 → 33 − 77I₂ + 16I₂ = 24 → 61I₂ = 9 → I₂ = 0.148 A.\nI₁ = (3 − 7 × 0.1475)/4 = 0.492 A.\nI₃ = I₁ + I₂ = 0.639 A.\n\nCurrents: 28.0 Ω: 0.492 A; 12.0 Ω: 0.148 A; 16.0 Ω: 0.639 A.\nCheck: 28(0.492) + 16(0.639) = 13.77 + 10.23 = 24.0 ✓"
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Force on Conductor and Moving Charge",
+  "type": "Essay",
+  "questionNumber": "6c",
+  "question": "(c) A proton is moving in a circular orbit of radius 14 cm in a uniform 0.35 T magnetic field perpendicular to the velocity of the proton. Determine the speed of the proton. [3 marks]",
+  "options": [],
+  "modelAnswer": "The magnetic force provides the centripetal force: qvB = mv²/r → v = qBr/m.\n\nq = 1.60 × 10⁻¹⁹ C, B = 0.35 T, r = 0.14 m, m = 1.67 × 10⁻²⁷ kg.\n\nv = (1.60 × 10⁻¹⁹ × 0.35 × 0.14)/(1.67 × 10⁻²⁷) = 4.69 × 10⁶ m/s."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Wave-Particle Duality",
+  "type": "Essay",
+  "questionNumber": "7a",
+  "question": "(a) Calculate the de Broglie wavelength for a particle moving with a speed of 2.30 × 10⁷ m/s if the particle is (i) an electron (ii) a proton (iii) a 200 g bullet. [3 marks]",
+  "options": [],
+  "modelAnswer": "λ = h/(mv), with h = 6.63 × 10⁻³⁴ J s and v = 2.30 × 10⁷ m/s (the paper prints the unit as m/s², a misprint for m/s).\n\n(i) Electron (m = 9.11 × 10⁻³¹ kg):\nλ = 6.63 × 10⁻³⁴/(9.11 × 10⁻³¹ × 2.30 × 10⁷) = 3.16 × 10⁻¹¹ m.\n\n(ii) Proton (m = 1.67 × 10⁻²⁷ kg):\nλ = 6.63 × 10⁻³⁴/(1.67 × 10⁻²⁷ × 2.30 × 10⁷) = 1.73 × 10⁻¹⁴ m.\n\n(iii) Bullet (m = 0.200 kg):\nλ = 6.63 × 10⁻³⁴/(0.200 × 2.30 × 10⁷) = 1.44 × 10⁻⁴⁰ m (far too small to detect, which is why wave effects are not seen for large objects)."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Radioactivity and Nuclear Energy",
+  "type": "Essay",
+  "questionNumber": "7b",
+  "question": "(b) (i) Give the properties of α-, β- and γ-radiation in terms of charge, mass, ionizing effect and field effect.\n(ii) Explain the effect of temperature and pressure on the rate of disintegration of a radioactive nucleus. [7 marks]",
+  "options": [],
+  "modelAnswer": "(i)\nα (alpha) particles: helium nuclei; charge +2e; mass about 4 u (heavy); very strong ionising effect (short range, stopped by paper); deflected slightly by electric and magnetic fields (towards the negative plate), the deflection being small because of the large mass.\n\nβ (beta) particles: fast electrons; charge −1e; mass about 1/1840 u (very light); moderate ionising effect (stopped by a few mm of aluminium); strongly deflected by electric and magnetic fields, in the opposite direction to α.\n\nγ (gamma) rays: electromagnetic radiation (photons); no charge; no rest mass; weak ionising effect (very penetrating, reduced by thick lead or concrete); not deflected by electric or magnetic fields.\n\n(ii) Temperature and pressure have no effect on the rate of radioactive decay. Radioactive disintegration is a nuclear process that depends only on the instability of the nucleus; ordinary physical and chemical conditions (temperature, pressure, chemical combination) affect only the outer electrons and cannot alter the forces inside the nucleus. So the decay constant and half-life of a nuclide are fixed."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "X-Rays",
+  "type": "Essay",
+  "questionNumber": "8a",
+  "question": "(a) (i) State Heisenberg's uncertainty principle.\n(ii) List FOUR practical applications of X-rays. [3 marks]",
+  "options": [],
+  "modelAnswer": "(i) Heisenberg's uncertainty principle: it is impossible to measure simultaneously and exactly both the position and the momentum of a particle. The product of the uncertainties is at least of the order of Planck's constant: Δx Δp ≥ h/4π. (Similarly ΔE Δt ≥ h/4π.)\n\n(ii) Applications of X-rays:\n1. Medical radiography: detecting broken bones, dental decay and lung diseases.\n2. Radiotherapy: destroying cancer cells.\n3. Industrial radiography: detecting cracks and flaws in metal castings and welds.\n4. Security screening of luggage at airports.\n5. X-ray crystallography: studying the structure of crystals and molecules (e.g. DNA).\n6. CT (computed tomography) scans.\n7. Detecting forged paintings and documents."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Elements of Modern Physics",
+  "type": "Essay",
+  "questionNumber": "8b",
+  "question": "(b) A photon has a wavelength of 1 Å. Calculate the (i) energy of the photon in electron volt; (ii) momentum of the photon. (1 Å = 10⁻¹⁰ m) [3 marks]",
+  "options": [],
+  "modelAnswer": "h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m/s, 1 eV = 1.6 × 10⁻¹⁹ J.\n\n(i) E = hc/λ = (6.63 × 10⁻³⁴ × 3.0 × 10⁸)/10⁻¹⁰ = 1.99 × 10⁻¹⁵ J.\nIn eV: 1.99 × 10⁻¹⁵ / 1.6 × 10⁻¹⁹ = 1.24 × 10⁴ eV (about 12.4 keV).\n\n(ii) p = h/λ = 6.63 × 10⁻³⁴/10⁻¹⁰ = 6.63 × 10⁻²⁴ kg m/s."
+ },
+ {
+  "subject": "Physics",
+  "year": 2023,
+  "category": "Radioactivity and Nuclear Energy",
+  "type": "Essay",
+  "questionNumber": "8c",
+  "question": "(c) (i) Define binding energy.\n(ii) Calculate the average binding energy per nucleon of ²³₁₁Na, which has a mass of 22.989767 u. (mass of proton = 1.007825 u, mass of neutron = 1.008665 u, 1 u = 931.5 MeV) [4 marks]",
+  "options": [],
+  "modelAnswer": "(i) Binding energy is the energy required to separate a nucleus completely into its individual protons and neutrons (equivalently, the energy released when the nucleus is formed from them). It is the energy equivalent of the mass defect: E = Δm c².\n\n(ii) ²³₁₁Na has 11 protons and 23 − 11 = 12 neutrons.\nMass of separate nucleons = 11(1.007825) + 12(1.008665) = 11.086075 + 12.103980 = 23.190055 u.\nMass defect Δm = 23.190055 − 22.989767 = 0.200288 u.\nBinding energy = 0.200288 × 931.5 = 186.6 MeV.\nBinding energy per nucleon = 186.6/23 = 8.11 MeV per nucleon.\n\n(The proton mass given, 1.007825 u, is actually the mass of a hydrogen atom, which correctly accounts for the electrons when atomic masses are used.)"
+ }
+]

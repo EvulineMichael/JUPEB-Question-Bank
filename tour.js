@@ -44,7 +44,7 @@ const TOUR_STEPS = [
   },
   {
     title: "Help is always here",
-    text: "The menu has Settings and Help & Support, including how to add the app to your home screen so it works offline.",
+    text: "Settings and Help & Support live here. Help also shows you how to add the app to your home screen so it works offline.",
     targets: [".app-tabbar .tabbar-link:last-child", ".sidebar-link[data-screen='help-screen']"]
   }
 ];
@@ -100,9 +100,10 @@ function startAppTour(force) {
     else if (e.key === "ArrowRight") root.querySelector(".tour-next").click();
     else if (e.key === "ArrowLeft" && _tour.i > 0) showTourStep(_tour.i - 1);
   };
-  _tour.onResize = () => showTourStep(_tour.i, true);
+  _tour.onResize = () => placeTour();
   document.addEventListener("keydown", _tour.onKey);
   window.addEventListener("resize", _tour.onResize);
+  window.addEventListener("scroll", _tour.onResize, { passive: true });
 
   requestAnimationFrame(() => { root.classList.add("is-on"); showTourStep(0); });
 }
@@ -126,39 +127,59 @@ function showTourStep(i, noScroll) {
   const target = step.targets.length ? tourTarget(step) : null;
   root.classList.toggle("is-centred", !target);
   if (!target) {
+    _tour.target = null;
     spot.style.cssText = "";
     card.style.cssText = "";
     root.querySelector(".tour-next").focus();
     return;
   }
 
-  // Bring the target into view (it may be lower down the page), then place
-  // the highlight around it and the card above or below it.
+  // Bring the target into view (it may be lower down the page). A plain
+  // scrollTo(x, y) works in every browser; some Safari versions throw an error
+  // on scroll options they don't know, which used to stop the step being placed.
   const fixed = getComputedStyle(target.closest(".app-tabbar, .app-sidebar, #app-sidebar") || target).position === "fixed";
   if (!noScroll && !fixed) {
-    const r0 = target.getBoundingClientRect();
-    if (r0.top < 80 || r0.bottom > window.innerHeight - 200) {
-      window.scrollTo({ top: window.scrollY + r0.top - 120, behavior: "instant" });
-    }
+    try {
+      const r0 = target.getBoundingClientRect();
+      if (r0.top < 80 || r0.bottom > window.innerHeight - 200) {
+        window.scrollTo(0, Math.max(0, window.scrollY + r0.top - 120));
+      }
+    } catch (e) { /* placing the highlight matters more than scrolling */ }
   }
+  _tour.target = target;
+  placeTour();
+  // Place it again once the page has settled (cards slide in when the
+  // dashboard opens, and phone browsers resize as their address bar hides).
+  clearTimeout(_tour.settle);
+  _tour.settle = setTimeout(placeTour, 450);
+  try { root.querySelector(".tour-next").focus({ preventScroll: true }); } catch (e) {}
+}
+
+// Puts the highlight around the current target and the note above or below it.
+function placeTour() {
+  if (!_tour || !_tour.target || _tour.root.classList.contains("is-centred")) return;
+  const { root, target } = _tour;
+  const card = root.querySelector(".tour-card");
+  const spot = root.querySelector(".tour-spot");
   const r = target.getBoundingClientRect();
+  const vw = window.innerWidth, vh = window.innerHeight;
   const pad = 6;
   spot.style.cssText = `top:${r.top - pad}px;left:${r.left - pad}px;width:${r.width + pad * 2}px;height:${r.height + pad * 2}px;`;
 
-  const cw = Math.min(340, window.innerWidth - 24);
+  const cw = Math.min(340, vw - 24);
+  card.style.width = cw + "px";
   const ch = card.offsetHeight || 180;
   let left = r.left + r.width / 2 - cw / 2;
-  left = Math.max(12, Math.min(left, window.innerWidth - cw - 12));
+  left = Math.max(12, Math.min(left, vw - cw - 12));
   let top = r.bottom + 14;                                   // below the target…
-  if (top + ch > window.innerHeight - 12) top = r.top - ch - 14;   // …or above it
-  if (top < 12) top = 12;
-  // Beside the target when it's a tall side-menu item on a wide screen
-  if (r.left < 120 && r.width < 280 && window.innerWidth > 900) {
+  if (top + ch > vh - 12) top = r.top - ch - 14;             // …or above it…
+  if (top < 12) top = Math.max(12, vh - ch - 12);            // …or at the bottom of the screen
+  // Beside the target when it's a side-menu item on a wide screen
+  if (r.left < 120 && r.width < 280 && vw > 900) {
     left = r.right + 18;
-    top = Math.max(12, Math.min(r.top + r.height / 2 - ch / 2, window.innerHeight - ch - 12));
+    top = Math.max(12, Math.min(r.top + r.height / 2 - ch / 2, vh - ch - 12));
   }
   card.style.cssText = `top:${top}px;left:${left}px;width:${cw}px;`;
-  root.querySelector(".tour-next").focus({ preventScroll: true });
 }
 
 function endAppTour() {
@@ -166,6 +187,8 @@ function endAppTour() {
   localStorage.setItem(TOUR_DONE_KEY, "1");
   document.removeEventListener("keydown", _tour.onKey);
   window.removeEventListener("resize", _tour.onResize);
+  window.removeEventListener("scroll", _tour.onResize);
+  clearTimeout(_tour.settle);
   const root = _tour.root;
   _tour = null;
   root.classList.remove("is-on");

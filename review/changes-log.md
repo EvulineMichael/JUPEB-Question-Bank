@@ -1,5 +1,7 @@
 # Answer review: changes made (round 1)
 
+> **File renames (2026-12-08):** some papers were renamed to the option letter printed on the paper. In the notes below and in automated-checks.md, maths/2025-typeb = now **maths/2025-typec** (Option MSC031), maths/2025-typec = now **maths/2025-typed** (Option MSD041), biology/2026-typea = now **biology/2026-typeq**, biology/2026-typeb = now **biology/2026-typep**.
+
 Every change below was checked by working the question out. Original files are in backups-folder/before-answer-review-2026-11-18/data.
 
 ## Answer key (3)

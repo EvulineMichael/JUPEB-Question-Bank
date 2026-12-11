@@ -267,6 +267,17 @@
                 <p class="empty-state">Loading...</p>
             </div>
         </div>
+
+        <div class="admin-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <h3>📱 Possibly shared accounts</h3>
+                <button onclick="loadDeviceSwitches()" class="small secondary">Refresh</button>
+            </div>
+            <p class="subtitle">Signing in on a new device can sign an older one out. Accounts that keep signing in on new devices are probably being shared.</p>
+            <div class="user-list" id="device-switch-list">
+                <p class="empty-state">Loading...</p>
+            </div>
+        </div>
     </div>
 
     <!-- ============ TEACHERS TAB ============ -->
@@ -382,6 +393,7 @@
 <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-firestore-compat.js"></script>
+<script>window.FIREBASE_APP_NAME = "admin";   // its own sign-in, separate from the student site</script>
 <script src="firebase-config.js"></script>
 
 <script>
@@ -411,6 +423,7 @@ async function verifyAdmin() {
         document.getElementById('login-section').style.display = 'none';
         document.getElementById('admin-panel').style.display = 'block';
         loadUsers();
+        loadDeviceSwitches();
         loadTeachers();
         loadPayouts();
         loadPendingCredits();
@@ -429,6 +442,7 @@ auth.onAuthStateChanged((user) => {
     if (user && user.email === ADMIN_EMAIL && Number(localStorage.getItem('admin_auth_until')) > Date.now()) {        document.getElementById('login-section').style.display = 'none';
         document.getElementById('admin-panel').style.display = 'block';
         loadUsers();
+        loadDeviceSwitches();
         loadTeachers();
         loadPayouts();
         loadPendingCredits();
@@ -448,6 +462,47 @@ function showTab(name) {
     if (name === 'teachers') loadTeachers();
     if (name === 'referrals') { loadPendingCredits(); loadReferralsMgmt(); };
     if (name === 'payouts') loadPayouts();
+}
+
+// ===== POSSIBLY SHARED ACCOUNTS =====
+// sessions/{email} is written by api/session.js each time an account signs in on a
+// device: { passes: [{ id, device, since }], switches, recent: [sign-in times in ms] }
+// (older records: { device, since } for their one pass).
+// Listed: accounts that switched devices 3+ times in the last 7 days, busiest first.
+const SHARE_FLAG_WEEK = 3;
+async function loadDeviceSwitches() {
+    const el = document.getElementById('device-switch-list');
+    if (!el) return;
+    try {
+        const snap = await db.collection('sessions').get();
+        const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
+        const rows = [];
+        snap.forEach(doc => {
+            const s = doc.data();
+            const week = (s.recent || []).filter(ms => ms >= weekAgo).length;
+            if (week >= SHARE_FLAG_WEEK) {
+                const passes = Array.isArray(s.passes) ? s.passes : [{ device: s.device, since: s.since }];
+                const devices = passes.map(p => (p.device || 'Device') + (p.since && p.since.toDate ? ' since ' + p.since.toDate().toLocaleString() : ''));
+                rows.push({ email: doc.id, week, total: s.switches || 0, devices });
+            }
+        });
+        if (!rows.length) {
+            el.innerHTML = `<p class="empty-state">No account has signed in on a new device ${SHARE_FLAG_WEEK}+ times this week 🎉</p>`;
+            return;
+        }
+        rows.sort((a, b) => b.week - a.week || b.total - a.total);
+        el.innerHTML = rows.map(r => `
+            <div class="user-item">
+                <div style="flex:1;">
+                    <span class="user-email">${adminEsc(r.email)}</span>
+                    <span class="badge" style="margin-left:8px;background:${r.week >= 10 ? '#dc3545' : '#fd7e14'};color:#fff;">${r.week} device sign-ins this week</span>
+                    <div class="user-info">Active devices: ${r.devices.map(adminEsc).join(' · ') || '—'}</div>
+                    <div class="user-date">Device switches in total: ${r.total}</div>
+                </div>
+            </div>`).join('');
+    } catch (err) {
+        el.innerHTML = '<p style="color:#dc3545;">Error: ' + adminEsc(err.message) + ' (publish the latest firestore.rules)</p>';
+    }
 }
 
 // ===== STUDENTS TAB =====
@@ -524,8 +579,10 @@ function examsOf(data) {
 function examLabel(e) { return e === 'ijmb' ? 'IJMB' : 'JUPEB'; }
 function todayStr() { return new Date(Date.now() + 60 * 60 * 1000).toISOString().split('T')[0]; }   // Nigeria (WAT, UTC+1)
 
-// ===== ACCESS LASTS ONE YEAR =====
-// Each exam runs for a year from the day it's activated: access_until.{exam} = "YYYY-MM-DD".
+// ===== ACCESS LASTS 3 MONTHS =====
+// Each payment gives an exam 3 months: access_until.{exam} = "YYYY-MM-DD".
+// Renewing before the end adds 3 months to the current end date. The IJMB add-on
+// for a JUPEB student ends on the same day as their JUPEB.
 // Students who joined before this have no access_until: they all have until
 // LEGACY_ACCESS_UNTIL. Keep in step with accessUntil() in auth.js and api/papers.js.
 const LEGACY_ACCESS_UNTIL = '2027-11-30';
@@ -535,10 +592,11 @@ function isoDate(value) {
     if (!value || isNaN(d)) return null;
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
-function oneYearAfter(iso) {
-    const d = new Date(iso + 'T00:00:00Z');
-    d.setUTCFullYear(d.getUTCFullYear() + 1);
-    return d.toISOString().slice(0, 10);
+// 3 months later; a day the month doesn't have becomes its last day (30 Nov -> 28 Feb)
+function threeMonthsAfter(iso) {
+    const [y, m, d] = iso.split('-').map(Number);
+    const lastDay = new Date(Date.UTC(y, m + 2 + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m + 2, Math.min(d, lastDay))).toISOString().slice(0, 10);
 }
 function accessUntil(record, exam) {
     const set = record && record.access_until && isoDate(record.access_until[exam]);
@@ -549,12 +607,23 @@ function shortDate(iso) {
     const d = new Date(iso + 'T00:00:00Z');
     return isNaN(d) ? iso : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
-// Firestore update fields giving these exams a fresh year from today
-function freshYear(exams) {
-    const until = oneYearAfter(todayStr());
+// The new end date for one exam after a payment. `paying` = all exams in this payment.
+function newAccessUntil(record, exam, paying) {
+    const has = e => record && examsOf(record).includes(e) && isActive(record, e);
+    if (has(exam)) return threeMonthsAfter(accessUntil(record, exam));         // early renewal
+    if (exam === 'ijmb' && has('jupeb') && !paying.includes('jupeb')) {
+        return accessUntil(record, 'jupeb');                                   // IJMB add-on
+    }
+    return threeMonthsAfter(todayStr());                                       // new, or ended
+}
+// Firestore update fields with the new end date of each exam in this payment
+function accessFields(record, exams) {
     const fields = {};
-    exams.forEach(e => { fields['access_until.' + e] = until; });
+    exams.forEach(e => { fields['access_until.' + e] = newAccessUntil(record, e, exams); });
     return fields;
+}
+function untilList(exams, fields) {
+    return exams.map(e => `${examLabel(e)} until ${shortDate(fields['access_until.' + e])}`).join(', ');
 }
 
 function resetAuthorizeForm() {
@@ -584,22 +653,17 @@ async function authorizeUser() {
         const userRef = db.collection("authorized_users").doc(email);
         const existing = await userRef.get();
 
-        // Already a student (e.g. paid the extra ₦3,000 for IJMB): add the exam,
-        // keep everything else on their record, and don't credit a teacher again.
+        // Already a student (renewing, or paid the extra ₦3,000 for IJMB): set the new
+        // end dates, keep everything else on their record, and don't credit a teacher again.
         if (existing.exists) {
             const record = existing.data();
             const current = examsOf(record);
             const merged = [...new Set([...current, ...picked])];
-            const added = merged.filter(e => !current.includes(e));
-            // An exam they had before whose year has run out: they've paid again, so a fresh year
-            const ended = picked.filter(e => current.includes(e) && !isActive(record, e));
-            const fresh = [...added, ...ended];
-            if (fresh.length === 0) {
-                alert(`${email} already has ${current.map(examLabel).join(' + ')} (until ${current.map(e => shortDate(accessUntil(record, e))).join(' / ')}).`);
-                return;
-            }
-            await userRef.update({ exams: merged, last_payment_ref: paymentRef, exams_updated: todayStr(), ...freshYear(fresh) });
-            showSuccess(`✅ ${fresh.map(examLabel).join(' + ')} active for ${email} until ${shortDate(oneYearAfter(todayStr()))}.`);
+            const fields = accessFields(record, picked);
+            const renewing = picked.filter(e => current.includes(e) && isActive(record, e));
+            if (renewing.length && !confirm(`${email} still has ${renewing.map(e => `${examLabel(e)} until ${shortDate(accessUntil(record, e))}`).join(', ')}.\n\nRenew? New end: ${untilList(picked, fields)}.`)) return;
+            await userRef.update({ exams: merged, last_payment_ref: paymentRef, exams_updated: todayStr(), ...fields });
+            showSuccess(`✅ ${email}: ${untilList(picked, fields)}.`);
             resetAuthorizeForm();
             loadUsers();
             return;
@@ -610,7 +674,7 @@ async function authorizeUser() {
             date: todayStr(),
             payment_ref: paymentRef,
             exams: picked,
-            access_until: Object.fromEntries(picked.map(e => [e, oneYearAfter(todayStr())])),
+            access_until: Object.fromEntries(picked.map(e => [e, threeMonthsAfter(todayStr())])),
             active: true
         };
 
@@ -631,7 +695,7 @@ async function authorizeUser() {
         }
 
         const examsText = picked.map(examLabel).join(' + ');
-        const untilText = ` until ${shortDate(oneYearAfter(todayStr()))}`;
+        const untilText = ` until ${shortDate(threeMonthsAfter(todayStr()))}`;
         const msg = refCode
             ? `✅ ${email} authorized for ${examsText}${untilText} + ₦1,000 credited to ${refCode}`
             : `✅ ${email} authorized for ${examsText}${untilText}!`;
@@ -657,12 +721,30 @@ async function setStudentExam(email, exam, on) {
             alert(`${email} must keep at least one exam. Use Remove to take away all access.`);
             return;
         }
+        const fields = on ? accessFields(snap.data(), [exam]) : {};
         const question = on
-            ? `Give ${email} access to ${examLabel(exam)}? Only do this after they've paid.`
+            ? `Give ${email} access to ${examLabel(exam)} (${untilList([exam], fields)})? Only do this after they've paid.`
             : `Remove ${examLabel(exam)} access for ${email}?`;
         if (!confirm(question)) return;
-        await userRef.update(on ? { exams: next, exams_updated: todayStr(), ...freshYear([exam]) } : { exams: next, exams_updated: todayStr() });
-        showSuccess(`✅ ${email} now has ${next.map(examLabel).join(' + ')}`);
+        await userRef.update({ exams: next, exams_updated: todayStr(), ...fields });
+        showSuccess(on ? `✅ ${email}: ${untilList([exam], fields)}` : `✅ ${email} now has ${next.map(examLabel).join(' + ')}`);
+        loadUsers();
+    } catch (error) { alert('Error: ' + error.message); }
+}
+
+// Renew one exam after the student pays again: 3 more months from the current end
+// date (or from today if it has already ended)
+async function renewExam(email, exam) {
+    const userRef = db.collection("authorized_users").doc(email);
+    try {
+        const snap = await userRef.get();
+        if (!snap.exists) { alert('Student not found'); return; }
+        const record = snap.data();
+        const fields = accessFields(record, [exam]);
+        const was = isActive(record, exam) ? `until ${shortDate(accessUntil(record, exam))}` : `ended ${shortDate(accessUntil(record, exam))}`;
+        if (!confirm(`Renew ${examLabel(exam)} for ${email}? Only do this after they've paid.\n\nNow: ${was}\nNew: ${untilList([exam], fields)}`)) return;
+        await userRef.update({ exams_updated: todayStr(), ...fields });
+        showSuccess(`✅ ${email}: ${untilList([exam], fields)}`);
         loadUsers();
     } catch (error) { alert('Error: ' + error.message); }
 }
@@ -718,6 +800,9 @@ async function loadUsers() {
                 ? `<span class="badge badge-${e}" title="Access ends ${accessUntil(data, e)}">${examLabel(e)} · until ${shortDate(accessUntil(data, e))}</span>`
                 : `<span class="badge badge-ended" title="Access ended ${accessUntil(data, e)}">${examLabel(e)} · ended ${shortDate(accessUntil(data, e))}</span>`
             ).join(' ');
+            const renewButtons = exams.map(e =>
+                `<button onclick="renewExam('${data.id}', '${e}')" class="small success">↻ Renew ${examLabel(e)}</button>`
+            ).join('');
             const examButtons = ['jupeb', 'ijmb'].map(e => {
                 if (!exams.includes(e)) {
                     return `<button onclick="setStudentExam('${data.id}', '${e}', true)" class="small success">+ ${examLabel(e)}</button>`;
@@ -735,7 +820,7 @@ async function loadUsers() {
                         <div class="user-date">Added: ${formattedDate}</div>
                     </div>
                     <div class="user-actions">
-                        ${examButtons}
+                        ${renewButtons}${examButtons}
                         <button onclick="removeUserDirect('${data.id}')" class="small danger">🗑️ Remove</button>
                     </div>
                 </div>`;
